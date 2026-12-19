@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111713"><meta name="description" content="A field guide to the large monsters of the main Monster Hunter games.">
+  <title>HUNTER'S FIELD GUIDE — Monster Hunter Database</title>
+  <link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><span>FIELD NOTES · NO. 001</span><span>UNOFFICIAL MONSTER DATABASE</span></div>
+  <header class="hero">
+    <nav class="nav"><a class="brand" href="#top"><span class="brand-mark">✳</span> HUNTER'S<br>FIELD GUIDE</a><a href="#roster" class="nav-link">THE ROSTER <span>↘</span></a></nav>
+    <div class="hero-copy" id="top"><p class="eyebrow"><span class="dot"></span> MAINLINE · GENERATIONS 1—6 + OUTLANDERS</p><h1>KNOW YOUR<br><em>QUARRY.</em></h1><p class="hero-intro">Field records for the creatures that make every hunt worth remembering. Find a monster, check its sightings, then head back into the wild.</p><a class="cta" href="#roster">Explore the roster <span>↓</span></a></div>
+    <div class="hero-art"><div class="art-ring"></div><img src="https://ssb.wiki.gallery/images/thumb/f/f4/Rathalos_MHW.png/1200px-Rathalos_MHW.png" alt="Rathalos render artwork" onerror="this.style.display='none'"><div class="art-label"><span>01 / FLYING WYVERN</span><strong>RATHALOS</strong></div></div>
+    <div class="hero-meta"><span>EST. 2004</span><span>THE HUNT NEVER ENDS</span><span>THE FULL ROSTER</span></div>
+  </header>
+  <main id="roster">
+    <section class="intro-row"><div><p class="eyebrow">THE BESTIARY</p><h2>Every hunt has<br>a <em>story.</em></h2></div><p class="intro-note">A working bestiary of large monsters across the series, with Outlanders entries alongside the mainline games. Search by name, game, or class.</p></section>
+    <section class="toolbar" aria-label="Roster filters"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a monster…" autocomplete="off"><kbd>/</kbd></label><label class="select-wrap"><span class="sr-only">Game</span><select id="game"><option value="">ALL GAMES</option></select></label><label class="select-wrap"><span class="sr-only">Class</span><select id="class"><option value="">ALL CLASSES</option></select></label><button id="sort" class="sort" title="Change roster order (current: debut)">DEBUT <span>↕</span></button></section>
+    <nav id="gameButtons" class="game-buttons" aria-label="Filter monsters by game"></nav>
+    <div class="result-line"><span id="count">Loading field notes…</span><span>MONSTER ICONS · COMMUNITY DATA</span></div>
+    <section id="grid" class="grid" aria-live="polite"></section><div id="empty" class="empty" hidden>No monsters found. Try another search or filter.</div>
+    <div class="credit"><span>BUILT FOR THE CURIOUS HUNTER</span><span>Roster: <a href="https://monsterhunterwiki.org/wiki/Monster_List" target="_blank" rel="noreferrer">Monster Hunter Wiki</a> · Icons: <a href="https://github.com/CrimsonNynja/monster-hunter-DB" target="_blank" rel="noreferrer">monster-hunter-DB</a> · Artwork: <a href="https://monsterhunter.fandom.com/wiki/Monster_Hunter_Wiki" target="_blank" rel="noreferrer">Monster Hunter Wiki</a> · Ruger Aidal: <a href="https://monsterhunterwiki.org/wiki/Ruger_Aidal" target="_blank" rel="noreferrer">Monster Hunter Wiki</a></span></div>
+  </main>
+  <footer><span>HUNTER'S FIELD GUIDE</span><span>UNOFFICIAL FAN PROJECT · NOT AFFILIATED WITH CAPCOM</span><a href="#top">BACK TO TOP ↑</a></footer>
+  <dialog id="detail" aria-label="Monster details"><button class="close" aria-label="Close monster details">×</button><div class="detail-art"><img id="detailImage" alt=""></div><div class="detail-copy"><p class="eyebrow" id="detailClass"></p><h2 id="detailName"></h2><p class="jp" id="detailJp"></p><p class="detail-caption">RECORDED APPEARANCES</p><div id="detailGames" class="game-tags game-logos" aria-label="Game appearances"></div><p class="api-credit">Original in-game icon on the card · full monster artwork from the Monster Hunter Wiki.</p></div></dialog>
+  <script src="monster-data.js"></script><script src="app.js"></script>
+</body></html>
+
+
+
+
+
