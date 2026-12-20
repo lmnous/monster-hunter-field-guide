@@ -86,3 +86,11 @@ dialog[open]{display:block}
 .detail-copy::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:-170px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,rgba(17,18,15,0) 0%,rgba(17,18,15,.72) 95px,rgba(17,18,15,.96) 190px,#11120f 100%)}
 .detail-lore #detailLoreText{color:#f0eadb;text-shadow:0 1px 2px #000}
 @media(max-width:650px){.detail-copy::before{top:-125px;background:linear-gradient(180deg,rgba(17,18,15,0) 0%,rgba(17,18,15,.8) 65px,rgba(17,18,15,.97) 145px,#11120f 100%)}}
+
+/* Keep the entire monster artwork above the text fade. */
+.detail-art{position:relative;z-index:1;display:grid;width:100%;height:68dvh;min-height:300px;max-height:760px;padding:48px 4vw 8px;overflow:hidden;place-items:center}
+.detail-art img{position:static;display:block;width:100%;height:100%;max-width:1200px;max-height:100%;object-fit:contain;object-position:center}
+.detail-copy{position:relative;z-index:0;isolation:isolate;margin-top:0;padding-top:20px}
+.detail-copy::before{top:0;bottom:0;background:linear-gradient(180deg,#11120f 0%,#11120f 100%)}
+@media(max-width:650px){.detail-art{height:58dvh;min-height:250px;padding:46px 3vw 6px}.detail-art img{width:100%;height:100%;max-width:100%;max-height:100%}.detail-copy{padding-top:14px}}
+@media(max-height:650px){.detail-art{height:66dvh;min-height:210px}}
