@@ -15,7 +15,87 @@ const CLASS_NAMES={};const GAME_ORDER=['MHFU','MH3U','MH4U','MHGU','MHW','MHWI',
 const $=s=>document.querySelector(s),grid=$('#grid'),gameSelect=$('#game'),classSelect=$('#class'),gameButtons=$('#gameButtons'),kindButtons=document.querySelectorAll('.monster-kind-button');
 function pretty(raw){return raw.name}
 function matchesLarge(m){return m.kind!=='small'}
-function artCandidates(m){return [...new Set([...(m.art_urls||[]),m.art_url].filter(Boolean))].map(imageUrl)}
+const SMALL_ART_FILES=Object.fromEntries(`Altaroth|MHRS-Altaroth Render.png
+Anteka|MHRS-Anteka Render.png
+Apceros|MHWorld-Apceros Render.png
+Aptonoth|MHWI-Aptonoth Render.png
+Baggi|MHRS-Baggi Render.png
+Barnos|MHWI-Barnos Render.png
+Baunos|MHWilds-Baunos Render 001.webp
+Blango|MHWilds-Blango Render 001.webp
+Bnahabra|MHRS-Bnahabra Render.png
+Boaboa|MHWI-Boaboa Render.png
+Boggi|MHRS-Boggi Render 001.webp
+Bombadgy|MHRS-Bombadgy Render.png
+Bulaqchi|MHWilds-Bulaqchi Render 001.webp
+Bullfango|MHRS-Bullfango Render.png
+Ceanataur|MHRS-Ceanataur Render 001.webp
+Cephalos|2ndGen-Cephalos Render.png
+Ceratonoth|MHWilds-Ceratonoth Render 001.webp
+Comaqchi|MHWilds-Comaqchi Render 001.webp
+Conga|MHWilds-Conga Render 001.webp
+Cortos|MHWI-Cortos Render.png
+Dalthydon|MHWilds-Dalthydon Render 001.webp
+Delex|MHRS-Delex Render.png
+Epioth|MH3U-Epioth Render 001.webp
+Felyne|MHRS-Felyne Render.png
+Gajalaka|MHWI-Gajalaka Render.png
+Gajau|MHRS-Gajau Render.png
+Gargwa|MHRS-Gargwa Render.png
+Gajios|MHWilds-Gajios Render 001.webp
+Gastodon|MHWI-Gastodon Render.png
+Gelidron|MHWilds-Gelidron Render 001.webp
+Genprey|MH4U-Genprey Render.png
+Giaprey|2ndGen-Giaprey Render.png
+Giggi|MH3U-Giggi Render.png
+Girros|MHWI-Girros Render.png
+Gowngoat|MHRS-Gowngoat Render 001.webp
+Great Dracophage Bug|MHST2-Great Dracophage Bug Render.png
+Great Thunderbug|MHST2-Great Thunderbug Render.png
+Grimalkyne|MHWI-Grimalkyne Render.png
+Guardian Seikret|MHWilds-Guardian Seikret Render 001.webp
+Harpios|MHWilds-Harpios Render 001.webp
+Hermitaur|MHRS-Hermitaur Render 001.webp
+Hornetaur|MHWI-Hornetaur Render 001.png
+Ioprey|MH4U-Ioprey Render.png
+Izuchi|MHRS-Izuchi Render.png
+Jaggi|MHRS-Jaggi Render.png
+Jaggia|MHRS-Jaggia Render.png
+Jagras|MHRS-Jagras Render.png
+Kelbi|MHRS-Kelbi Render.png
+Kestodon|MHRS-Kestodon Render.png
+Konchu|MH4U-Konchu Render.png
+Kranodath|MHWilds-Kranodath Render 001.webp
+Larinoth|MHGU-Larinoth Render.png
+Ludroth|MHRS-Ludroth Render.png
+Maccao|MHGU-Maccao Render.png
+Melynx|MHRS-Melynx Render.png
+Mernos|MHWI-Mernos Render.png
+Moofah|MHGU-Moofah Render.png
+Mosswine|MHWI-Mosswine Render.webp
+Nerscylla Hatchling|MHWilds-Nerscylla Hatchling Render 001.webp
+Noios|MHWI-Noios Render.png
+Piragill|MHWilds-Piragill Render 001.webp
+Popo|MHRS-Popo Render.png
+Porkeplume|MHWilds-Porkeplume Render 001.webp
+Pyrantula|MHRS-Pyrantula Render 001.png
+Rachnoid|MHRS-Rachnoid Render.png
+Rafma|MHWilds-Rafma Render 001.webp
+Raphinos|MHWI-Raphinos Render.png
+Remobra|MHRS-Remobra Render.png
+Rhenoplos|MHRS-Rhenoplos Render.png
+Shakalaka|MH2-Shakalaka Render 001.png
+Shamos|MHWI-Shamos Render.png
+Slagtoth|MHRS-Slagtoth Render.png
+Talioth|MHWilds-Talioth Render 001.webp
+Uroktor|MHRS-Uroktor Render 001.webp
+Velociprey|Exoprimal Velociprey Render 001.png
+Vespoid|MHWilds-Vespoid Render 001.webp
+Wroggi|MHRS-Wroggi Render.png
+Wulg|MHWI-Wulg Render.png
+Zamite|MHRS-Zamite Render.png`.split('\n').map(line=>line.trim().split('|')));
+for(const [variant,base] of [['Radiant Gajau','Gajau'],['Radiant Girros','Girros'],['Radiant Hornetaur','Hornetaur'],['Radiant Jagras','Jagras'],['Radiant Kestodon','Kestodon'],['Radiant Mernos','Mernos'],['Radiant Raphinos','Raphinos'],['Radiant Shamos','Shamos'],['Radiant Vespoid','Vespoid']])SMALL_ART_FILES[variant]=SMALL_ART_FILES[base];
+function artCandidates(m){const file=m.kind==='small'&&SMALL_ART_FILES[m.name];if(file)return ['https://monsterhunterwiki.org/wiki/Special:FilePath/'+encodeURIComponent(file)];const candidates=[...(m.art_urls||[]),m.art_url].filter(Boolean);const expanded=[];for(const value of candidates){expanded.push(value);if(/\.webp(?:\?|#|$)/i.test(value))expanded.push(value.replace(/\.webp(?=\?|#|$)/i,'.png'));else if(/\.png(?=\?|#|$)/i.test(value))expanded.push(value.replace(/\.png(?=\?|#|$)/i,'.webp'));}return [...new Set(expanded)].map(imageUrl)}
 function loadArtwork(img,m,hideOnFailure=false){const urls=artCandidates(m);let i=0;img.onerror=()=>{i++;if(i<urls.length){img.src=urls[i];return}if(hideOnFailure)img.style.display='none';else img.classList.add('fallback')};if(urls.length)img.src=urls[0];else if(hideOnFailure)img.style.display='none'}
 function iconUrl(m){return m.icon_url||''}
 function imageUrl(url){if(!url||!/^https?:\/\//i.test(url))return url||'';if(/^https?:\/\/monsterhunterwiki\.org\/wiki\/Special:FilePath\//i.test(url))return url;return 'https://images.weserv.nl/?url='+encodeURIComponent(url.replace(/^https?:\/\//i,''))}
