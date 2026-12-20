@@ -94,3 +94,12 @@ dialog[open]{display:block}
 .detail-copy::before{top:0;bottom:0;background:linear-gradient(180deg,#11120f 0%,#11120f 100%)}
 @media(max-width:650px){.detail-art{height:58dvh;min-height:250px;padding:46px 3vw 6px}.detail-art img{width:100%;height:100%;max-width:100%;max-height:100%}.detail-copy{padding-top:14px}}
 @media(max-height:650px){.detail-art{height:66dvh;min-height:210px}}
+
+/* Separate the artwork and text into normal document flow, with no overlap. */
+dialog{display:none;overflow-x:hidden;overflow-y:auto;height:100dvh;max-height:none;overscroll-behavior:contain}
+dialog[open]{display:block}
+.detail-art{position:static;display:flex;align-items:center;justify-content:center;width:100%;height:auto;min-height:0;max-height:none;overflow:visible;padding:56px 4vw 0}
+.detail-art img{position:static;display:block;width:auto;height:auto;max-width:96vw;max-height:76dvh;object-fit:contain;object-position:center}
+.detail-copy{position:relative;z-index:auto;isolation:auto;display:block;width:min(900px,92vw);height:auto;max-height:none;overflow:visible;margin:0 auto;padding:24px 20px 64px;background:#11120f}
+.detail-copy::before{display:none}
+@media(max-width:650px){.detail-art{padding:50px 3vw 0}.detail-art img{max-width:96vw;max-height:68dvh}.detail-copy{width:94vw;padding:18px 10px 52px}}
