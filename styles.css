@@ -151,3 +151,7 @@ html,body{min-height:100%;background:#000!important;background-image:none!import
 .intro-row h2.intro-title-logo{margin:16px 0 0 -18px;line-height:0}
 .intro-title-logo img{display:block;width:min(115%,680px);height:auto;max-height:118px;object-fit:contain;object-position:left center}
 @media(max-width:760px){.intro-row h2.intro-title-logo{margin-left:-8px}.intro-title-logo img{width:min(110%,560px);max-height:88px}}
+
+/* Keep each monster's icon beside its name in the detail view. */
+.detail-copy h2.detail-name{display:flex;align-items:center;justify-content:center;gap:.2em}
+.detail-name img{display:block;width:.92em;height:.92em;object-fit:contain;flex:0 0 auto}
