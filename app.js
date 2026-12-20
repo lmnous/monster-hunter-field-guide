@@ -16,7 +16,7 @@ const $=s=>document.querySelector(s),grid=$('#grid'),gameSelect=$('#game'),class
 function pretty(raw){return raw.name}
 function matchesLarge(m){return m.kind!=='small'}
 const SMALL_ART_FILES=Object.fromEntries(`Altaroth|MHRS-Altaroth Render.png
-Anteka|MHRS-Anteka Render.png
+Anteka|https://monsterhunterwiki.org/images/6/63/MHRS-Anteka_Render.png
 Apceros|MHWorld-Apceros Render.png
 Aptonoth|MHWI-Aptonoth Render.png
 Baggi|MHRS-Baggi Render.png
@@ -95,7 +95,7 @@ Wroggi|MHRS-Wroggi Render.png
 Wulg|MHWI-Wulg Render.png
 Zamite|MHRS-Zamite Render.png`.split('\n').map(line=>line.trim().split('|')));
 for(const [variant,base] of [['Radiant Gajau','Gajau'],['Radiant Girros','Girros'],['Radiant Hornetaur','Hornetaur'],['Radiant Jagras','Jagras'],['Radiant Kestodon','Kestodon'],['Radiant Mernos','Mernos'],['Radiant Raphinos','Raphinos'],['Radiant Shamos','Shamos'],['Radiant Vespoid','Vespoid']])SMALL_ART_FILES[variant]=SMALL_ART_FILES[base];
-function artCandidates(m){const file=m.kind==='small'&&SMALL_ART_FILES[m.name];if(file)return ['https://monsterhunterwiki.org/wiki/Special:FilePath/'+encodeURIComponent(file)];const candidates=[...(m.art_urls||[]),m.art_url].filter(Boolean);const expanded=[];for(const value of candidates){expanded.push(value);if(/\.webp(?:\?|#|$)/i.test(value))expanded.push(value.replace(/\.webp(?=\?|#|$)/i,'.png'));else if(/\.png(?=\?|#|$)/i.test(value))expanded.push(value.replace(/\.png(?=\?|#|$)/i,'.webp'));}return [...new Set(expanded)].map(imageUrl)}
+function artCandidates(m){const file=m.kind==='small'&&SMALL_ART_FILES[m.name];if(file)return [file.startsWith('https://')?file:'https://monsterhunterwiki.org/wiki/Special:FilePath/'+encodeURIComponent(file)];const candidates=[...(m.art_urls||[]),m.art_url].filter(Boolean);const expanded=[];for(const value of candidates){expanded.push(value);if(/\.webp(?:\?|#|$)/i.test(value))expanded.push(value.replace(/\.webp(?=\?|#|$)/i,'.png'));else if(/\.png(?=\?|#|$)/i.test(value))expanded.push(value.replace(/\.png(?=\?|#|$)/i,'.webp'));}return [...new Set(expanded)].map(imageUrl)}
 function loadArtwork(img,m,hideOnFailure=false){const urls=artCandidates(m);img.referrerPolicy='no-referrer';let i=0;img.onerror=()=>{i++;if(i<urls.length){img.src=urls[i];return}if(hideOnFailure)img.style.display='none';else img.classList.add('fallback')};if(urls.length)img.src=urls[0];else if(hideOnFailure)img.style.display='none'}
 function iconUrl(m){return m.icon_url||''}
 function imageUrl(url){if(!url||!/^https?:\/\//i.test(url))return url||'';if(/^https?:\/\/monsterhunterwiki\.org\/wiki\/Special:FilePath\//i.test(url))return url;return 'https://images.weserv.nl/?url='+encodeURIComponent(url.replace(/^https?:\/\//i,''))}
