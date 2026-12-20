@@ -161,3 +161,10 @@ html,body{min-height:100%;background:#000!important;background-image:none!import
 .element-weakness-icon{display:block;width:26px;height:26px;object-fit:contain;flex:0 0 auto;image-rendering:auto}
 .element-weakness-unknown{display:grid;place-items:center;width:22px;height:22px;color:#b9a46a;font:12px 'DM Mono',monospace}
 @media(max-width:650px){.element-weaknesses{right:8px;bottom:8px;gap:1px;padding:3px;max-width:calc(100% - 64px)}.element-weakness-icon{width:21px;height:21px}}
+
+/* Normalize elemental icons independently of the artwork image rules. */
+.element-weaknesses{gap:3px!important;padding:0!important;background:transparent!important;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important}
+.card-img img.element-weakness-icon{display:block;width:30px!important;height:30px!important;min-width:30px!important;min-height:30px!important;max-width:30px!important;max-height:30px!important;margin:0!important;padding:0!important;object-fit:contain!important;background:transparent!important;border:0!important;outline:0!important;border-radius:0!important;box-shadow:none!important;filter:none!important}
+.card:hover .card-img img.element-weakness-icon{transform:none!important;filter:none!important}
+.element-weakness-unknown{width:30px;height:30px;border:0;background:transparent}
+@media(max-width:650px){.element-weaknesses{gap:2px!important}.card-img img.element-weakness-icon{width:25px!important;height:25px!important;min-width:25px!important;min-height:25px!important;max-width:25px!important;max-height:25px!important}}
