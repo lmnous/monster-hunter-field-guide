@@ -155,3 +155,9 @@ html,body{min-height:100%;background:#000!important;background-image:none!import
 /* Keep each monster's icon beside its name in the detail view. */
 .detail-copy h2.detail-name{display:flex;align-items:center;justify-content:center;gap:.2em}
 .detail-name img{display:block;width:.92em;height:.92em;object-fit:contain;flex:0 0 auto}
+
+/* Element weakness badges in the lower-right corner of each monster selection. */
+.element-weaknesses{position:absolute;z-index:4;right:12px;bottom:12px;display:flex;align-items:center;gap:3px;padding:4px;background:#050505dc;border:1px solid #ffffff24;border-radius:2px;max-width:calc(100% - 76px)}
+.element-weakness-icon{display:block;width:26px;height:26px;object-fit:contain;flex:0 0 auto;image-rendering:auto}
+.element-weakness-unknown{display:grid;place-items:center;width:22px;height:22px;color:#b9a46a;font:12px 'DM Mono',monospace}
+@media(max-width:650px){.element-weaknesses{right:8px;bottom:8px;gap:1px;padding:3px;max-width:calc(100% - 64px)}.element-weakness-icon{width:21px;height:21px}}
