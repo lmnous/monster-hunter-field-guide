@@ -139,3 +139,9 @@ dialog{background:#000;color:#f2f0e8}dialog::backdrop{background:#000e;backdrop-
 .game-button img[src*="sunbreak-title"]{clip-path:inset(14% 8.5%)}
 .game-logos img[src*="iceborne-title"],.game-logos img[src*="sunbreak-title"]{mix-blend-mode:screen;width:clamp(70px,11vw,130px);height:clamp(34px,5vh,48px);object-fit:contain}
 .game-logos img[src*="sunbreak-title"]{clip-path:inset(14% 8.5%)}
+
+/* Subtle full-page landscape texture, kept under a strong black wash for legibility. */
+html,body{min-height:100%;background-color:#000}
+body{background-image:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.88)),url("assets/wilds-landscape.png");background-position:center top;background-size:cover;background-attachment:fixed;background-repeat:no-repeat}
+main{background:transparent}
+@media(max-width:760px){body{background-attachment:scroll;background-position:center top}}
