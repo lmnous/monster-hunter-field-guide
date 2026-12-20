@@ -64,3 +64,6 @@ dialog{background:#11120ff2}dialog::backdrop{background:#090a08d9;backdrop-filte
 .card-img img.monster-icon-badge{position:absolute;z-index:3;left:12px;right:auto;top:auto;bottom:12px;display:block;width:64px;height:64px;max-width:none;padding:0;object-fit:contain;background:transparent;border:0;border-radius:0;box-shadow:none;filter:none;transform:none}
 .card:hover .card-img img.monster-icon-badge{transform:none;filter:none}
 @media(max-width:650px){.card-img img.monster-icon-badge{left:8px;bottom:8px;width:48px;height:48px}}
+
+/* Scroll the field notes inside the artwork dialog. */
+.detail-copy{overflow-y:auto;overscroll-behavior:contain;max-height:42dvh;padding-bottom:16px;scrollbar-width:thin;scrollbar-color:#8d8059 transparent}.detail-lore{max-width:740px;margin:18px auto 0;padding:15px 20px;background:#191a15;border:1px solid #39372c;text-align:left}.detail-lore .detail-caption{margin:0 0 10px;color:#b8a775}.detail-lore #detailLoreText{margin:0;color:#d6d0bf;font-size:14px;line-height:1.7}.detail-lore a{display:inline-block;margin-top:13px;color:#c6b47d;font:10px 'DM Mono';letter-spacing:.08em;text-decoration:none}.detail-lore a:hover{text-decoration:underline}.api-credit a{color:#c6b47d}@media(max-width:650px){.detail-copy{max-height:46dvh}.detail-lore{margin-top:13px;padding:12px 14px}.detail-lore #detailLoreText{font-size:13px}}
