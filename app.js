@@ -8,7 +8,9 @@ const GAME_LOGOS={
   MHR:'https://static.wikia.nocookie.net/monsterhunter/images/b/b6/Logo-MHRise.png/revision/latest/scale-to-width-down/500?cb=20210110205840',
   MHWilds:'https://static.wikia.nocookie.net/monsterhunter/images/5/50/Logo-MHWilds.png/revision/latest/scale-to-width-down/500?cb=20250404185004',
   MHOutlanders:'monster-hunter-outlanders-logo.png',
-  MHWI:'assets/iceborne-title.png',MHSB:'assets/sunbreak-title.png'
+  MHWI:'assets/iceborne-title.png',MHSB:'assets/sunbreak-title.png',
+  MHST: 'assets/mhst-title.webp',
+MHST2: 'assets/mhst2-title.png'
 };
 const ELEMENT_ICON={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
 const CLASS_NAMES={};const GAME_ORDER=['MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHOutlanders','MHST','MHST2'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
