@@ -1,0 +1,12 @@
+Outlanders small-monster icon organization
+Copied and linked: 9
+
+- Radiant Girros: assets/monsters/icons/radiant-girros.webp
+- Radiant Hornetaur: assets/monsters/icons/radiant-hornetaur.webp
+- Radiant Jagras: assets/monsters/icons/radiant-jagras.webp
+- Radiant Kestodon: assets/monsters/icons/radiant-kestodon.png
+- Radiant Mernos: assets/monsters/icons/radiant-mernos.webp
+- Radiant Raphinos: assets/monsters/icons/radiant-raphinos.webp
+- Radiant Shamos: assets/monsters/icons/radiant-shamos.webp
+- Radiant Vespoid: assets/monsters/icons/radiant-vespoid.webp
+- Warrior Atecoli: assets/monsters/icons/warrior-atecoli.webp

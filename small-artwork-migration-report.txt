@@ -1,0 +1,14 @@
+Small monster artwork migration report
+Downloaded this run: 0
+Already local before run: 3
+Failed: 4
+
+Downloaded:
+
+Failed:
+- Aptonoth: RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.
+- Baggi: RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.
+- Barnos: RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.
+- Baunos: RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.; RuntimeError: The page did not load a valid image.
+
+No source:
