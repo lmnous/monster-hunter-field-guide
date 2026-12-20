@@ -182,3 +182,16 @@ html::before{content:"";position:fixed;z-index:0;inset:-10px;pointer-events:none
 body{position:relative;z-index:1;isolation:auto;min-height:100vh;background:transparent!important;background-image:none!important}
 body::before{content:none!important}
 @media(max-width:760px){html::before{background-position:center top;filter:blur(3px);opacity:.85}}
+
+
+/* Frosted dark surfaces let the field scene show through the controls and cards. */
+.toolbar .search,.toolbar .select-wrap select,.toolbar .sort,.game-button{background:rgba(10,11,10,.68)!important;border-color:rgba(210,198,155,.2)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.toolbar .search:focus-within,.toolbar .select-wrap select:focus,.toolbar .sort:focus-visible,.game-button:hover{background:rgba(22,22,18,.78)!important;border-color:rgba(185,164,106,.58)!important}
+.game-button.active{background:rgba(34,31,22,.82)!important;border-color:#b9a46a!important}
+.card{background:rgba(12,13,12,.68)!important;border-color:rgba(210,198,155,.19)!important;backdrop-filter:blur(9px);-webkit-backdrop-filter:blur(9px)}
+.card:hover{background:rgba(18,18,15,.78)!important;border-color:rgba(185,164,106,.52)!important}
+.card-img{background:rgba(8,9,8,.55)!important}
+.card-body{background:rgba(9,10,9,.76)!important;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.class-chip{background:rgba(8,9,8,.7)!important;border-color:rgba(210,198,155,.16)!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.monster-icon-badge{background:transparent!important}
+@media(prefers-reduced-transparency:reduce){.toolbar .search,.toolbar .select-wrap select,.toolbar .sort,.game-button,.card,.card-body,.class-chip{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(8,9,8,.92)!important}}
