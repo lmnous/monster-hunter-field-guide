@@ -140,19 +140,6 @@ dialog{background:#000;color:#f2f0e8}dialog::backdrop{background:#000e;backdrop-
 .game-logos img[src*="iceborne-title"],.game-logos img[src*="sunbreak-title"]{mix-blend-mode:screen;width:clamp(70px,11vw,130px);height:clamp(34px,5vh,48px);object-fit:contain}
 .game-logos img[src*="sunbreak-title"]{clip-path:inset(14% 8.5%)}
 
-/* Subtle full-page landscape texture, kept under a strong black wash for legibility. */
-html,body{min-height:100%;background-color:#000}
-body{background-image:linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.88)),url("assets/wilds-landscape.png");background-position:center top;background-size:cover;background-attachment:fixed;background-repeat:no-repeat}
-main{background:transparent}
-@media(max-width:760px){body{background-attachment:scroll;background-position:center top}}
 
-/* Pin the panoramic background to the viewport so it continues behind the full page. */
-html{min-height:100%;background:#000}
-body{position:relative;isolation:isolate;min-height:100vh;background:#000!important;background-image:none!important}
-body::before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;background-image:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.86)),url("assets/hunter-forge-background.jpg");background-position:center;background-size:cover;background-repeat:no-repeat}
-
-/* Root-level fixed panorama: full viewport height, continuous behind the complete roster. */
-html{min-height:100%;background-color:#000;background-image:linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.86)),url("assets/hunter-forge-background.jpg");background-position:center;background-size:auto 100vh;background-attachment:fixed;background-repeat:no-repeat}
-body{background:transparent!important;background-image:none!important;isolation:auto}
-body::before{content:none!important}
-@media(max-width:760px){html{background-size:auto 100svh;background-attachment:fixed;background-position:center top}}
+/* OLED black page background. */
+html,body{min-height:100%;background:#000!important;background-image:none!important}
