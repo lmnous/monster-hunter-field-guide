@@ -80,3 +80,9 @@ dialog[open]{display:block}
 .detail-lore a{margin-top:16px}
 @media(max-width:650px){.detail-art{height:61dvh;min-height:260px;padding:50px 3vw 6px}.detail-copy{width:94vw;padding:8px 10px 52px}.detail-lore{margin-top:20px}.detail-lore #detailLoreText{font-size:14px}}
 @media(max-height:650px){.detail-art{height:70dvh;min-height:220px}}
+
+/* Fade the artwork behind the lower detail text for readable contrast. */
+.detail-copy{position:relative;isolation:isolate}
+.detail-copy::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:-170px;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,rgba(17,18,15,0) 0%,rgba(17,18,15,.72) 95px,rgba(17,18,15,.96) 190px,#11120f 100%)}
+.detail-lore #detailLoreText{color:#f0eadb;text-shadow:0 1px 2px #000}
+@media(max-width:650px){.detail-copy::before{top:-125px;background:linear-gradient(180deg,rgba(17,18,15,0) 0%,rgba(17,18,15,.8) 65px,rgba(17,18,15,.97) 145px,#11120f 100%)}}
