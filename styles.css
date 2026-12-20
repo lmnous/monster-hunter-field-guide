@@ -171,3 +171,6 @@ body::before{content:""!important;position:fixed;z-index:-1;inset:-10px;pointer-
 .card:hover .card-img img.element-weakness-icon{transform:none!important;filter:none!important}
 .element-weakness-unknown{width:30px;height:30px;border:0;background:transparent}
 @media(max-width:650px){.element-weaknesses{gap:2px!important}.card-img img.element-weakness-icon{width:25px!important;height:25px!important;min-width:25px!important;min-height:25px!important;max-width:25px!important;max-height:25px!important}}
+
+/* Let the body background show through the page and footer. */
+main,footer{background:transparent!important;background-image:none!important}
