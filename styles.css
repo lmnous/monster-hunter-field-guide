@@ -202,3 +202,15 @@ body::before{content:none!important}
 .game-button img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;min-width:0;min-height:0;object-fit:contain;object-position:center;transform:none!important}
 .game-button:hover img{transform:none!important}
 @media(max-width:650px){.game-button{overflow:hidden}.game-button img{width:100%;height:100%;max-width:100%;max-height:100%}}
+
+
+/* Switch between the large and small monster catalogs. */
+.monster-kind-switch{display:flex;gap:8px;margin:14px 0 2px;padding:0 0 10px;border-bottom:1px solid rgba(210,198,155,.16)}
+.monster-kind-button{appearance:none;min-height:38px;padding:0 15px;background:rgba(8,9,8,.46);border:1px solid rgba(210,198,155,.18);color:#b3aa92;font:10px 'DM Mono',monospace;letter-spacing:.1em;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background .18s,border-color .18s,color .18s}
+.monster-kind-button:hover{background:rgba(24,23,18,.72);border-color:#81734c;color:#f2f0e8}
+.monster-kind-button.active{background:rgba(43,39,28,.84);border-color:#b9a46a;color:#f2f0e8;box-shadow:inset 0 -2px #b9a46a}
+.grid[data-kind="small"] .card-img{background:radial-gradient(ellipse at center,rgba(48,47,38,.72),rgba(8,9,8,.45) 72%)!important}
+.grid[data-kind="small"] .monster-portrait{object-fit:contain;object-position:center;padding:8%}
+.grid[data-kind="small"] .card{aspect-ratio:1/1;min-height:0}
+@media(max-width:650px){.monster-kind-switch{gap:6px;margin-top:11px}.monster-kind-button{flex:1;min-height:36px;padding:0 8px;font-size:9px}.grid[data-kind="small"] .monster-portrait{padding:7%}}
+@media(prefers-reduced-transparency:reduce){.monster-kind-button{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(8,9,8,.92)}}
