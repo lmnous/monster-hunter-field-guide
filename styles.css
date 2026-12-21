@@ -429,3 +429,15 @@ body::before{content:none!important}
 @media(prefers-reduced-motion:reduce){
   #introMonsterArt{transition:none}
 }
+
+
+/* Scale the Monster Hunter wordmark to visually balance the featured monster render. */
+.intro-brand{flex-basis:48%!important}
+.intro-title-logo img{
+  width:clamp(420px,42vw,700px)!important;
+  max-width:100%!important;
+}
+@media(max-width:700px){
+  .intro-brand{flex-basis:48%!important}
+  .intro-title-logo img{width:clamp(210px,46vw,340px)!important}
+}
