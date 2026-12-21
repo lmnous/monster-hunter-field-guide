@@ -187,6 +187,43 @@ function openDetail(m){
   setMonsterPageBackground(m.name || m.display_name || m.monster_name);
 const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=m.category||'Monster';pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');loadArtwork(pic,m,false);const holder=$('#detailGames');holder.innerHTML='';for(const g of m.title||[]){const label=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}else{const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback)}}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);$('#detail').showModal()}
 $('#search').addEventListener('input',render);gameSelect.addEventListener('change',render);classSelect.addEventListener('change',render);$('#sort').addEventListener('click',()=>{sortMode=SORT_MODES[(SORT_MODES.indexOf(sortMode)+1)%SORT_MODES.length];$('#sort').innerHTML=`${sortMode==='debut'?'DEBUT':sortMode==='name'?'A—Z':'CLASS'} <span>↕</span>`;$('#sort').title=`Change order (current: ${sortMode})`;render()});$('#detail .close').addEventListener('click',()=>$('#detail').close());$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}});
-all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();render();
+all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];initIntroMonsterShowcase();kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();render();
 
 
+
+
+// Rotating monster artwork in the roster header.
+function initIntroMonsterShowcase(){
+  const img=document.querySelector("#introMonsterArt");
+  const label=document.querySelector("#introMonsterName");
+  if(!img||!label||!Array.isArray(all)||!all.length)return;
+  const entries=all
+    .filter(m=>m&&m.name&&(m.art_url||Array.isArray(m.art_urls)&&m.art_urls.length))
+    .map(m=>({name:m.name,url:(m.art_urls||[]).find(u=>typeof u==="string"&&u.startsWith("assets/"))||m.art_url||(m.art_urls||[])[0]}))
+    .filter(x=>x.url);
+  if(!entries.length)return;
+  // Prefer monsters with local artwork to avoid remote-image failures.
+  const local=entries.filter(x=>x.url.startsWith("assets/"));
+  const pool=local.length>=8?local:entries;
+  let current=-1;
+  const showNext=()=>{
+    let next=current;
+    for(let tries=0;tries<pool.length&&next===current;tries++)next=Math.floor(Math.random()*pool.length);
+    current=next;
+    const item=pool[current];
+    const probe=new Image();
+    probe.onload=()=>{
+      img.classList.remove("is-visible");
+      window.setTimeout(()=>{
+        img.src=item.url;
+        img.alt=item.name+" monster artwork";
+        label.textContent=item.name.toUpperCase();
+        requestAnimationFrame(()=>img.classList.add("is-visible"));
+      },250);
+    };
+    probe.onerror=()=>{if(pool.length>1)showNext()};
+    probe.src=item.url;
+  };
+  showNext();
+  window.setInterval(showNext,6500);
+}
