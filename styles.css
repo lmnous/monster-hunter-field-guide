@@ -1164,3 +1164,32 @@ html body dialog#detail[open].has-monster-page-background{
     background-attachment:scroll!important;
   }
 }
+
+
+/* Landscape touch devices: present the catalogue in its desktop-style layout.
+   This does not affect desktop browsers or portrait phone/tablet layouts. */
+@media (orientation:landscape) and (pointer:coarse) and (min-width:500px) and (max-width:1366px){
+  main{padding:clamp(28px,4vw,64px) 5vw 30px!important}
+  .intro-row{
+    display:flex!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:28px!important;
+    margin-bottom:38px!important;
+  }
+  .intro-brand{flex:0 1 48%;min-width:0}
+  .intro-row h2{font-size:clamp(42px,5.5vw,68px)!important}
+  .intro-note{max-width:340px;margin:0!important}
+  .intro-monster-stage{flex:0 1 42%;min-width:0}
+  .toolbar{display:flex!important;flex-wrap:nowrap!important;align-items:center!important}
+  .search{flex:1 1 auto!important;min-width:180px!important}
+  .select-wrap{flex:0 1 190px!important;min-width:110px!important}
+  .select-wrap select{width:100%!important}
+  .sort{flex:0 0 auto!important}
+  .grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:12px!important}
+  .game-buttons{flex-wrap:nowrap!important}
+  .game-button{flex:0 0 116px!important;height:58px!important}
+  .monster-kind-switch{margin-top:14px!important}
+  .card-body{min-height:64px!important;padding:12px 14px 13px!important}
+  .card-body h3{font-size:18px!important}
+}
