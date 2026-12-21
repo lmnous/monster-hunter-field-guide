@@ -833,3 +833,39 @@ body::before{content:none!important}
   #detail{min-height:100vh!important;min-height:100dvh!important}
   #detail .detail-copy{padding-bottom:max(52px,7vh)!important}
 }
+
+
+/* Definitive full-viewport detail overlay sizing.
+   Keep a fixed viewport height; content scrolls inside the dialog instead
+   of allowing the dialog surface itself to shrink to its content. */
+#detail{
+  position:fixed!important;
+  inset:0!important;
+  width:100vw!important;
+  height:100vh!important;
+  height:100dvh!important;
+  min-height:100vh!important;
+  min-height:100dvh!important;
+  max-width:none!important;
+  max-height:none!important;
+  margin:0!important;
+  box-sizing:border-box!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  overscroll-behavior:contain!important;
+}
+#detail.has-monster-page-background{
+  background-color:#080a09!important;
+  background-image:linear-gradient(
+    180deg,
+    rgba(5,7,6,.22) 0%,
+    rgba(5,7,6,.48) 48%,
+    rgba(5,7,6,.78) 100%
+  ),var(--monster-page-background)!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+}
+#detail .detail-copy{
+  padding-bottom:max(72px,10vh)!important;
+}
