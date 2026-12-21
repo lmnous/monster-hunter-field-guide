@@ -606,3 +606,27 @@ body::before{content:none!important}
 .card-img.has-habitat-background .monster-portrait{z-index:1}
 .card-img.has-habitat-background:after{z-index:2;background:linear-gradient(180deg,rgba(5,7,6,.12),transparent 35%,rgba(5,7,6,.20))}
 .card-img.has-habitat-background .index,.card-img.has-habitat-background .class-chip,.card-img.has-habitat-background .monster-icon-badge,.card-img.has-habitat-background .element-weaknesses{z-index:3}
+
+
+/* Darker, softly blurred habitat layer with a top-down black fade.
+   The blur is isolated to the background so monster renders and icons stay sharp. */
+.card-img.has-habitat-background::before{
+  inset:-7%!important;
+  background-image:
+    linear-gradient(180deg,
+      rgba(0,0,0,.76) 0%,
+      rgba(0,0,0,.48) 24%,
+      rgba(0,0,0,.22) 56%,
+      rgba(0,0,0,.68) 100%),
+    var(--card-habitat-background)!important;
+  background-size:cover!important;
+  background-position:center!important;
+  filter:blur(3px) brightness(.66) saturate(.72)!important;
+  transform:scale(1.04);
+}
+.card-img.has-habitat-background::after{
+  background:linear-gradient(180deg,
+    rgba(0,0,0,.20) 0%,
+    rgba(0,0,0,.04) 38%,
+    rgba(0,0,0,.24) 100%)!important;
+}
