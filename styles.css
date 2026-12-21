@@ -1109,3 +1109,23 @@ html body dialog#detail[open].has-monster-page-background{
     background:rgba(5,16,24,.96)!important;
   }
 }
+
+
+/* Darken small-monster nameplates while retaining a subtle cool tint. */
+.grid[data-kind="small"] .card-body{
+  background:linear-gradient(110deg,rgba(3,5,6,.98),rgba(7,9,10,.96))!important;
+  border-top:1px solid rgba(130,174,190,.12)!important;
+  -webkit-backdrop-filter:blur(10px) saturate(105%)!important;
+  backdrop-filter:blur(10px) saturate(105%)!important;
+}
+.grid[data-kind="small"] .card-body h3{
+  color:#edf3f4!important;
+  text-shadow:0 1px 8px rgba(0,0,0,.5)!important;
+}
+.grid[data-kind="small"] .card-sub{color:#8da4ac!important}
+.grid[data-kind="small"] .arrow{
+  color:#9bcbd8!important;
+  text-shadow:0 0 7px rgba(91,160,181,.14)!important;
+}
+.grid[data-kind="small"] .card{border-color:rgba(105,155,174,.22)!important}
+.grid[data-kind="small"] .card:hover{border-color:rgba(126,190,211,.48)!important}
