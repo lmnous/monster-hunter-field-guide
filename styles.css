@@ -792,3 +792,44 @@ body::before{content:none!important}
   .card-sub{font-size:7px!important;margin-top:5px!important}
   .card-body .arrow{width:25px;height:25px;flex-basis:25px}
 }
+
+
+/* Fix short detail dialogs: the black field and habitat backdrop must cover
+   the entire viewport even when a monster has very little text or artwork. */
+#detail{
+  position:fixed!important;
+  inset:0!important;
+  width:100vw!important;
+  height:auto!important;
+  min-height:100vh!important;
+  min-height:100dvh!important;
+  max-height:none!important;
+  box-sizing:border-box!important;
+  margin:0!important;
+  padding:0!important;
+  overflow-x:hidden!important;
+  overflow-y:auto!important;
+  background-color:#000!important;
+  overscroll-behavior:contain;
+}
+#detail.has-monster-page-background{
+  background-color:#000!important;
+  background-attachment:fixed!important;
+  background-size:cover!important;
+  background-position:center center!important;
+  background-repeat:no-repeat!important;
+}
+#detail::backdrop{
+  background:#000!important;
+}
+#detail.has-monster-page-background::backdrop{
+  background:rgba(0,0,0,.10)!important;
+}
+#detail .detail-copy{
+  min-height:190px;
+  padding-bottom:max(64px,8vh)!important;
+}
+@media(max-width:650px){
+  #detail{min-height:100vh!important;min-height:100dvh!important}
+  #detail .detail-copy{padding-bottom:max(52px,7vh)!important}
+}
