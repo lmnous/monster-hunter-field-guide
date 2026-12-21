@@ -4,17 +4,17 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000"><meta name="description" content="A field guide to large and small monsters across the Monster Hunter games.">
   <title>HUNTER'S FIELD GUIDE — Monster Hunter Database</title>
-  <link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css?v=32">
+  <link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
   <main id="top" class="roster-page">
     <section class="intro-row"><div class="intro-brand"><p class="eyebrow">THE BESTIARY</p><h2 class="intro-title-logo"><img src="assets/weblogo.png" alt="Monster Hunter"></h2></div><div class="intro-monster-stage" aria-label="Featured Monster Hunter artwork"><div class="intro-monster-glow"></div><img id="introMonsterArt" alt="" aria-hidden="true"><span id="introMonsterName" class="intro-monster-name"></span></div></section>
     <section class="toolbar" aria-label="Roster filters"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a monster…" autocomplete="off"><kbd>/</kbd></label><label class="select-wrap"><span class="sr-only">Game</span><select id="game"><option value="">ALL GAMES</option></select></label><label class="select-wrap"><span class="sr-only">Class</span><select id="class"><option value="">ALL CLASSES</option></select></label><button id="sort" class="sort" title="Change roster order (current: debut)">DEBUT <span>↕</span></button></section>
     <section class="advanced-filter-wrap" aria-label="Advanced monster filters">
-      <button id="advancedToggle" class="advanced-toggle" type="button" aria-expanded="false" aria-controls="advancedPanel">
+      <button id="advancedToggle" class="advanced-toggle" type="button" aria-expanded="true" aria-controls="advancedPanel">
         <span><span class="filter-glyph">☷</span> ADVANCED FILTERS</span><span id="advancedCount" class="advanced-count">0 ACTIVE</span><span class="advanced-chevron">＋</span>
       </button>
-      <div id="advancedPanel" class="advanced-panel" hidden>
+      <div id="advancedPanel" class="advanced-panel">
         <p class="advanced-subtitle">Narrow down the field guide with specific monster attributes.</p>
         <div class="advanced-filter-grid">
           <label class="advanced-field"><span>ORIGIN GAME</span><select id="originFilter"><option value="">ALL ORIGINS</option></select></label>
