@@ -467,3 +467,89 @@ body::before{content:none!important}
 .clear-advanced:hover{border-color:var(--acid);color:var(--acid)}
 @media(max-width:900px){.advanced-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.advanced-filter-grid{grid-template-columns:1fr}.advanced-panel{padding:12px}.advanced-filter-footer{align-items:flex-start;flex-direction:column}}
+
+
+/* Soft rounded black-card filter design, matching the supplied reference. */
+.advanced-filter-wrap{
+  margin:16px 0 18px!important;
+  padding:0 0 2px;
+  border:1px solid rgba(255,255,255,.14)!important;
+  border-radius:14px!important;
+  background:#080909!important;
+  box-shadow:0 12px 35px rgba(0,0,0,.22);
+  overflow:visible!important;
+}
+.advanced-toggle{
+  height:auto!important;
+  min-height:54px;
+  padding:16px 18px 6px!important;
+  justify-content:flex-start!important;
+  gap:12px;
+  color:#f0f0f0!important;
+  font:600 18px 'DM Sans',sans-serif!important;
+  letter-spacing:-.02em!important;
+}
+.advanced-toggle>span:first-child{gap:0!important}
+.filter-glyph{display:none!important}
+.advanced-count{
+  margin-left:auto!important;
+  margin-right:0!important;
+  color:#aaa!important;
+  font:11px 'DM Sans',sans-serif!important;
+  letter-spacing:0!important;
+}
+.advanced-chevron{display:none!important}
+.advanced-panel{padding:8px 18px 18px!important;border:0!important}
+.advanced-subtitle{margin:0 0 16px;color:#c4c4c4;font:12px 'DM Sans',sans-serif;letter-spacing:0}
+.advanced-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 16px!important}
+.advanced-field{gap:7px!important;color:#cfcfcf!important;font:600 12px 'DM Sans',sans-serif!important;letter-spacing:0!important}
+.advanced-field>span{font-size:12px}
+.advanced-field select:not([multiple]){
+  min-height:42px!important;
+  border:1px solid rgba(255,255,255,.17)!important;
+  border-radius:999px!important;
+  background:#080909!important;
+  color:#eee!important;
+  padding:0 15px!important;
+  font:12px 'DM Sans',sans-serif!important;
+  outline:none;
+}
+.advanced-field select:not([multiple]):focus,.advanced-multi-trigger:focus{border-color:#777!important}
+.advanced-source-select{display:none!important}
+.advanced-multi{position:relative;min-width:0}
+.advanced-multi-trigger{
+  width:100%;min-height:42px;padding:0 15px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  border:1px solid rgba(255,255,255,.17);border-radius:999px;
+  background:#080909;color:#eee;text-align:left;
+  font:12px 'DM Sans',sans-serif;cursor:pointer;
+}
+.advanced-multi-trigger span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.advanced-multi-trigger span:last-child{color:#aaa;font-size:17px}
+.advanced-multi-menu{
+  display:none;position:absolute;top:calc(100% + 7px);left:0;right:0;z-index:50;
+  max-height:230px;overflow:auto;padding:7px;
+  border:1px solid rgba(255,255,255,.16);border-radius:12px;
+  background:#101111;box-shadow:0 14px 35px rgba(0,0,0,.6);
+}
+.advanced-multi.is-open .advanced-multi-menu{display:block}
+.advanced-multi-option{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:7px;color:#eee;font:12px 'DM Sans',sans-serif;cursor:pointer}
+.advanced-multi-option:hover{background:#ffffff12}
+.advanced-multi-option input{accent-color:#c9b77b}
+.advanced-data-note{
+  margin-top:16px!important;padding:10px 12px!important;
+  border:0!important;border-radius:8px!important;
+  background:#ffffff08!important;color:#aaa!important;
+  font:11px 'DM Sans',sans-serif!important;
+}
+.advanced-data-note strong{color:#ddd!important}
+.advanced-filter-footer{margin-top:14px!important;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.active-filter-chip{border-radius:999px!important;background:#ffffff0c!important;border:1px solid #ffffff20!important;color:#ddd!important;font:10px 'DM Sans',sans-serif!important}
+.clear-advanced{border-radius:999px!important;border:1px solid rgba(255,255,255,.18)!important;padding:8px 13px!important;color:#ccc!important;font:10px 'DM Sans',sans-serif!important}
+.clear-advanced:hover{border-color:#888!important;color:#fff!important}
+@media(max-width:640px){
+ .advanced-filter-grid{grid-template-columns:1fr!important}
+ .advanced-toggle{font-size:16px!important;padding:14px 14px 5px!important}
+ .advanced-panel{padding:8px 14px 14px!important}
+ .advanced-filter-footer{align-items:flex-start!important;flex-direction:column}
+}
