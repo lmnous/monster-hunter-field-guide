@@ -332,3 +332,25 @@ body::before{content:none!important}
   background-repeat:no-repeat!important;
 }
 #detail.has-monster-page-background::before{display:none!important}
+
+
+/* Keep monster cutout artwork above the blurred/faded information backdrop. */
+#detail .detail-art{
+  position:relative!important;
+  z-index:3!important;
+  isolation:isolate;
+}
+#detail .detail-art img,
+#detail .detail-art #detailImage{
+  position:relative;
+  z-index:1;
+}
+#detail .detail-copy{
+  position:relative!important;
+  z-index:1!important;
+  isolation:isolate;
+}
+#detail .detail-copy::before{
+  z-index:-1!important;
+  pointer-events:none!important;
+}
