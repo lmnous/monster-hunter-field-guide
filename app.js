@@ -24,19 +24,18 @@ function confirmedHabitats(m){
   const text=String(m.lore||"").toLowerCase();
   return HABITAT_NAMES.filter(name=>text.includes(name.toLowerCase()));
 }
-function familyType(m){
-  const n=String(m.name||"");
-  if(/\b(rare species)\b/i.test(n)||/^(Gold|Silver) Rathalos$/.test(n)||n==="Gold Rathian")return "rare";
-  if(/\b(subspecies)\b/i.test(n)||/^(Azure|Pink) Rathian$/.test(n)||/^(Azure|Pink) Rathalos$/.test(n))return "subspecies";
-  if(/\b(variant)\b/i.test(n)||/^(Furious|Savage|Brute|Ruiner|Seething|Raging|Frostfang|Scarred)\b/.test(n))return "variant";
-  return "base";
-}
+function familyRecord(m){return (window.MONSTER_FAMILY_DATA||{})[m.name]||{type:"base",parent:m.name,familyId:String(m.name||"").toLowerCase().replace(/[^a-z0-9]+/g,"-")}}
+function familyType(m){return familyRecord(m).type}
 function selectedValues(id){const el=document.getElementById(id);return el?[...el.selectedOptions].map(o=>o.value):[]}
 function setupAdvancedFilters(){
   const origin=document.getElementById("originFilter"),habitat=document.getElementById("habitatFilter");
   if(!origin||!habitat)return;
   const origins=[...new Set(all.map(m=>(m.title||[])[0]).filter(Boolean))].sort((x,y)=>GAME_ORDER.indexOf(x)-GAME_ORDER.indexOf(y));
   for(const code of origins){const opt=document.createElement("option");opt.value=code;opt.textContent=GAME_NAMES[code]||code;origin.append(opt)}
+  const familySelect=document.getElementById("relatedFilter");
+  const familyCounts=new Map();
+  all.forEach(m=>{const f=familyRecord(m);familyCounts.set(f.familyId,(familyCounts.get(f.familyId)||0)+1)});
+  [...new Set(all.map(m=>familyRecord(m)).filter(f=>familyCounts.get(f.familyId)>1).map(f=>JSON.stringify({id:f.familyId,name:f.parent})))].map(JSON.parse).sort((x,y)=>x.name.localeCompare(y.name)).forEach(f=>{const opt=document.createElement("option");opt.value=f.id;opt.textContent=f.name;familySelect.append(opt)});
   const habitats=[...new Set(all.flatMap(confirmedHabitats))].sort();
   for(const name of habitats){const opt=document.createElement("option");opt.value=name;opt.textContent=name;habitat.append(opt)}
   document.querySelectorAll(".advanced-multi").forEach(widget=>{
@@ -56,12 +55,12 @@ function setupAdvancedFilters(){
     trigger.addEventListener("click",()=>{const open=widget.classList.toggle("is-open");document.querySelectorAll(".advanced-multi").forEach(other=>{if(other!==widget)other.classList.remove("is-open")});trigger.setAttribute("aria-expanded",String(open))});
     widget.refresh=refresh;
   });
-  ["originFilter","variantFilter"].forEach(id=>document.getElementById(id).addEventListener("change",render));
+  ["originFilter","variantFilter","relatedFilter"].forEach(id=>document.getElementById(id).addEventListener("change",render));
   document.addEventListener("click",event=>{if(!event.target.closest(".advanced-multi"))document.querySelectorAll(".advanced-multi").forEach(w=>w.classList.remove("is-open"))});
   const toggle=document.getElementById("advancedToggle"),panel=document.getElementById("advancedPanel");
   toggle.addEventListener("click",()=>{const open=panel.hidden;panel.hidden=!open;toggle.setAttribute("aria-expanded",String(open));toggle.querySelector(".advanced-chevron").textContent=open?"−":"＋"});
   document.getElementById("clearAdvanced").addEventListener("click",()=>{
-    ["originFilter","elementFilter","habitatFilter","variantFilter"].forEach(id=>{const el=document.getElementById(id);if(el.multiple)[...el.options].forEach(o=>o.selected=false);else el.value=""});
+    ["originFilter","elementFilter","habitatFilter","variantFilter","relatedFilter"].forEach(id=>{const el=document.getElementById(id);if(el.multiple)[...el.options].forEach(o=>o.selected=false);else el.value=""});
     document.querySelectorAll(".advanced-multi").forEach(w=>w.refresh&&w.refresh());render();
   });
 }
@@ -69,15 +68,17 @@ function applyAdvancedFilters(list){
   const origin=document.getElementById("originFilter")?.value||"";
   const elements=selectedValues("elementFilter"),habitats=selectedValues("habitatFilter");
   const family=document.getElementById("variantFilter")?.value||"";
+  const related=document.getElementById("relatedFilter")?.value||"";
   return list.filter(m=>
     (!origin||(m.title||[])[0]===origin)&&
     (!elements.length||elements.some(e=>(m.weakness_elements||[]).includes(e)))&&
     (!habitats.length||habitats.some(h=>confirmedHabitats(m).includes(h)))&&
-    (!family||familyType(m)===family)
+    (!family||familyType(m)===family)&&
+    (!related||familyRecord(m).familyId===related)
   );
 }
 function updateAdvancedFilterSummary(){
-  const ids=["originFilter","elementFilter","habitatFilter","variantFilter"];
+  const ids=["originFilter","elementFilter","habitatFilter","variantFilter","relatedFilter"];
   const chips=document.getElementById("activeFilterChips");
   if(!chips)return;
   const entries=[];
@@ -86,7 +87,8 @@ function updateAdvancedFilterSummary(){
   selectedValues("elementFilter").forEach(x=>entries.push(x+" weakness"));
   selectedValues("habitatFilter").forEach(x=>entries.push(x));
   const family=document.getElementById("variantFilter")?.value;
-  if(family)entries.push(({base:"Base species",subspecies:"Subspecies",rare:"Rare species",variant:"Variants"})[family]);
+  if(family)entries.push(({base:"Base species",subspecies:"Subspecies",rare:"Rare species",variant:"Variants",deviant:"Deviants",apex:"Apex",special:"Special species",origin:"Origin species",risen:"Risen",guardian:"Guardians",radiant:"Radiant species",crossover:"Crossover"})[family]);
+  const related=document.getElementById("relatedFilter")?.selectedOptions[0];if(related&&related.value)entries.push("Family: "+related.textContent);
   document.getElementById("advancedCount").textContent=entries.length+" ACTIVE";
   chips.innerHTML="";
   entries.forEach(label=>{const chip=document.createElement("span");chip.className="active-filter-chip";chip.textContent=label;chips.append(chip)});
