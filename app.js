@@ -167,8 +167,21 @@ function setMonsterPageBackground(monsterName) {
   const dialog = document.querySelector("#detail");
   if (!dialog) return;
   const imagePath = getMonsterPageBackground(monsterName);
-  if (imagePath) { dialog.classList.add("has-monster-page-background"); dialog.style.setProperty("--monster-page-background", `url("${imagePath}")`); }
-  else { dialog.classList.remove("has-monster-page-background"); dialog.style.removeProperty("--monster-page-background"); }
+  if (imagePath) {
+    dialog.classList.add("has-monster-page-background");
+    dialog.style.setProperty("--monster-page-background", `url("${imagePath}")`);
+    dialog.style.backgroundImage = `linear-gradient(180deg,rgba(5,7,6,.22) 0%,rgba(5,7,6,.48) 48%,rgba(5,7,6,.78) 100%), url("${imagePath}")`;
+    dialog.style.backgroundSize = "cover";
+    dialog.style.backgroundPosition = "center";
+    dialog.style.backgroundRepeat = "no-repeat";
+  } else {
+    dialog.classList.remove("has-monster-page-background");
+    dialog.style.removeProperty("--monster-page-background");
+    dialog.style.removeProperty("background-image");
+    dialog.style.removeProperty("background-size");
+    dialog.style.removeProperty("background-position");
+    dialog.style.removeProperty("background-repeat");
+  }
 }
 function openDetail(m){
   setMonsterPageBackground(m.name || m.display_name || m.monster_name);
