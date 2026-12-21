@@ -1129,3 +1129,25 @@ html body dialog#detail[open].has-monster-page-background{
 }
 .grid[data-kind="small"] .card{border-color:rgba(105,155,174,.22)!important}
 .grid[data-kind="small"] .card:hover{border-color:rgba(126,190,211,.48)!important}
+
+
+/* iPad/tablet portrait: avoid height-driven enlargement of location art.
+   Fit the image to the screen width and let the unused area remain dark,
+   rather than aggressively cropping and enlarging a low-resolution source. */
+@media (min-width:700px) and (max-width:1200px) and (orientation:portrait){
+  html body dialog#detail[open].has-monster-page-background{
+    background-size:100% auto!important;
+    background-position:center top!important;
+    background-repeat:no-repeat!important;
+    background-color:#050706!important;
+    background-attachment:scroll!important;
+  }
+}
+/* Keep location detail crisp on touch devices: no filter-based softening. */
+@media (pointer:coarse){
+  html body dialog#detail[open].has-monster-page-background{
+    filter:none!important;
+    -webkit-filter:none!important;
+    image-rendering:auto!important;
+  }
+}
