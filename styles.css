@@ -441,3 +441,29 @@ body::before{content:none!important}
   .intro-brand{flex-basis:48%!important}
   .intro-title-logo img{width:clamp(210px,46vw,340px)!important}
 }
+
+
+/* Advanced monster filter panel */
+.advanced-filter-wrap{margin:12px 0 0;border:1px solid var(--line);background:rgba(8,12,10,.68)}
+.advanced-toggle{width:100%;height:44px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;background:transparent;border:0;color:var(--ink);font:10px 'DM Mono',monospace;letter-spacing:.1em;cursor:pointer}
+.advanced-toggle>span:first-child{display:flex;align-items:center;gap:10px}
+.filter-glyph{font-size:17px;color:var(--acid)}
+.advanced-count{margin-left:auto;margin-right:18px;color:var(--acid);font-size:9px}
+.advanced-chevron{font-size:17px;color:var(--acid)}
+.advanced-panel{padding:18px;border-top:1px solid var(--line)}
+.advanced-panel[hidden]{display:none}
+.advanced-filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.advanced-field{display:flex;flex-direction:column;gap:8px;min-width:0;color:#c6cbbf;font:9px 'DM Mono',monospace;letter-spacing:.08em}
+.advanced-field select{width:100%;min-height:42px;background:#101713;border:1px solid #465047;color:var(--ink);padding:9px;font:11px 'DM Sans',sans-serif;letter-spacing:0}
+.advanced-field select[multiple]{height:116px}
+.advanced-field option{padding:4px}
+.advanced-field small{color:var(--muted);font:10px 'DM Sans',sans-serif;letter-spacing:0;line-height:1.4}
+.advanced-data-note{margin-top:16px;padding:10px 12px;border-left:2px solid #a18c50;background:#ffffff08;color:#aeb5a8;font:11px 'DM Sans',sans-serif;line-height:1.6}
+.advanced-data-note strong{color:#d7c58d}
+.advanced-filter-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
+.active-filter-chips{display:flex;gap:6px;flex-wrap:wrap}
+.active-filter-chip{padding:5px 8px;background:#d9f36b18;border:1px solid #d9f36b55;color:#e5edc8;font:9px 'DM Mono',monospace}
+.clear-advanced{background:transparent;border:1px solid var(--line);padding:8px 10px;color:#c7c9bd;font:9px 'DM Mono',monospace;cursor:pointer}
+.clear-advanced:hover{border-color:var(--acid);color:var(--acid)}
+@media(max-width:900px){.advanced-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.advanced-filter-grid{grid-template-columns:1fr}.advanced-panel{padding:12px}.advanced-filter-footer{align-items:flex-start;flex-direction:column}}
