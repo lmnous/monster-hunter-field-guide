@@ -321,3 +321,13 @@ body::before{content:none!important}
 #detail.has-monster-page-background .detail-copy{
   background:transparent!important;
 }
+
+/* Reliable locale image paint directly on the dialog's browser top layer. */
+#detail.has-monster-page-background{
+  background-color:#090b09!important;
+  background-image:linear-gradient(180deg,rgba(5,7,6,.22) 0%,rgba(5,7,6,.48) 48%,rgba(5,7,6,.78) 100%),var(--monster-page-background)!important;
+  background-size:cover!important;
+  background-position:center!important;
+  background-repeat:no-repeat!important;
+}
+#detail.has-monster-page-background::before{display:none!important}
