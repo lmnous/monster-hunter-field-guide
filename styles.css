@@ -1151,3 +1151,16 @@ html body dialog#detail[open].has-monster-page-background{
     image-rendering:auto!important;
   }
 }
+
+
+/* iPad/tablet landscape: fit location art to viewport height instead of cover-cropping.
+   Keep the overlay stretched across the dialog; leave desktop and portrait rules unchanged. */
+@media (min-width:700px) and (max-width:1366px) and (orientation:landscape){
+  html body dialog#detail[open].has-monster-page-background{
+    background-size:100% 100%,auto 100%!important;
+    background-position:center center,center top!important;
+    background-repeat:no-repeat,no-repeat!important;
+    background-color:#050706!important;
+    background-attachment:scroll!important;
+  }
+}
