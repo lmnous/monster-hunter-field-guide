@@ -1,0 +1,161 @@
+const GAME_NAMES={MHFU:'Monster Hunter Freedom Unite',MH3U:'Monster Hunter 3 Ultimate',MH4U:'Monster Hunter 4 Ultimate',MHGU:'Monster Hunter Generations Ultimate',MHW:'Monster Hunter: World',MHWI:'Monster Hunter World: Iceborne',MHR:'Monster Hunter Rise',MHSB:'Monster Hunter Rise: Sunbreak',MHWilds:'Monster Hunter Wilds',MHOutlanders:'Monster Hunter Outlanders',MHST:'Monster Hunter Stories',MHST2:'Monster Hunter Stories 2'};
+const GAME_LOGOS={
+  MHFU:'https://static.wikia.nocookie.net/monsterhunter/images/9/92/Logo-MHFU.png/revision/latest?cb=20100101125755',
+  MH3U:'https://static.wikia.nocookie.net/monsterhunter/images/8/8b/Logo-MH3U.png/revision/latest/scale-to-width-down/500?cb=20120914171355',
+  MH4U:'https://static.wikia.nocookie.net/monsterhunter/images/1/1f/Logo-MH4U.png/revision/latest/scale-to-width-down/500?cb=20260220174612',
+  MHGU:'https://static.wikia.nocookie.net/monsterhunter/images/4/40/Logo-MHGU.png/revision/latest/scale-to-width-down/500?cb=20180613145108',
+  MHW:'https://static.wikia.nocookie.net/monsterhunter/images/4/42/Logo-MHW.png/revision/latest/scale-to-width-down/500?cb=20170613042934',
+  MHR:'https://static.wikia.nocookie.net/monsterhunter/images/b/b6/Logo-MHRise.png/revision/latest/scale-to-width-down/500?cb=20210110205840',
+  MHWilds:'https://static.wikia.nocookie.net/monsterhunter/images/5/50/Logo-MHWilds.png/revision/latest/scale-to-width-down/500?cb=20250404185004',
+  MHOutlanders:'monster-hunter-outlanders-logo.png',
+  MHWI:'assets/iceborne-title.png',MHSB:'assets/sunbreak-title.png',
+  MHST: 'assets/mhst-title.webp',
+MHST2: 'assets/mhst2-title.png'
+};
+const ELEMENT_ICON={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
+const CLASS_NAMES={};const GAME_ORDER=['MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHOutlanders','MHST','MHST2'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
+const $=s=>document.querySelector(s),grid=$('#grid'),gameSelect=$('#game'),classSelect=$('#class'),gameButtons=$('#gameButtons'),kindButtons=document.querySelectorAll('.monster-kind-button');
+function pretty(raw){return raw.name}
+function matchesLarge(m){return m.kind!=='small'}
+const SMALL_ART_FILES=Object.fromEntries(`Altaroth|MHRS-Altaroth Render.png
+Anteka|https://monsterhunterwiki.org/images/6/63/MHRS-Anteka_Render.png
+Apceros|MHWorld-Apceros Render.png
+Aptonoth|MHWI-Aptonoth Render.png
+Baggi|MHRS-Baggi Render.png
+Barnos|MHWI-Barnos Render.png
+Baunos|MHWilds-Baunos Render 001.webp
+Blango|MHWilds-Blango Render 001.webp
+Bnahabra|MHRS-Bnahabra Render.png
+Boaboa|MHWI-Boaboa Render.png
+Boggi|MHRS-Boggi Render 001.webp
+Bombadgy|MHRS-Bombadgy Render.png
+Bulaqchi|MHWilds-Bulaqchi Render 001.webp
+Bullfango|MHRS-Bullfango Render.png
+Ceanataur|MHRS-Ceanataur Render 001.webp
+Cephalos|2ndGen-Cephalos Render.png
+Ceratonoth|MHWilds-Ceratonoth Render 001.webp
+Comaqchi|MHWilds-Comaqchi Render 001.webp
+Conga|MHWilds-Conga Render 001.webp
+Cortos|MHWI-Cortos Render.png
+Dalthydon|MHWilds-Dalthydon Render 001.webp
+Delex|MHRS-Delex Render.png
+Epioth|MH3U-Epioth Render 001.webpAnteka
+Felyne|MHRS-Felyne Render.png
+Gajalaka|MHWI-Gajalaka Render.png
+Gajau|MHRS-Gajau Render.png
+Gargwa|MHRS-Gargwa Render.png
+Gajios|MHWilds-Gajios Render 001.webp
+Gastodon|MHWI-Gastodon Render.png
+Gelidron|MHWilds-Gelidron Render 001.webp
+Genprey|MH4U-Genprey Render.png
+Giaprey|2ndGen-Giaprey Render.png
+Giggi|MH3U-Giggi Render.png
+Girros|MHWI-Girros Render.png
+Gowngoat|MHRS-Gowngoat Render 001.webp
+Great Dracophage Bug|MHST2-Great Dracophage Bug Render.png
+Great Thunderbug|MHST2-Great Thunderbug Render.png
+Grimalkyne|MHWI-Grimalkyne Render.png
+Guardian Seikret|MHWilds-Guardian Seikret Render 001.webp
+Harpios|MHWilds-Harpios Render 001.webp
+Hermitaur|MHRS-Hermitaur Render 001.webp
+Hornetaur|MHWI-Hornetaur Render 001.png
+Ioprey|MH4U-Ioprey Render.png
+Izuchi|MHRS-Izuchi Render.png
+Jaggi|MHRS-Jaggi Render.png
+Jaggia|MHRS-Jaggia Render.png
+Jagras|MHRS-Jagras Render.png
+Kelbi|MHRS-Kelbi Render.png
+Kestodon|MHRS-Kestodon Render.png
+Konchu|MH4U-Konchu Render.png
+Kranodath|MHWilds-Kranodath Render 001.webp
+Larinoth|MHGU-Larinoth Render.png
+Ludroth|MHRS-Ludroth Render.png
+Maccao|MHGU-Maccao Render.png
+Melynx|MHRS-Melynx Render.png
+Mernos|MHWI-Mernos Render.png
+Moofah|MHGU-Moofah Render.png
+Mosswine|MHWI-Mosswine Render.webp
+Nerscylla Hatchling|MHWilds-Nerscylla Hatchling Render 001.webp
+Noios|MHWI-Noios Render.png
+Piragill|MHWilds-Piragill Render 001.webp
+Popo|MHRS-Popo Render.png
+Porkeplume|MHWilds-Porkeplume Render 001.webp
+Pyrantula|MHRS-Pyrantula Render 001.png
+Rachnoid|MHRS-Rachnoid Render.png
+Rafma|MHWilds-Rafma Render 001.webp
+Raphinos|MHWI-Raphinos Render.png
+Remobra|MHRS-Remobra Render.png
+Rhenoplos|MHRS-Rhenoplos Render.png
+Shakalaka|MH2-Shakalaka Render 001.png
+Shamos|MHWI-Shamos Render.png
+Slagtoth|MHRS-Slagtoth Render.png
+Talioth|MHWilds-Talioth Render 001.webp
+Uroktor|MHRS-Uroktor Render 001.webp
+Velociprey|Exoprimal Velociprey Render 001.png
+Vespoid|MHWilds-Vespoid Render 001.webp
+Wroggi|MHRS-Wroggi Render.png
+Wulg|MHWI-Wulg Render.png
+Zamite|MHRS-Zamite Render.png`.split('\n').map(line=>line.trim().split('|')));
+for(const [variant,base] of [['Radiant Gajau','Gajau'],['Radiant Girros','Girros'],['Radiant Hornetaur','Hornetaur'],['Radiant Jagras','Jagras'],['Radiant Kestodon','Kestodon'],['Radiant Mernos','Mernos'],['Radiant Raphinos','Raphinos'],['Radiant Shamos','Shamos'],['Radiant Vespoid','Vespoid']])SMALL_ART_FILES[variant]=SMALL_ART_FILES[base];
+
+function artCandidates(m) {
+  const file = m.kind === 'small' && SMALL_ART_FILES[m.name];
+
+  // Preferred artwork from the existing override map
+  const preferred = file
+    ? [
+        file.startsWith('https://')
+          ? file
+          : 'https://monsterhunterwiki.org/wiki/Special:FilePath/' +
+            encodeURIComponent(file)
+      ]
+    : [];
+
+  
+// Prioritize local artwork before external URLs
+const local = [
+    m.art_url,
+    ...(m.art_urls || [])
+].filter(url =>
+    typeof url === 'string' &&
+    !/^https?:\/\//i.test(url)
+);
+
+const candidates = [
+    ...local,
+    ...preferred,
+    ...(m.art_urls || []),
+    m.art_url
+].filter(Boolean);
+
+
+  const expanded = [];
+
+  for (const url of candidates) {
+    expanded.push(url);
+
+    // Try alternative image formats
+    if (/\.webp(?:\?|#|$)/i.test(url)) {
+      expanded.push(
+        url.replace(/\.webp(?=\?|#|$)/i, '.png')
+      );
+    } else if (/\.png(?:\?|#|$)/i.test(url)) {
+      expanded.push(
+        url.replace(/\.png(?=\?|#|$)/i, '.webp')
+      );
+    }
+  }
+
+  return [...new Set(expanded)].map(imageUrl);
+}
+
+function loadArtwork(img,m,hideOnFailure=false){const urls=artCandidates(m);img.referrerPolicy='no-referrer';let i=0;img.onerror=()=>{i++;if(i<urls.length){img.src=urls[i];return}if(hideOnFailure)img.style.display='none';else img.classList.add('fallback')};if(urls.length)img.src=urls[0];else if(hideOnFailure)img.style.display='none'}
+function iconUrl(m){return m.icon_url||''}
+function imageUrl(url){if(!url||!/^https?:\/\//i.test(url))return url||'';if(/^https?:\/\/monsterhunterwiki\.org\/wiki\/Special:FilePath\//i.test(url))return url;return 'https://images.weserv.nl/?url='+encodeURIComponent(url.replace(/^https?:\/\//i,''))}
+function hydrate(){const games=[...new Set(all.flatMap(m=>m.title||[]))];for(const g of games){const o=document.createElement('option');o.value=g;o.textContent=(GAME_NAMES[g]||g).toUpperCase();gameSelect.append(o)}for(const g of GAME_ORDER.filter(g=>games.includes(g))){const b=document.createElement('button');b.type='button';b.className='game-button';b.dataset.game=g;b.setAttribute('aria-label','Show monsters from '+(GAME_NAMES[g]||g));b.title=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.src=imageUrl(GAME_LOGOS[g]);logo.alt='';logo.loading='lazy';logo.onerror=()=>{b.textContent='';const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)};b.append(logo)}else{const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)}b.addEventListener('click',()=>{gameSelect.value=gameSelect.value===g?'':g;render()});gameButtons.append(b)}const cats=[...new Set(all.map(m=>m.category))].sort((a,b)=>(CLASS_NAMES[a]||a).localeCompare(CLASS_NAMES[b]||b));for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=(CLASS_NAMES[c]||c).toUpperCase();classSelect.append(o)}}
+function render(){const q=$('#search').value.toLocaleLowerCase(),g=gameSelect.value,c=classSelect.value;filtered=all.filter(m=>(activeKind==='small'?m.kind==='small':matchesLarge(m))&&(!q||pretty(m).toLowerCase().includes(q)||m.name.toLowerCase().includes(q)||(m.aliases||[]).some(a=>a.toLowerCase().includes(q))||(m.category||'').toLowerCase().includes(q))&&(!g||(m.title||[]).includes(g))&&(!c||m.category===c));const firstGame=m=>Math.min(...(m.title||[]).map(g=>{const i=GAME_ORDER.indexOf(g);return i<0?GAME_ORDER.length:i}));filtered.sort((a,b)=>{if(sortMode==='class')return (a.category||'').localeCompare(b.category||'')||pretty(a).localeCompare(pretty(b));if(sortMode==='name')return pretty(a).localeCompare(pretty(b));return firstGame(a)-firstGame(b)||pretty(a).localeCompare(pretty(b))});grid.dataset.kind=activeKind;$('#count').textContent=`${filtered.length} ${activeKind.toUpperCase()} MONSTERS · ${all.filter(m=>activeKind==='small'?m.kind==='small':matchesLarge(m)).length} IN THE FIELD GUIDE`;kindButtons.forEach(b=>{const active=b.dataset.kind===activeKind;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});$('#empty').hidden=filtered.length>0;gameButtons.querySelectorAll('.game-button').forEach(b=>{const active=b.dataset.game===gameSelect.value;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});grid.innerHTML='';const frag=document.createDocumentFragment();for(const m of filtered){const name=pretty(m),card=document.createElement('article');card.className='card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${name}`);const weaknesses=(m.weakness_elements||[]).map(e=>`<img class="element-weakness-icon" src="assets/element-${ELEMENT_ICON[e]}.svg" alt="${e} weakness" title="${e} weakness">`).join('');card.innerHTML=`<div class="card-img"><img class="monster-portrait" loading="lazy" alt="${name} artwork"><span class="index">${String(m.monster_id).slice(-3).toUpperCase()}</span><span class="class-chip">${m.category||'Monster'}</span><img class="monster-icon-badge" loading="lazy" src="${imageUrl(iconUrl(m))}" alt="${name} in-game icon"><div class="element-weaknesses" aria-label="${name} elemental weaknesses">${weaknesses||'<span class="element-weakness-unknown" title="Elemental weakness data unavailable">?</span>'}</div></div><div class="card-body"><div><h3>${name}</h3><div class="card-sub">${(m.title||[]).length} GAME APPEARANCES</div></div><span class="arrow">↗</span></div>`;const portrait=card.querySelector('.monster-portrait'),badge=card.querySelector('.monster-icon-badge');portrait.referrerPolicy='no-referrer';let portraitIndex=0;const portraitUrls=artCandidates(m);portrait.onerror=()=>{portraitIndex++;if(portraitIndex<portraitUrls.length)portrait.src=portraitUrls[portraitIndex];else portrait.style.display='none'};if(portraitUrls.length)portrait.src=portraitUrls[0];else portrait.style.display='none';badge.onerror=()=>{badge.onerror=null;badge.style.display='none'};card.addEventListener('click',()=>openDetail(m));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(m)}});frag.append(card)}grid.append(frag)}
+function openDetail(m){const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=m.category||'Monster';pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');loadArtwork(pic,m,false);const holder=$('#detailGames');holder.innerHTML='';for(const g of m.title||[]){const label=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}else{const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback)}}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);$('#detail').showModal()}
+$('#search').addEventListener('input',render);gameSelect.addEventListener('change',render);classSelect.addEventListener('change',render);$('#sort').addEventListener('click',()=>{sortMode=SORT_MODES[(SORT_MODES.indexOf(sortMode)+1)%SORT_MODES.length];$('#sort').innerHTML=`${sortMode==='debut'?'DEBUT':sortMode==='name'?'A—Z':'CLASS'} <span>↕</span>`;$('#sort').title=`Change order (current: ${sortMode})`;render()});$('#detail .close').addEventListener('click',()=>$('#detail').close());$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}});
+all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();render();
+
+
