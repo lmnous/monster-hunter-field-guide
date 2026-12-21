@@ -4,12 +4,27 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000"><meta name="description" content="A field guide to large and small monsters across the Monster Hunter games.">
   <title>HUNTER'S FIELD GUIDE — Monster Hunter Database</title>
-  <link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css?v=30">
+  <link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="stylesheet" href="styles.css?v=31">
 </head>
 <body>
   <main id="top" class="roster-page">
     <section class="intro-row"><div class="intro-brand"><p class="eyebrow">THE BESTIARY</p><h2 class="intro-title-logo"><img src="assets/weblogo.png" alt="Monster Hunter"></h2></div><div class="intro-monster-stage" aria-label="Featured Monster Hunter artwork"><div class="intro-monster-glow"></div><img id="introMonsterArt" alt="" aria-hidden="true"><span id="introMonsterName" class="intro-monster-name"></span></div></section>
     <section class="toolbar" aria-label="Roster filters"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Find a monster…" autocomplete="off"><kbd>/</kbd></label><label class="select-wrap"><span class="sr-only">Game</span><select id="game"><option value="">ALL GAMES</option></select></label><label class="select-wrap"><span class="sr-only">Class</span><select id="class"><option value="">ALL CLASSES</option></select></label><button id="sort" class="sort" title="Change roster order (current: debut)">DEBUT <span>↕</span></button></section>
+    <section class="advanced-filter-wrap" aria-label="Advanced monster filters">
+      <button id="advancedToggle" class="advanced-toggle" type="button" aria-expanded="false" aria-controls="advancedPanel">
+        <span><span class="filter-glyph">☷</span> ADVANCED FILTERS</span><span id="advancedCount" class="advanced-count">0 ACTIVE</span><span class="advanced-chevron">＋</span>
+      </button>
+      <div id="advancedPanel" class="advanced-panel" hidden>
+        <div class="advanced-filter-grid">
+          <label class="advanced-field"><span>ORIGIN GAME</span><select id="originFilter"><option value="">ALL ORIGINS</option></select></label>
+          <label class="advanced-field"><span>ELEMENTAL WEAKNESS</span><select id="elementFilter" multiple size="5"><option>Fire</option><option>Water</option><option>Thunder</option><option>Ice</option><option>Dragon</option></select><small>Ctrl-click to select multiple</small></label>
+          <label class="advanced-field"><span>CONFIRMED HABITAT · WORLD / ICEBORNE</span><select id="habitatFilter" multiple size="5"></select><small>Only explicit habitat records; multiple selections use OR.</small></label>
+          <label class="advanced-field"><span>MONSTER FAMILY</span><select id="variantFilter"><option value="">ALL FAMILIES</option><option value="base">Base species</option><option value="subspecies">Subspecies</option><option value="rare">Rare species</option><option value="variant">Variants</option></select><small>Family classification uses monster naming conventions.</small></label>
+        </div>
+        <div class="advanced-data-note"><strong>More verified data needed:</strong> status-ailment weaknesses, ecology tags, and threat/rank levels are not present in the current source database. These will remain unavailable until reliable records are added.</div>
+        <div class="advanced-filter-footer"><div id="activeFilterChips" class="active-filter-chips"></div><button id="clearAdvanced" type="button" class="clear-advanced">CLEAR ADVANCED FILTERS ×</button></div>
+      </div>
+    </section>
     <nav id="gameButtons" class="game-buttons" aria-label="Filter monsters by game"></nav>
     <nav class="monster-kind-switch" aria-label="Monster size"><button class="monster-kind-button active" type="button" data-kind="large" aria-pressed="true">LARGE MONSTERS</button><button class="monster-kind-button" type="button" data-kind="small" aria-pressed="false">SMALL MONSTERS</button></nav>
     <div class="result-line"><span id="count">Loading field notes…</span><span>MONSTER ICONS · COMMUNITY DATA</span></div>
@@ -18,7 +33,7 @@
   </main>
   <footer><span>HUNTER'S FIELD GUIDE</span><span>UNOFFICIAL FAN PROJECT · NOT AFFILIATED WITH CAPCOM</span><a href="#top">BACK TO TOP ↑</a></footer>
   <dialog id="detail" aria-label="Monster details"><button class="close" aria-label="Close monster details">×</button><div class="detail-art"><img id="detailImage" alt=""></div><div class="detail-copy"><p class="eyebrow" id="detailClass"></p><h2 class="detail-name"><img id="detailIcon" alt=""><span id="detailName"></span></h2><p class="jp" id="detailJp"></p><p class="detail-caption">RECORDED APPEARANCES</p><div id="detailGames" class="game-tags game-logos" aria-label="Game appearances"></div><section class="detail-lore"><p class="detail-caption">FIELD NOTES · ECOLOGY &amp; LORE</p><p id="detailLoreText"></p><a id="detailLoreSource" target="_blank" rel="noreferrer">READ FULL WIKI PROFILE ↗</a></section><p class="api-credit">Monster notes: <a href="https://github.com/CrimsonNynja/monster-hunter-DB" target="_blank" rel="noreferrer">monster-hunter-DB</a> (MIT) · artwork from Monster Hunter Wiki.</p></div></dialog>
-  <script src="monster-data.js?v=9"></script><script src="small-monster-data.js?v=5"></script><script src="monster-backgrounds.js?v=1"></script><script src="app.js?v=19"></script>
+  <script src="monster-data.js?v=9"></script><script src="small-monster-data.js?v=5"></script><script src="monster-backgrounds.js?v=1"></script><script src="app.js?v=20"></script>
 </body></html>
 
 
