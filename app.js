@@ -39,12 +39,30 @@ function setupAdvancedFilters(){
   for(const code of origins){const opt=document.createElement("option");opt.value=code;opt.textContent=GAME_NAMES[code]||code;origin.append(opt)}
   const habitats=[...new Set(all.flatMap(confirmedHabitats))].sort();
   for(const name of habitats){const opt=document.createElement("option");opt.value=name;opt.textContent=name;habitat.append(opt)}
-  ["originFilter","elementFilter","habitatFilter","variantFilter"].forEach(id=>document.getElementById(id).addEventListener("change",render));
+  document.querySelectorAll(".advanced-multi").forEach(widget=>{
+    const source=document.getElementById(widget.dataset.source),trigger=widget.querySelector(".advanced-multi-trigger"),menu=widget.querySelector(".advanced-multi-menu");
+    const refresh=()=>{
+      menu.innerHTML="";
+      [...source.options].forEach(option=>{
+        const row=document.createElement("label");row.className="advanced-multi-option";
+        const check=document.createElement("input");check.type="checkbox";check.checked=option.selected;
+        check.addEventListener("change",()=>{option.selected=check.checked;trigger.querySelector("span:first-child").textContent=[...source.selectedOptions].map(o=>o.textContent).join(", ")|| (source.id==="elementFilter"?"All elements":"All confirmed habitats");render()});
+        const label=document.createElement("span");label.textContent=option.textContent;row.append(check,label);menu.append(row);
+      });
+      const selected=[...source.selectedOptions].map(o=>o.textContent);
+      trigger.querySelector("span:first-child").textContent=selected.join(", ")||(source.id==="elementFilter"?"All elements":"All confirmed habitats");
+    };
+    refresh();
+    trigger.addEventListener("click",()=>{const open=widget.classList.toggle("is-open");document.querySelectorAll(".advanced-multi").forEach(other=>{if(other!==widget)other.classList.remove("is-open")});trigger.setAttribute("aria-expanded",String(open))});
+    widget.refresh=refresh;
+  });
+  ["originFilter","variantFilter"].forEach(id=>document.getElementById(id).addEventListener("change",render));
+  document.addEventListener("click",event=>{if(!event.target.closest(".advanced-multi"))document.querySelectorAll(".advanced-multi").forEach(w=>w.classList.remove("is-open"))});
   const toggle=document.getElementById("advancedToggle"),panel=document.getElementById("advancedPanel");
   toggle.addEventListener("click",()=>{const open=panel.hidden;panel.hidden=!open;toggle.setAttribute("aria-expanded",String(open));toggle.querySelector(".advanced-chevron").textContent=open?"−":"＋"});
   document.getElementById("clearAdvanced").addEventListener("click",()=>{
     ["originFilter","elementFilter","habitatFilter","variantFilter"].forEach(id=>{const el=document.getElementById(id);if(el.multiple)[...el.options].forEach(o=>o.selected=false);else el.value=""});
-    render();
+    document.querySelectorAll(".advanced-multi").forEach(w=>w.refresh&&w.refresh());render();
   });
 }
 function applyAdvancedFilters(list){
