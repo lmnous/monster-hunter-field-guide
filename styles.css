@@ -651,3 +651,42 @@ body::before{content:none!important}
     rgba(0,0,0,.04) 48%,
     rgba(0,0,0,.02) 100%)!important;
 }
+
+
+/* Element weakness icons: compact glass medallions with a soft elemental aura. */
+.element-weaknesses{
+  display:flex!important;
+  align-items:center!important;
+  gap:5px!important;
+  padding:5px!important;
+  background:linear-gradient(180deg,rgba(8,10,12,.78),rgba(8,10,12,.56))!important;
+  border:1px solid rgba(224,211,166,.28)!important;
+  border-radius:999px!important;
+  box-shadow:0 3px 14px rgba(0,0,0,.58),inset 0 1px 0 rgba(255,255,255,.10)!important;
+  -webkit-backdrop-filter:blur(8px) saturate(130%)!important;
+  backdrop-filter:blur(8px) saturate(130%)!important;
+}
+.card-img img.element-weakness-icon{
+  box-sizing:border-box!important;
+  width:34px!important;height:34px!important;
+  min-width:34px!important;min-height:34px!important;
+  max-width:34px!important;max-height:34px!important;
+  padding:4px!important;
+  border:1px solid rgba(255,255,255,.22)!important;
+  border-radius:50%!important;
+  background:radial-gradient(circle,rgba(230,220,185,.20) 0%,rgba(130,125,105,.12) 48%,rgba(0,0,0,.78) 100%)!important;
+  box-shadow:0 0 7px rgba(230,220,185,.22),0 2px 7px rgba(0,0,0,.75),inset 0 0 7px rgba(255,255,255,.10)!important;
+  filter:drop-shadow(0 0 3px rgba(235,225,190,.32))!important;
+}
+.card:hover .card-img img.element-weakness-icon{
+  box-shadow:0 0 10px rgba(235,225,190,.34),0 2px 8px rgba(0,0,0,.8),inset 0 0 8px rgba(255,255,255,.14)!important;
+}
+@media(max-width:650px){
+  .element-weaknesses{gap:3px!important;padding:4px!important}
+  .card-img img.element-weakness-icon{
+    width:29px!important;height:29px!important;
+    min-width:29px!important;min-height:29px!important;
+    max-width:29px!important;max-height:29px!important;
+    padding:3px!important;
+  }
+}
