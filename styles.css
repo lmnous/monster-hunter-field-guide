@@ -332,3 +332,269 @@ body::before{content:none!important}
   background-repeat:no-repeat!important;
 }
 #detail.has-monster-page-background::before{display:none!important}
+
+
+/* Keep monster cutout artwork above the blurred/faded information backdrop. */
+#detail .detail-art{
+  position:relative!important;
+  z-index:3!important;
+  isolation:isolate;
+}
+#detail .detail-art img,
+#detail .detail-art #detailImage{
+  position:relative;
+  z-index:1;
+}
+#detail .detail-copy{
+  position:relative!important;
+  z-index:1!important;
+  isolation:isolate;
+}
+#detail .detail-copy::before{
+  z-index:-1!important;
+  pointer-events:none!important;
+}
+
+
+/* Revamped roster header: larger brand and rotating monster artwork. */
+.intro-row{
+  min-height:clamp(230px,25vw,340px)!important;
+  align-items:center!important;
+  gap:4vw;
+  margin-bottom:38px!important;
+  overflow:hidden;
+}
+.intro-brand{position:relative;z-index:2;flex:0 0 43%;min-width:0}
+.intro-brand .eyebrow{margin:0 0 12px}
+.intro-title-logo{margin:0!important;line-height:0}
+.intro-title-logo img{
+  display:block;
+  width:clamp(260px,32vw,470px)!important;
+  max-width:100%;
+  height:auto;
+  object-fit:contain;
+  filter:drop-shadow(0 8px 24px rgba(0,0,0,.42));
+}
+.intro-monster-stage{
+  position:relative;
+  flex:1 1 auto;
+  align-self:stretch;
+  min-width:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  isolation:isolate;
+}
+.intro-monster-glow{
+  position:absolute;
+  width:min(85%,420px);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(207,190,121,.16),rgba(207,190,121,0) 68%);
+  filter:blur(12px);
+  z-index:-1;
+}
+#introMonsterArt{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center bottom;
+  padding:8px 5% 0;
+  filter:drop-shadow(0 18px 24px rgba(0,0,0,.55));
+  opacity:0;
+  transform:translateY(12px) scale(.97);
+  transition:opacity .8s ease,transform 1.1s ease;
+}
+#introMonsterArt.is-visible{opacity:1;transform:translateY(0) scale(1)}
+.intro-monster-name{
+  position:absolute;
+  right:2%;
+  bottom:8%;
+  z-index:2;
+  font:10px 'DM Mono',monospace;
+  letter-spacing:.16em;
+  color:rgba(235,225,190,.72);
+  text-shadow:0 2px 8px #000;
+  text-transform:uppercase;
+}
+@media(max-width:700px){
+  .intro-row{min-height:210px!important;gap:8px;margin-bottom:26px!important}
+  .intro-brand{flex-basis:48%}
+  .intro-title-logo img{width:clamp(160px,42vw,270px)!important}
+  .intro-monster-name{font-size:8px;bottom:5%}
+}
+@media(prefers-reduced-motion:reduce){
+  #introMonsterArt{transition:none}
+}
+
+
+/* Scale the Monster Hunter wordmark to visually balance the featured monster render. */
+.intro-brand{flex-basis:48%!important}
+.intro-title-logo img{
+  width:clamp(420px,42vw,700px)!important;
+  max-width:100%!important;
+}
+@media(max-width:700px){
+  .intro-brand{flex-basis:48%!important}
+  .intro-title-logo img{width:clamp(210px,46vw,340px)!important}
+}
+
+
+/* Advanced monster filter panel */
+.advanced-filter-wrap{margin:12px 0 0;border:1px solid var(--line);background:rgba(8,12,10,.68)}
+.advanced-toggle{width:100%;height:44px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;background:transparent;border:0;color:var(--ink);font:10px 'DM Mono',monospace;letter-spacing:.1em;cursor:pointer}
+.advanced-toggle>span:first-child{display:flex;align-items:center;gap:10px}
+.filter-glyph{font-size:17px;color:var(--acid)}
+.advanced-count{margin-left:auto;margin-right:18px;color:var(--acid);font-size:9px}
+.advanced-chevron{font-size:17px;color:var(--acid)}
+.advanced-panel{padding:18px;border-top:1px solid var(--line)}
+.advanced-panel[hidden]{display:none}
+.advanced-filter-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.advanced-field{display:flex;flex-direction:column;gap:8px;min-width:0;color:#c6cbbf;font:9px 'DM Mono',monospace;letter-spacing:.08em}
+.advanced-field select{width:100%;min-height:42px;background:#101713;border:1px solid #465047;color:var(--ink);padding:9px;font:11px 'DM Sans',sans-serif;letter-spacing:0}
+.advanced-field select[multiple]{height:116px}
+.advanced-field option{padding:4px}
+.advanced-field small{color:var(--muted);font:10px 'DM Sans',sans-serif;letter-spacing:0;line-height:1.4}
+.advanced-data-note{margin-top:16px;padding:10px 12px;border-left:2px solid #a18c50;background:#ffffff08;color:#aeb5a8;font:11px 'DM Sans',sans-serif;line-height:1.6}
+.advanced-data-note strong{color:#d7c58d}
+.advanced-filter-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;flex-wrap:wrap}
+.active-filter-chips{display:flex;gap:6px;flex-wrap:wrap}
+.active-filter-chip{padding:5px 8px;background:#d9f36b18;border:1px solid #d9f36b55;color:#e5edc8;font:9px 'DM Mono',monospace}
+.clear-advanced{background:transparent;border:1px solid var(--line);padding:8px 10px;color:#c7c9bd;font:9px 'DM Mono',monospace;cursor:pointer}
+.clear-advanced:hover{border-color:var(--acid);color:var(--acid)}
+@media(max-width:900px){.advanced-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.advanced-filter-grid{grid-template-columns:1fr}.advanced-panel{padding:12px}.advanced-filter-footer{align-items:flex-start;flex-direction:column}}
+
+
+/* Soft rounded black-card filter design, matching the supplied reference. */
+.advanced-filter-wrap{
+  margin:16px 0 18px!important;
+  padding:0 0 2px;
+  border:1px solid rgba(255,255,255,.14)!important;
+  border-radius:14px!important;
+  background:#080909!important;
+  box-shadow:0 12px 35px rgba(0,0,0,.22);
+  overflow:visible!important;
+}
+.advanced-toggle{
+  height:auto!important;
+  min-height:54px;
+  padding:16px 18px 6px!important;
+  justify-content:flex-start!important;
+  gap:12px;
+  color:#f0f0f0!important;
+  font:600 18px 'DM Sans',sans-serif!important;
+  letter-spacing:-.02em!important;
+}
+.advanced-toggle>span:first-child{gap:0!important}
+.filter-glyph{display:none!important}
+.advanced-count{
+  margin-left:auto!important;
+  margin-right:0!important;
+  color:#aaa!important;
+  font:11px 'DM Sans',sans-serif!important;
+  letter-spacing:0!important;
+}
+.advanced-chevron{display:none!important}
+.advanced-panel{padding:8px 18px 18px!important;border:0!important}
+.advanced-subtitle{margin:0 0 16px;color:#c4c4c4;font:12px 'DM Sans',sans-serif;letter-spacing:0}
+.advanced-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px 16px!important}
+.advanced-field{gap:7px!important;color:#cfcfcf!important;font:600 12px 'DM Sans',sans-serif!important;letter-spacing:0!important}
+.advanced-field>span{font-size:12px}
+.advanced-field select:not([multiple]){
+  min-height:42px!important;
+  border:1px solid rgba(255,255,255,.17)!important;
+  border-radius:999px!important;
+  background:#080909!important;
+  color:#eee!important;
+  padding:0 15px!important;
+  font:12px 'DM Sans',sans-serif!important;
+  outline:none;
+}
+.advanced-field select:not([multiple]):focus,.advanced-multi-trigger:focus{border-color:#777!important}
+.advanced-source-select{display:none!important}
+.advanced-multi{position:relative;min-width:0}
+.advanced-multi-trigger{
+  width:100%;min-height:42px;padding:0 15px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  border:1px solid rgba(255,255,255,.17);border-radius:999px;
+  background:#080909;color:#eee;text-align:left;
+  font:12px 'DM Sans',sans-serif;cursor:pointer;
+}
+.advanced-multi-trigger span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.advanced-multi-trigger span:last-child{color:#aaa;font-size:17px}
+.advanced-multi-menu{
+  display:none;position:absolute;top:calc(100% + 7px);left:0;right:0;z-index:50;
+  max-height:230px;overflow:auto;padding:7px;
+  border:1px solid rgba(255,255,255,.16);border-radius:12px;
+  background:#101111;box-shadow:0 14px 35px rgba(0,0,0,.6);
+}
+.advanced-multi.is-open .advanced-multi-menu{display:block}
+.advanced-multi-option{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:7px;color:#eee;font:12px 'DM Sans',sans-serif;cursor:pointer}
+.advanced-multi-option:hover{background:#ffffff12}
+.advanced-multi-option input{accent-color:#c9b77b}
+.advanced-data-note{
+  margin-top:16px!important;padding:10px 12px!important;
+  border:0!important;border-radius:8px!important;
+  background:#ffffff08!important;color:#aaa!important;
+  font:11px 'DM Sans',sans-serif!important;
+}
+.advanced-data-note strong{color:#ddd!important}
+.advanced-filter-footer{margin-top:14px!important;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}
+.active-filter-chip{border-radius:999px!important;background:#ffffff0c!important;border:1px solid #ffffff20!important;color:#ddd!important;font:10px 'DM Sans',sans-serif!important}
+.clear-advanced{border-radius:999px!important;border:1px solid rgba(255,255,255,.18)!important;padding:8px 13px!important;color:#ccc!important;font:10px 'DM Sans',sans-serif!important}
+.clear-advanced:hover{border-color:#888!important;color:#fff!important}
+@media(max-width:640px){
+ .advanced-filter-grid{grid-template-columns:1fr!important}
+ .advanced-toggle{font-size:16px!important;padding:14px 14px 5px!important}
+ .advanced-panel{padding:8px 14px 14px!important}
+ .advanced-filter-footer{align-items:flex-start!important;flex-direction:column}
+}
+
+
+/* Keep advanced filters expanded by default and give the panel the same
+   translucent, frosted-glass treatment as the site's toolbar controls. */
+.advanced-filter-wrap{
+  background:rgba(10,13,12,.58)!important;
+  border-color:rgba(220,215,190,.19)!important;
+  backdrop-filter:blur(14px) saturate(115%)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(115%)!important;
+}
+.advanced-toggle{
+  background:rgba(255,255,255,.025)!important;
+}
+.advanced-panel{
+  background:transparent!important;
+}
+.advanced-field select:not([multiple]),
+.advanced-multi-trigger{
+  background:rgba(8,11,10,.48)!important;
+  border-color:rgba(220,215,190,.22)!important;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+}
+.advanced-data-note{
+  background:rgba(255,255,255,.045)!important;
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
+
+
+/* Final header wordmark sizing: remove the legacy 118px height cap that
+   was shrinking the logo despite its larger width setting. */
+.intro-row h2.intro-title-logo{width:100%!important;max-width:100%!important;margin:0!important}
+.intro-row .intro-title-logo img{
+  display:block!important;
+  width:clamp(420px,34vw,620px)!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+@media(max-width:760px){
+  .intro-row .intro-title-logo img{width:clamp(250px,44vw,380px)!important;max-height:none!important}
+}
