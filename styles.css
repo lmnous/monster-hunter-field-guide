@@ -215,6 +215,84 @@ body::before{content:none!important}
 @media(max-width:650px){.monster-kind-switch{gap:6px;margin-top:11px}.monster-kind-button{flex:1;min-height:36px;padding:0 8px;font-size:9px}.grid[data-kind="small"] .monster-portrait{padding:7%}}
 @media(prefers-reduced-transparency:reduce){.monster-kind-button{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(8,9,8,.92)}}
 
+<<<<<<< HEAD
 /* Location background layer behind monster detail content */
 #detail.has-monster-page-background::before { content:""; position:fixed; inset:0; z-index:0; pointer-events:none; background-image:linear-gradient(180deg,rgba(5,7,6,.48),rgba(5,7,6,.80)),var(--monster-page-background); background-size:cover; background-position:center; background-repeat:no-repeat; }
 #detail.has-monster-page-background .detail-art,#detail.has-monster-page-background .detail-copy,#detail.has-monster-page-background .close { position:relative; z-index:1; }
+=======
+
+/* Detail dialog: anchor the close control to the viewport and use a readable frosted fade. */
+#detail{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;overflow-x:hidden;overflow-y:auto}
+#detail > .close{
+  position:fixed!important;
+  top:18px!important;
+  right:22px!important;
+  left:auto!important;
+  bottom:auto!important;
+  z-index:10000!important;
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  padding:0;
+  margin:0;
+  line-height:1;
+  transform:none;
+  background:rgba(5,6,5,.72);
+  border:1px solid rgba(230,220,190,.38);
+  box-shadow:0 4px 22px rgba(0,0,0,.38);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+#detail > .close:hover{transform:rotate(90deg);background:rgba(30,28,22,.86)}
+#detail .detail-copy{
+  position:relative;
+  z-index:2;
+  isolation:isolate;
+  background:transparent!important;
+  padding:28px 22px 64px;
+}
+#detail .detail-copy::before{
+  content:"";
+  display:block;
+  position:absolute;
+  z-index:-1;
+  pointer-events:none;
+  top:-190px;
+  bottom:0;
+  left:50%;
+  width:100vw;
+  transform:translateX(-50%);
+  background:linear-gradient(
+    180deg,
+    rgba(0,0,0,0) 0%,
+    rgba(0,0,0,.38) 70px,
+    rgba(0,0,0,.76) 175px,
+    rgba(0,0,0,.84) 100%
+  );
+  backdrop-filter:blur(7px);
+  -webkit-backdrop-filter:blur(7px);
+}
+#detail .detail-lore{
+  background:rgba(5,6,5,.24)!important;
+  border:1px solid rgba(220,210,180,.14)!important;
+  border-radius:3px;
+  padding:18px 22px;
+  backdrop-filter:blur(5px);
+  -webkit-backdrop-filter:blur(5px);
+}
+#detail .detail-lore #detailLoreText{
+  color:#f1eee5!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8);
+  line-height:1.85;
+}
+#detail .detail-copy .detail-caption,
+#detail .detail-copy .eyebrow{color:#d0bd83}
+#detail .api-credit{color:#d0c9b8}
+@media(max-width:650px){
+  #detail > .close{top:12px!important;right:12px!important;width:42px;height:42px}
+  #detail .detail-copy{padding:20px 12px 52px}
+  #detail .detail-copy::before{top:-125px;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.48) 48px,rgba(0,0,0,.82) 130px,rgba(0,0,0,.88) 100%)}
+  #detail .detail-lore{padding:14px 15px}
+}
+>>>>>>> ec04fec7778f3e5b43e56524f73baed354336f2d
