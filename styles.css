@@ -553,3 +553,31 @@ body::before{content:none!important}
  .advanced-panel{padding:8px 14px 14px!important}
  .advanced-filter-footer{align-items:flex-start!important;flex-direction:column}
 }
+
+
+/* Keep advanced filters expanded by default and give the panel the same
+   translucent, frosted-glass treatment as the site's toolbar controls. */
+.advanced-filter-wrap{
+  background:rgba(10,13,12,.58)!important;
+  border-color:rgba(220,215,190,.19)!important;
+  backdrop-filter:blur(14px) saturate(115%)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(115%)!important;
+}
+.advanced-toggle{
+  background:rgba(255,255,255,.025)!important;
+}
+.advanced-panel{
+  background:transparent!important;
+}
+.advanced-field select:not([multiple]),
+.advanced-multi-trigger{
+  background:rgba(8,11,10,.48)!important;
+  border-color:rgba(220,215,190,.22)!important;
+  backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);
+}
+.advanced-data-note{
+  background:rgba(255,255,255,.045)!important;
+  backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
