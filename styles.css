@@ -581,3 +581,20 @@ body::before{content:none!important}
   backdrop-filter:blur(6px);
   -webkit-backdrop-filter:blur(6px);
 }
+
+
+/* Final header wordmark sizing: remove the legacy 118px height cap that
+   was shrinking the logo despite its larger width setting. */
+.intro-row h2.intro-title-logo{width:100%!important;max-width:100%!important;margin:0!important}
+.intro-row .intro-title-logo img{
+  display:block!important;
+  width:clamp(420px,34vw,620px)!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+}
+@media(max-width:760px){
+  .intro-row .intro-title-logo img{width:clamp(250px,44vw,380px)!important;max-height:none!important}
+}
