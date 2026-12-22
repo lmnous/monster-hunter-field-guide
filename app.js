@@ -15,7 +15,7 @@ const GAME_LOGOS={
 MHST2: 'assets/mhst2-title.png'
 };
 const ELEMENT_ICON={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
-const CLASS_NAMES={};const GAME_ORDER=['MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHOutlanders','MHST','MHST2'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
+const CLASS_NAMES={};const GAME_ORDER=['MH2','MH3','MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHOutlanders','MHST','MHST2','MHST3'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
 const $=s=>document.querySelector(s),grid=$('#grid'),gameSelect=$('#game'),classSelect=$('#class'),gameButtons=$('#gameButtons'),kindButtons=document.querySelectorAll('.monster-kind-button');
 
 /* Advanced filters. Habitat is deliberately conservative: only explicit
@@ -234,16 +234,16 @@ function loadArtwork(img,m,hideOnFailure=false){const urls=artCandidates(m);img.
 function canonicalGameCode(code){return ({MHWorld:'MHW',MHRise:'MHR',MHRS:'MHSB'}[code]||code)}
 function iconUrl(m){return m.icon_url||''}
 function imageUrl(url){if(!url||!/^https?:\/\//i.test(url))return url||'';if(/^https?:\/\/monsterhunterwiki\.org\/wiki\/Special:FilePath\//i.test(url))return url;return 'https://images.weserv.nl/?url='+encodeURIComponent(url.replace(/^https?:\/\//i,''))}
-function hydrate(){const games=[...new Set(all.flatMap(m=>m.title||[]))];for(const g of games){const o=document.createElement('option');o.value=g;o.textContent=(GAME_NAMES[g]||g).toUpperCase();gameSelect.append(o)}for(const g of GAME_ORDER.filter(g=>games.includes(g))){const b=document.createElement('button');b.type='button';b.className='game-button';b.dataset.game=g;b.setAttribute('aria-label','Show monsters from '+(GAME_NAMES[g]||g));b.title=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.src=imageUrl(GAME_LOGOS[g]);logo.alt='';logo.loading='lazy';logo.onerror=()=>{b.textContent='';const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)};b.append(logo)}else{const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)}b.addEventListener('click',()=>{gameSelect.value=gameSelect.value===g?'':g;render()});gameButtons.append(b)}const cats=[...new Set(all.map(m=>m.category))].sort((a,b)=>(CLASS_NAMES[a]||a).localeCompare(CLASS_NAMES[b]||b));for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=(CLASS_NAMES[c]||c).toUpperCase();classSelect.append(o)}}
+function hydrate(){const endemicGames=(window.ENDEMIC_LIFE_DATA||[]).flatMap(m=>[m.introduced,m.latest].filter(Boolean).map(canonicalGameCode));const games=[...new Set([...all.flatMap(m=>(m.title||[]).map(canonicalGameCode)),...endemicGames])];for(const g of games){const o=document.createElement('option');o.value=g;o.textContent=(GAME_NAMES[g]||g).toUpperCase();gameSelect.append(o)}for(const g of GAME_ORDER.filter(g=>games.includes(g))){const b=document.createElement('button');b.type='button';b.className='game-button';b.dataset.game=g;b.setAttribute('aria-label','Show monsters from '+(GAME_NAMES[g]||g));b.title=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.src=imageUrl(GAME_LOGOS[g]);logo.alt='';logo.loading='lazy';logo.onerror=()=>{b.textContent='';const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)};b.append(logo)}else{const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)}b.addEventListener('click',()=>{gameSelect.value=gameSelect.value===g?'':g;render()});gameButtons.append(b)}const cats=[...new Set(all.map(m=>m.category))].sort((a,b)=>(CLASS_NAMES[a]||a).localeCompare(CLASS_NAMES[b]||b));for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=(CLASS_NAMES[c]||c).toUpperCase();classSelect.append(o)}}
 function render(){
  const q=$('#search').value.toLocaleLowerCase(),g=gameSelect.value,c=classSelect.value;
  if(activeKind==='endemic'){
-  const entries=[...(window.ENDEMIC_LIFE_DATA||[])].filter(x=>!q||x.name.toLowerCase().includes(q)||x.description.toLowerCase().includes(q));
+  const entries=[...(window.ENDEMIC_LIFE_DATA||[])].filter(x=>{const games=[x.introduced,x.latest].filter(Boolean).map(canonicalGameCode);return (!g||games.includes(g))&&(!q||x.name.toLowerCase().includes(q)||x.description.toLowerCase().includes(q));});
   entries.sort((a,b)=>sortMode==='name'?a.name.localeCompare(b.name):a.name.localeCompare(b.name));
   grid.dataset.kind='endemic';
-  $('#count').textContent=`${entries.length} ENDEMIC LIFE · MAIN SERIES`;
+  $('#count').textContent=`${entries.length} ENDEMIC LIFE · ${g?(GAME_NAMES[g]||g).toUpperCase():'ALL GAMES'}`;
   kindButtons.forEach(b=>{const on=b.dataset.kind==='endemic';b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
-  $('#empty').hidden=entries.length>0;gameButtons.hidden=true;
+  $('#empty').hidden=entries.length>0;gameButtons.hidden=false;gameButtons.querySelectorAll('.game-button').forEach(b=>{const on=b.dataset.game===g;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
   grid.innerHTML='';
   const frag=document.createDocumentFragment();
   for(const item of entries){
