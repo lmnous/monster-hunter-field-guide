@@ -1393,3 +1393,50 @@ html body dialog#detail[open].has-monster-page-background{
   color:#b18d87!important;
 }
 .grid[data-kind="endemic"] .card .card-sub::before{color:#b18d87!important}
+
+
+/* Category-specific nameplate accents, including the inherited gold dot, chip, arrow and hover state. */
+.grid[data-kind="small"] .card .card-body,
+.grid[data-kind="small"] .card:hover .card-body{
+  background:linear-gradient(110deg,rgba(8,15,19,.96),rgba(5,10,14,.94))!important;
+  border-top:1px solid rgba(105,155,174,.22)!important;
+  box-shadow:inset 0 1px rgba(180,220,230,.035),0 -5px 18px rgba(0,0,0,.12)!important;
+}
+.grid[data-kind="small"] .card .card-sub,
+.grid[data-kind="small"] .card:hover .card-sub{
+  color:#8daeb9!important;
+  background:rgba(5,15,21,.72)!important;
+  border-color:rgba(105,155,174,.22)!important;
+}
+.grid[data-kind="small"] .card .card-sub::before{
+  background:#78b5c8!important;
+  box-shadow:0 0 6px rgba(105,177,205,.38)!important;
+}
+.grid[data-kind="small"] .card .card-body .arrow,
+.grid[data-kind="small"] .card:hover .card-body .arrow{
+  color:#8ed0df!important;
+  border-color:rgba(105,177,205,.28)!important;
+  background:rgba(5,15,21,.55)!important;
+}
+.grid[data-kind="endemic"] .card .card-body,
+.grid[data-kind="endemic"] .card:hover .card-body{
+  background:linear-gradient(110deg,rgba(17,13,13,.96),rgba(10,10,10,.94))!important;
+  border-top:1px solid rgba(151,91,83,.2)!important;
+  box-shadow:inset 0 1px rgba(225,190,180,.025),0 -5px 18px rgba(0,0,0,.12)!important;
+}
+.grid[data-kind="endemic"] .card .card-sub,
+.grid[data-kind="endemic"] .card:hover .card-sub{
+  color:#b18d87!important;
+  background:rgba(20,12,13,.76)!important;
+  border-color:rgba(151,91,83,.24)!important;
+}
+.grid[data-kind="endemic"] .card .card-sub::before{
+  background:#b97870!important;
+  box-shadow:0 0 6px rgba(174,104,96,.32)!important;
+}
+.grid[data-kind="endemic"] .card .card-body .arrow,
+.grid[data-kind="endemic"] .card:hover .card-body .arrow{
+  color:#c18a7e!important;
+  border-color:rgba(151,91,83,.28)!important;
+  background:rgba(20,12,13,.58)!important;
+}
