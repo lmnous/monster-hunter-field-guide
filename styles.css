@@ -1323,3 +1323,48 @@ html body dialog#detail[open].has-monster-page-background{
   background:rgba(29,10,14,.86)!important;
   border-color:rgba(185,75,86,.32)!important;
 }
+
+
+/* Softer endemic palette: keep the shared charcoal/glass treatment and use ruby only as an accent. */
+.monster-kind-button[data-kind="endemic"].active{
+  color:#f2eee2!important;
+  border-color:rgba(190,112,105,.72)!important;
+  background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.14),transparent 48%),radial-gradient(circle,rgba(132,63,57,.24),rgba(19,19,14,.84) 74%)!important;
+  box-shadow:inset 0 0 0 1px rgba(218,170,154,.08),0 0 14px rgba(157,75,68,.16)!important;
+}
+.monster-kind-button[data-kind="endemic"]:hover{
+  color:#f2eee2!important;
+  border-color:rgba(190,112,105,.5)!important;
+  background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.12),transparent 48%),rgba(30,27,23,.68)!important;
+}
+.grid[data-kind="endemic"] .card{
+  background:rgba(10,11,10,.82)!important;
+  border-color:rgba(151,91,83,.23)!important;
+  box-shadow:inset 0 1px rgba(255,230,220,.025),0 8px 24px rgba(0,0,0,.22);
+}
+.grid[data-kind="endemic"] .card:hover{
+  background:rgba(17,13,12,.9)!important;
+  border-color:rgba(190,112,105,.48)!important;
+  box-shadow:inset 0 1px rgba(255,230,220,.06),0 0 16px rgba(150,65,60,.1),0 10px 26px rgba(0,0,0,.28);
+}
+.grid[data-kind="endemic"] .endemic-card-art{
+  background:radial-gradient(ellipse at 50% 45%,rgba(126,61,57,.17),rgba(9,10,9,.9) 72%),linear-gradient(135deg,#191716,#090a09)!important;
+}
+.grid[data-kind="endemic"] .endemic-placeholder{
+  color:rgba(202,151,143,.58)!important;
+  text-shadow:0 0 14px rgba(150,65,60,.12);
+}
+.grid[data-kind="endemic"] .card-img:after{border-color:rgba(205,133,123,.08)!important}
+.grid[data-kind="endemic"] .card-body{
+  background:linear-gradient(110deg,rgba(7,8,8,.97),rgba(17,13,13,.95))!important;
+  border-top:1px solid rgba(151,91,83,.14);
+}
+.grid[data-kind="endemic"] .card-body h3{color:#eee9df!important;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.grid[data-kind="endemic"] .card-sub,
+.grid[data-kind="endemic"] .result-line{color:#a99489!important}
+.grid[data-kind="endemic"] .arrow{color:#c18a7e!important;text-shadow:0 0 8px rgba(160,78,70,.16)}
+.grid[data-kind="endemic"] .class-chip{
+  color:#c9aaa1!important;
+  background:rgba(13,12,11,.8)!important;
+  border-color:rgba(151,91,83,.2)!important;
+}
