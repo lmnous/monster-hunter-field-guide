@@ -1441,7 +1441,7 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U"
     ],
-    "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Question_Mark_Icon.png",
+    "icon_url": "assets/monsters/large/dire-miralis-icon.webp",
     "art_url": "assets/monsters/large/dire-miralis.webp",
     "lore": "Some legends consider this great dragon to be the devil fated to destroy the world, while others claim it is the giant who birthed creation. Is there any way for mere humans to quell its unending rage?\n\nFIELD READING\nElder Dragon is a Guild classification for exceptional monsters whose powers or ecological effects do not fit ordinary classifications. It does not describe one shared body plan: each species has its own anatomy, temperament, and hazards. Reports of environmental changes, unusual weather, or altered local wildlife may be important signs, but the individual account above is the best guide to this monster.\n\nRECORDED APPEARANCES\nThis field guide currently records Dire Miralis in Monster Hunter 3 Ultimate. Those entries trace where the monster is documented across the games represented here; they do not imply that every appearance provides the same amount of ecological detail. The source profile linked below remains the place to follow the underlying record and its updates.",
     "lore_url": "https://monsterhunterwiki.org/wiki/Dire_Miralis",
