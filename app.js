@@ -12,7 +12,8 @@ const GAME_LOGOS={
   MHOutlanders:'monster-hunter-outlanders-logo.png',
   MHWI:'assets/iceborne-title.png',MHSB:'assets/sunbreak-title.png',
   MHST: 'assets/mhst-title.webp',
-MHST2: 'assets/mhst2-title.png'
+MHST2: 'assets/mhst2-title.png',
+  MHST3: 'assets/mhst3-logo.webp'
 };
 const ELEMENT_ICON={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
 const CLASS_NAMES={};const GAME_ORDER=['MH2','MH3','MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHOutlanders','MHST','MHST2','MHST3'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
