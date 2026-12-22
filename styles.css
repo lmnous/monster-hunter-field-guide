@@ -1264,6 +1264,11 @@ html body dialog#detail[open].has-monster-page-background{
 .endemic-card-art{display:flex;align-items:center;justify-content:center;min-height:190px;background:radial-gradient(ellipse at 50% 45%,rgba(119,151,128,.20),rgba(9,13,11,.94) 72%),linear-gradient(135deg,#19231e,#080b09)!important}
 .endemic-placeholder{font:600 11px/1.2 monospace;letter-spacing:.24em;color:rgba(213,211,183,.45)}
 .endemic-card .class-chip{top:12px;right:12px;left:auto}
+.endemic-card-art.has-habitat-background{isolation:isolate;background:#10130f!important}
+.endemic-card-art.has-habitat-background .endemic-artwork{position:relative;z-index:1}
+.endemic-card-art.has-habitat-background .endemic-icon-badge,
+.endemic-card-art.has-habitat-background .class-chip{z-index:3}
+
 #detail .detail-art[hidden]{display:none!important}
 #detail:has(.detail-art[hidden]) .detail-copy{padding-top:58px}
 .monster-kind-switch{flex-wrap:wrap}
