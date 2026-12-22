@@ -247,7 +247,10 @@ function render(){
   for(const item of entries){
    const card=document.createElement('article');card.className='card endemic-card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${item.name}`);
    const gameName=GAME_NAMES[item.introduced]||item.introduced;
-   card.innerHTML=`<div class="card-img endemic-card-art"><span class="endemic-placeholder">ENDEMIC LIFE</span><span class="class-chip">Introduced · ${gameName}</span></div><div class="card-body"><div><h3>${item.name}</h3><div class="card-sub">LATEST · ${GAME_NAMES[item.latest]||item.latest}</div></div><span class="arrow">↗</span></div>`;
+   card.innerHTML=`<div class="card-img endemic-card-art"><img class="endemic-icon" alt="" loading="lazy"><span class="endemic-placeholder">ENDEMIC LIFE</span><span class="class-chip">Introduced · ${gameName}</span></div><div class="card-body"><div><h3>${item.name}</h3><div class="card-sub">LATEST · ${GAME_NAMES[item.latest]||item.latest}</div></div><span class="arrow">↗</span></div>`;
+   const icon=card.querySelector('.endemic-icon'),placeholder=card.querySelector('.endemic-placeholder'),urls=item.icon_urls||[];let iconIndex=0;
+   icon.onerror=()=>{iconIndex++;if(iconIndex<urls.length)icon.src=urls[iconIndex];else{icon.hidden=true;placeholder.hidden=false}};
+   if(urls.length){placeholder.hidden=true;icon.src=urls[0]}else{icon.hidden=true}
    const open=()=>openDetail({...item,kind:'endemic',title:[item.introduced,item.latest],lore:item.description,lore_url:'https://monsterhunterwiki.org/wiki/'+encodeURIComponent(item.name.replaceAll(' ','_'))});
    card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
    frag.append(card);
