@@ -248,6 +248,8 @@ function render(){
    const card=document.createElement('article');card.className='card endemic-card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${item.name}`);
    const gameName=GAME_NAMES[item.introduced]||item.introduced;
    card.innerHTML=`<div class="card-img endemic-card-art">${item.artwork_url?`<img class="endemic-artwork" src="${imageUrl(item.artwork_url)}" alt="${item.name} artwork" loading="lazy">`:'<span class="endemic-placeholder">ENDEMIC LIFE</span>'}${item.icon_url?`<img class="endemic-icon-badge" src="${imageUrl(item.icon_url)}" alt="${item.name} in-game icon" loading="lazy">`:''}<span class="class-chip">Introduced · ${gameName}</span></div><div class="card-body"><div><h3>${item.name}</h3></div><span class="arrow">↗</span></div>`;
+   const cardImage=card.querySelector('.card-img'),habitatBackground=getMonsterPageBackground(item.name);if(habitatBackground){cardImage.classList.add('has-habitat-background');cardImage.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
+
    const open=()=>openDetail({...item,kind:'endemic',title:[item.introduced,item.latest],lore:item.description,lore_url:'https://monsterhunterwiki.org/wiki/'+encodeURIComponent(item.name.replaceAll(' ','_'))});
    card.addEventListener('click',open);card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
    frag.append(card);
