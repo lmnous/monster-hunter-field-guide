@@ -1521,3 +1521,49 @@ html body dialog#detail[open].has-monster-page-background{
 .kind-button-icon{display:block;width:25px;height:25px;flex:0 0 25px;object-fit:contain;filter:none;opacity:.95}
 .monster-kind-button.active .kind-button-icon{opacity:1}
 @media(max-width:560px){.monster-kind-switch{gap:5px}.monster-kind-button{padding:10px 9px;gap:5px;font-size:10px}.kind-button-icon{width:21px;height:21px;flex-basis:21px}}
+
+/* Give the category switch enough room for its icon and full label. */
+.monster-kind-switch{
+  width:max-content!important;
+  max-width:calc(100vw - 32px)!important;
+  gap:7px!important;
+  padding:5px!important;
+}
+.monster-kind-button{
+  width:150px!important;
+  min-width:150px!important;
+  flex:0 0 150px!important;
+  height:52px!important;
+  min-height:52px!important;
+  padding:0 12px!important;
+  gap:8px!important;
+  white-space:nowrap!important;
+  font-size:10px!important;
+}
+.kind-button-icon{
+  width:24px!important;
+  height:24px!important;
+  flex:0 0 24px!important;
+}
+@media(max-width:560px){
+  .monster-kind-switch{
+    width:calc(100vw - 28px)!important;
+    gap:4px!important;
+  }
+  .monster-kind-button{
+    width:auto!important;
+    min-width:0!important;
+    flex:1 1 0!important;
+    height:48px!important;
+    min-height:48px!important;
+    padding:0 5px!important;
+    gap:4px!important;
+    font-size:8px!important;
+    letter-spacing:.035em!important;
+  }
+  .kind-button-icon{
+    width:19px!important;
+    height:19px!important;
+    flex:0 0 19px!important;
+  }
+}
