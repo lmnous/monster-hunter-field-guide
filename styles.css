@@ -1514,3 +1514,10 @@ html body dialog#detail[open].has-monster-page-background{
     max-height:66dvh!important;
   }
 }
+
+/* Category switch icons */
+.monster-kind-switch{display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+.monster-kind-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:0;padding:12px 17px;white-space:nowrap}
+.kind-button-icon{display:block;width:25px;height:25px;flex:0 0 25px;object-fit:contain;filter:brightness(0) invert(1);opacity:.9}
+.monster-kind-button.active .kind-button-icon{opacity:1}
+@media(max-width:560px){.monster-kind-switch{gap:5px}.monster-kind-button{padding:10px 9px;gap:5px;font-size:10px}.kind-button-icon{width:21px;height:21px;flex-basis:21px}}
