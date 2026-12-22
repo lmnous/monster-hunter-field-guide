@@ -1450,3 +1450,29 @@ html body dialog#detail[open].has-monster-page-background{
   object-fit:contain;
   filter:drop-shadow(0 8px 12px rgba(0,0,0,.38));
 }
+
+
+/* Endemic in-game icons sit in the lower-left corner, leaving the main image area clear for artwork. */
+.grid[data-kind="endemic"] .endemic-card-art{position:relative}
+.grid[data-kind="endemic"] .endemic-icon-badge{
+  position:absolute;
+  z-index:3;
+  left:12px;
+  right:auto;
+  top:auto;
+  bottom:12px;
+  display:block;
+  width:64px;
+  height:64px;
+  max-width:none;
+  padding:0;
+  object-fit:contain;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  filter:drop-shadow(0 3px 8px rgba(0,0,0,.42));
+}
+@media(max-width:650px){
+  .grid[data-kind="endemic"] .endemic-icon-badge{left:8px;bottom:8px;width:48px;height:48px}
+}
