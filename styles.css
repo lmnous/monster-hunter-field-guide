@@ -1243,3 +1243,10 @@ html body dialog#detail[open].has-monster-page-background{
     background:rgba(8,9,8,.94)!important;
   }
 }
+
+
+/* Softer squircle corners for the monster-type badge on roster cards. */
+.grid .card .class-chip{
+  border-radius:10px!important;
+  overflow:hidden;
+}
