@@ -1476,3 +1476,18 @@ html body dialog#detail[open].has-monster-page-background{
 @media(max-width:650px){
   .grid[data-kind="endemic"] .endemic-icon-badge{left:8px;bottom:8px;width:48px;height:48px}
 }
+
+
+/* Endemic artwork is the main card image; the small in-game icon stays at bottom-left. */
+.grid[data-kind="endemic"] .endemic-card-art{position:relative;overflow:hidden}
+.grid[data-kind="endemic"] .endemic-card-art .endemic-artwork{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:contain;object-position:center;
+  padding:10px 12px 8px;
+}
+.grid[data-kind="endemic"] .endemic-card-art .endemic-icon-badge{
+  z-index:4;left:12px;bottom:12px;width:52px;height:52px;
+}
+@media(max-width:650px){
+ .grid[data-kind="endemic"] .endemic-card-art .endemic-icon-badge{left:8px;bottom:8px;width:44px;height:44px}
+}
