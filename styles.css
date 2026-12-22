@@ -1193,3 +1193,31 @@ html body dialog#detail[open].has-monster-page-background{
   .card-body{min-height:64px!important;padding:12px 14px 13px!important}
   .card-body h3{font-size:18px!important}
 }
+
+
+/* Strong frosted-glass finish for the main search, filters and sort controls. */
+.toolbar .search,
+.toolbar .select-wrap select,
+.toolbar .sort{
+  background:linear-gradient(135deg,rgba(30,31,27,.48),rgba(8,9,8,.38))!important;
+  border:1px solid rgba(226,216,185,.24)!important;
+  -webkit-backdrop-filter:blur(20px) saturate(150%)!important;
+  backdrop-filter:blur(20px) saturate(150%)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 8px 24px rgba(0,0,0,.16)!important;
+}
+.toolbar .search:focus-within,
+.toolbar .select-wrap select:focus,
+.toolbar .sort:focus-visible{
+  background:linear-gradient(135deg,rgba(43,42,34,.58),rgba(12,13,11,.48))!important;
+  border-color:rgba(198,177,116,.62)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(155%)!important;
+  backdrop-filter:blur(22px) saturate(155%)!important;
+}
+.toolbar .search input{background:transparent!important}
+@media(prefers-reduced-transparency:reduce){
+  .toolbar .search,.toolbar .select-wrap select,.toolbar .sort{
+    -webkit-backdrop-filter:none!important;
+    backdrop-filter:none!important;
+    background:rgba(8,9,8,.94)!important;
+  }
+}
