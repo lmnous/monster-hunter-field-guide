@@ -1268,3 +1268,58 @@ html body dialog#detail[open].has-monster-page-background{
 #detail:has(.detail-art[hidden]) .detail-copy{padding-top:58px}
 .monster-kind-switch{flex-wrap:wrap}
 
+
+
+/* Endemic-life catalogue: deep crimson / ruby theme, distinct from monster gold and small-monster blue. */
+.monster-kind-button[data-kind="endemic"].active{
+  color:#ffe8e5!important;
+  border-color:rgba(226,91,91,.86)!important;
+  background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.16),transparent 48%),radial-gradient(circle,rgba(139,35,43,.42),rgba(25,12,14,.9) 74%)!important;
+  box-shadow:inset 0 0 0 1px rgba(255,137,137,.12),0 0 16px rgba(190,45,58,.24)!important;
+}
+.monster-kind-button[data-kind="endemic"]:hover{
+  color:#fff0ed!important;
+  border-color:rgba(220,105,105,.62)!important;
+  background:radial-gradient(circle at 35% 25%,rgba(255,255,255,.12),transparent 48%),rgba(43,18,21,.78)!important;
+}
+.grid[data-kind="endemic"] .card{
+  background:rgba(24,10,13,.88)!important;
+  border-color:rgba(151,53,62,.36)!important;
+  box-shadow:inset 0 1px rgba(255,220,220,.035),0 8px 24px rgba(0,0,0,.24);
+}
+.grid[data-kind="endemic"] .card:hover{
+  background:rgba(35,12,17,.94)!important;
+  border-color:rgba(222,91,103,.7)!important;
+  box-shadow:inset 0 1px rgba(255,220,220,.08),0 0 18px rgba(171,42,57,.16),0 10px 26px rgba(0,0,0,.32);
+}
+.grid[data-kind="endemic"] .endemic-card-art{
+  background:radial-gradient(ellipse at 50% 45%,rgba(133,39,51,.34),rgba(27,9,14,.94) 72%),linear-gradient(135deg,#2a1118,#090708)!important;
+}
+.grid[data-kind="endemic"] .endemic-placeholder{
+  color:rgba(244,164,164,.62)!important;
+  text-shadow:0 0 18px rgba(183,49,65,.2);
+}
+.grid[data-kind="endemic"] .card-img:after{
+  border-color:rgba(237,119,129,.12)!important;
+}
+.grid[data-kind="endemic"] .card-body{
+  background:linear-gradient(110deg,rgba(19,8,11,.98),rgba(31,11,16,.96))!important;
+  border-top:1px solid rgba(172,66,78,.22);
+}
+.grid[data-kind="endemic"] .card-body h3{
+  color:#f4e5e2!important;
+  text-shadow:0 1px 10px rgba(154,48,61,.12);
+}
+.grid[data-kind="endemic"] .card-sub,
+.grid[data-kind="endemic"] .result-line{
+  color:#bd8588!important;
+}
+.grid[data-kind="endemic"] .arrow{
+  color:#ef858b!important;
+  text-shadow:0 0 10px rgba(206,65,79,.3);
+}
+.grid[data-kind="endemic"] .class-chip{
+  color:#edb7b6!important;
+  background:rgba(29,10,14,.86)!important;
+  border-color:rgba(185,75,86,.32)!important;
+}
