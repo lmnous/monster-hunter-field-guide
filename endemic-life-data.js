@@ -141,7 +141,7 @@ window.ENDEMIC_LIFE_DATA = [
     "introduced": "MHWorld",
     "latest": "MHWilds",
     "icon_url": "assets/monsters/endemic/icon/cactuar.webp",
-    "artwork_url": "assets/monsters/endemic/artwork/cactuar.webp"
+    "artwork_url": "assets/monsters/endemic/artwork/cactuar-cutting.png"
   },
   {
     "name": "Cactuar Cutting",
@@ -149,7 +149,7 @@ window.ENDEMIC_LIFE_DATA = [
     "introduced": "MHWorld",
     "latest": "MHWI",
     "icon_url": "assets/monsters/endemic/icon/cactuar-cutting.webp",
-    "artwork_url": "assets/monsters/endemic/artwork/cactuar-cutting.png"
+    "artwork_url": "assets/monsters/endemic/artwork/cactuar.webp"
   },
   {
     "name": "Flowering Cactuar Cutting",
