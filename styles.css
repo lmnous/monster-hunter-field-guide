@@ -1267,3 +1267,9 @@ html body dialog#detail[open].has-monster-page-background{
 #detail .detail-art[hidden]{display:none!important}
 #detail:has(.detail-art[hidden]) .detail-copy{padding-top:58px}
 .monster-kind-switch{flex-wrap:wrap}
+
+/* Endemic Life wiki icons */
+.endemic-card-art{position:relative;display:grid;place-items:center;}
+.endemic-icon{width:min(72%,150px);height:min(72%,150px);object-fit:contain;image-rendering:auto;filter:drop-shadow(0 8px 16px #0009);}
+.endemic-icon[hidden]{display:none;}
+.endemic-placeholder[hidden]{display:none;}
