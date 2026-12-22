@@ -1491,3 +1491,21 @@ html body dialog#detail[open].has-monster-page-background{
 @media(max-width:650px){
  .grid[data-kind="endemic"] .endemic-card-art .endemic-icon-badge{left:8px;bottom:8px;width:44px;height:44px}
 }
+
+
+/* Give endemic detail artwork the same prominent hero scale as monster artwork. */
+#detail:not(:has(.detail-art[hidden])) .detail-art img{
+  width:min(90vw,1100px)!important;
+  height:min(68dvh,700px)!important;
+  max-width:90vw!important;
+  max-height:68dvh!important;
+  object-fit:contain!important;
+}
+@media(max-width:650px){
+  #detail:not(:has(.detail-art[hidden])) .detail-art img{
+    width:94vw!important;
+    height:min(66dvh,620px)!important;
+    max-width:94vw!important;
+    max-height:66dvh!important;
+  }
+}
