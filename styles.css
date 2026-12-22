@@ -1440,3 +1440,13 @@ html body dialog#detail[open].has-monster-page-background{
   border-color:rgba(151,91,83,.28)!important;
   background:rgba(20,12,13,.58)!important;
 }
+
+
+/* Endemic Life icon test: display the uploaded in-game icon, not full artwork. */
+.grid[data-kind="endemic"] .endemic-icon-badge{
+  display:block;
+  width:clamp(76px,10vw,112px);
+  height:clamp(76px,10vw,112px);
+  object-fit:contain;
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.38));
+}
