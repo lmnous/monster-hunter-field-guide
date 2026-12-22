@@ -259,7 +259,7 @@ function render(){
   grid.append(frag);return;
  }
  gameButtons.hidden=false;
- filtered=applyAdvancedFilters(all.filter(m=>(activeKind==='small'?m.kind==='small':matchesLarge(m))&&(!q||pretty(m).toLowerCase().includes(q)||m.name.toLowerCase().includes(q)||(m.aliases||[]).some(a=>a.toLowerCase().includes(q))||(m.category||'').toLowerCase().includes(q))&&(!g||(m.title||[]).includes(g))&&(!c||m.category===c)));
+ filtered=applyAdvancedFilters(all.filter(m=>(activeKind==='small'?m.kind==='small':matchesLarge(m))&&(!q||pretty(m).toLowerCase().includes(q)||m.name.toLowerCase().includes(q)||(m.aliases||[]).some(a=>a.toLowerCase().includes(q))||(m.category||'').toLowerCase().includes(q))&&(!g||(m.title||[]).map(canonicalGameCode).includes(g))&&(!c||m.category===c)));
  updateAdvancedFilterSummary();
  const firstGame=m=>Math.min(...(m.title||[]).map(g=>{const n=GAME_ORDER.indexOf(g);return n<0?GAME_ORDER.length:n}));
  filtered.sort((a,b)=>sortMode==='class'?(a.category||'').localeCompare(b.category||'')||pretty(a).localeCompare(pretty(b)):sortMode==='name'?pretty(a).localeCompare(pretty(b)):firstGame(a)-firstGame(b)||pretty(a).localeCompare(pretty(b)));
