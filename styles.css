@@ -1250,3 +1250,10 @@ html body dialog#detail[open].has-monster-page-background{
   border-radius:10px!important;
   overflow:hidden;
 }
+
+
+/* Match monster card corners to the softer squircle treatment of type badges. */
+.grid .card{
+  border-radius:12px!important;
+  overflow:hidden!important;
+}
