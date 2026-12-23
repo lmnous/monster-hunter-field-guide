@@ -313,7 +313,9 @@ function render(){
    const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(m=>m.name===character.monster):null;
    const monsterIcon=monsterRecord?.icon_url?`<span class="outlanders-monster-corner" title="Inspired by ${character.monster}"><img class="outlanders-monster-icon" src="${imageUrl(iconUrl(monsterRecord))}" alt="${character.monster} icon" loading="lazy" decoding="async"></span>`:'';
    const artSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-   card.innerHTML=`<div class="outlanders-head-art"><img class="outlanders-character-art" src="assets/outlanders/${artSlug}.webp" alt="${character.name} head artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-art-mark">HEAD ART</span><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${elementIcon}</div><div class="outlanders-card-info"><h3>${character.name}</h3><div class="outlanders-meta"><span class="outlanders-weapon">${character.weapon}</span></div></div>`;
+   card.innerHTML=`<div class="card-img outlanders-card-art"><img class="outlanders-character-art" src="assets/outlanders/${artSlug}.webp" alt="${character.name} artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${elementIcon}</div><div class="card-body outlanders-card-body"><div><h3>${character.name}</h3><div class="card-sub">${character.weapon}</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
+   const artPanel=card.querySelector('.outlanders-card-art'),habitatBackground=character.monster?getMonsterPageBackground(character.monster):'assets/locations/ancient-forest.jpg';
+   if(habitatBackground){artPanel.classList.add('has-habitat-background');artPanel.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
    frag.append(card);
   }
   grid.append(frag);return;
