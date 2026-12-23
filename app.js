@@ -411,10 +411,11 @@ function openDetail(m){
     detailArt.hidden=false;
     if(character.name==="Fated Adventurer"){
       pic.hidden=true;fatedPair.hidden=false;
-      const male=$('#detailFatedMale'),female=$('#detailFatedFemale'),bond=$('#detailFatedBond');
+      const male=$('#detailFatedMale'),female=$('#detailFatedFemale'),femaleBond=$('#detailFatedFemaleBond'),maleBond=$('#detailFatedMaleBond');
       male.src='assets/outlanders/fated-adventurer-male.webp';male.onerror=()=>{male.hidden=true};
       female.src='assets/outlanders/fated-adventurer.webp';female.onerror=()=>{female.hidden=true};
-      bond.src='assets/outlanders/fated-adventurer-male-bond-story.webp';bond.onerror=()=>{bond.hidden=true};
+      femaleBond.src='assets/outlanders/fated-adventurer-bond-story.webp';femaleBond.onerror=()=>{femaleBond.hidden=true};
+      maleBond.src='assets/outlanders/fated-adventurer-male-bond-story.webp';maleBond.onerror=()=>{maleBond.hidden=true};
     }else{
       fatedPair.hidden=true;pic.hidden=false;pic.classList.remove('fallback');pic.alt=`${character.name} full artwork`;pic.src=`assets/outlanders/${slug}.webp`;
       pic.onerror=()=>{pic.hidden=true};
