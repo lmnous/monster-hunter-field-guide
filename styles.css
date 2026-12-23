@@ -1638,3 +1638,23 @@ html body dialog#detail[open].has-monster-page-background{
     will-change:auto;
   }
 }
+
+
+/* Improved large-monster artwork pan: travel diagonally to reveal horizontal
+   and vertical crop areas, with no scale or zoom change. */
+#grid[data-kind="large"] .card-img img.monster-portrait{
+  animation:large-monster-art-pan 22s ease-in-out infinite alternate!important;
+  object-fit:cover!important;
+  will-change:object-position;
+}
+@keyframes large-monster-art-pan{
+  0%{object-position:0% 0%}
+  100%{object-position:100% 100%}
+}
+@media(prefers-reduced-motion:reduce){
+  #grid[data-kind="large"] .card-img img.monster-portrait{
+    animation:none!important;
+    object-position:center 24%;
+    will-change:auto;
+  }
+}
