@@ -1715,21 +1715,3 @@ html body dialog#detail[open].has-monster-page-background{
 #grid[data-kind="large"] .card.has-element-aura:focus-visible .card-body h3{
   text-shadow:0 0 14px var(--monster-element-aura),0 2px 8px rgba(0,0,0,.82)!important;
 }
-
-
-/* Cursor-following parallax for the full-size artwork in the detail dialog. */
-#detail .detail-art #detailImage{
-  transform:translate3d(var(--detail-parallax-x,0px),var(--detail-parallax-y,0px),0)!important;
-  transition:transform 150ms ease-out!important;
-  will-change:transform;
-}
-#detail .detail-art #detailImage.is-detail-parallax-active{
-  transition:transform 45ms linear!important;
-}
-@media(prefers-reduced-motion:reduce){
-  #detail .detail-art #detailImage{
-    transform:none!important;
-    transition:none!important;
-    will-change:auto;
-  }
-}
