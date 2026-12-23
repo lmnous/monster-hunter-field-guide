@@ -399,7 +399,7 @@ function openDetail(m){
   if(m.kind==='adventurer'){
     const character=m,slug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
     const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(x=>x.name===character.monster):null;
-    const dialog=$('#detail'),pic=$('#detailImage'),icon=$('#detailIcon'),holder=$('#detailGames');
+    const dialog=$('#detail'),pic=$('#detailImage'),icon=$('#detailIcon'),weaponIcon=$('#detailWeaponIcon'),holder=$('#detailGames');
     if(character.monster)setMonsterPageBackground(character.monster);
     else{
       dialog.classList.add('has-monster-page-background');
@@ -410,15 +410,15 @@ function openDetail(m){
     pic.hidden=false;pic.classList.remove('fallback');pic.alt=`${character.name} full artwork`;pic.src=`assets/outlanders/${slug}.webp`;
     pic.onerror=()=>{pic.hidden=true};
     icon.hidden=!monsterRecord?.icon_url;icon.onerror=()=>{icon.hidden=true};if(monsterRecord?.icon_url){icon.alt=`${character.monster} icon`;icon.src=imageUrl(iconUrl(monsterRecord))}
+    const weaponIconFile={"Great Sword":"MHWI-Great_Sword_Icon_Rare_2.png","Long Sword":"MHWI-Long_Sword_Icon_Rare_2.png","Longsword":"MHWI-Long_Sword_Icon_Rare_2.png","Dual Blades":"MHWI-Dual_Blades_Icon_Rare_2.png","Hammer":"MHWI-Hammer_Icon_Rare_2.png","Lance":"MHWI-Lance_Icon_Rare_2.png","Bow":"MHWI-Bow_Icon_Rare_2.png","Heavy Bowgun":"MHWI-Heavy_Bowgun_Icon_Rare_2.png"}[character.weapon];
+    weaponIcon.hidden=!weaponIconFile;weaponIcon.onerror=()=>{weaponIcon.hidden=true};if(weaponIconFile){weaponIcon.src=`assets/weapons/${weaponIconFile}`;weaponIcon.alt=`${character.weapon} icon`;weaponIcon.title=character.weapon}
     $('#detailName').textContent=character.name;$('#detailJp').textContent='';
     $('#detailClass').textContent=`OUTLANDERS · ${character.rarity}`;
     const captions=document.querySelectorAll('#detail .detail-caption');
     if(captions[0])captions[0].textContent='ADVENTURER PROFILE';
     if(captions[1])captions[1].textContent='FIELD NOTES · ADVENTURER LORE';
     holder.innerHTML='';
-    for(const label of [character.weapon,character.element&&character.element!=='All'?`${character.element} Element`:null,character.monster?`Inspired by ${character.monster}`:null].filter(Boolean)){
-      const tag=document.createElement('span');tag.className='game-logo-fallback';tag.textContent=label;holder.append(tag);
-    }
+    holder.innerHTML='';
     const loreText=$('#detailLoreText');loreText.classList.add('adventurer-lore-text');loreText.textContent=character.lore||'Adventurer lore and field notes will be added here soon.';
     const bondImage=document.querySelector('#detail .adventurer-bond-image');if(bondImage)bondImage.remove();
     const bondSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -427,6 +427,7 @@ function openDetail(m){
     document.querySelector('#detail .api-credit').textContent='Monster Hunter Outlanders · Adventurer profile.';
     dialog.showModal();return;
   }
+  const detailWeaponIcon=$('#detailWeaponIcon');if(detailWeaponIcon)detailWeaponIcon.hidden=true;
   setMonsterPageBackground(m.name || m.display_name || m.monster_name);
   const endemic=m.kind==='endemic';
   document.querySelector('#detail .detail-art').hidden=false;
