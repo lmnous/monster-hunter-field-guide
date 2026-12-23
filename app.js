@@ -419,7 +419,8 @@ function openDetail(m){
     }
     const loreText=$('#detailLoreText');loreText.classList.add('adventurer-lore-text');loreText.textContent=character.lore||'Adventurer lore and field notes will be added here soon.';
     const bondImage=document.querySelector('#detail .adventurer-bond-image');if(bondImage)bondImage.remove();
-    if(character.name==='Arkaya'){const image=document.createElement('img');image.className='adventurer-bond-image';image.src='assets/outlanders/arkaya-bond-story.webp';image.alt='Arkaya in his Diablos-inspired armor in the canyon';image.loading='lazy';image.decoding='async';image.onerror=()=>image.remove();loreText.insertAdjacentElement('afterend',image)}
+    const bondSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+    const image=document.createElement('img');image.className='adventurer-bond-image';image.src=`assets/outlanders/${bondSlug}-bond-story.webp`;image.alt=`${character.name} bond story artwork`;image.loading='lazy';image.decoding='async';image.onerror=()=>image.remove();loreText.insertAdjacentElement('afterend',image);
     const source=$('#detailLoreSource');source.hidden=true;
     document.querySelector('#detail .api-credit').textContent='Monster Hunter Outlanders · Adventurer profile.';
     dialog.showModal();return;
