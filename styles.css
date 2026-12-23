@@ -1627,33 +1627,15 @@ html body dialog#detail[open].has-monster-page-background{
 }
 
 
-/* Slowly pan large-monster card artwork through its full crop without scaling it. */
+/* Smooth, slow pan across the full large-monster artwork crop. */
 #grid[data-kind="large"] .card-img img.monster-portrait{
-  animation:large-monster-art-pan 18s ease-in-out infinite alternate;
-  will-change:object-position;
-}
-@keyframes large-monster-art-pan{
-  from{object-position:center top}
-  to{object-position:center bottom}
-}
-@media(prefers-reduced-motion:reduce){
-  #grid[data-kind="large"] .card-img img.monster-portrait{
-    animation:none;
-    object-position:center center;
-    will-change:auto;
-  }
-}
-
-
-/* Improved large-monster artwork pan: travel diagonally to reveal horizontal
-   and vertical crop areas, with no scale or zoom change. */
-#grid[data-kind="large"] .card-img img.monster-portrait{
-  animation:large-monster-art-pan 22s ease-in-out infinite alternate!important;
+  animation:large-monster-art-pan 32s cubic-bezier(.45,0,.55,1) infinite alternate!important;
   object-fit:cover!important;
   will-change:object-position;
 }
 @keyframes large-monster-art-pan{
   0%{object-position:0% 0%}
+  50%{object-position:50% 50%}
   100%{object-position:100% 100%}
 }
 @media(prefers-reduced-motion:reduce){
