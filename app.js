@@ -403,15 +403,16 @@ function openDetail(m){
     if(character.monster)setMonsterPageBackground(character.monster);
     else{
       dialog.classList.add('has-monster-page-background');
+      dialog.style.setProperty('--monster-page-background','url("assets/locations/ancient-forest.jpg")');
       dialog.style.backgroundImage='linear-gradient(180deg,rgba(5,7,6,.22) 0%,rgba(5,7,6,.48) 48%,rgba(5,7,6,.78) 100%),url("assets/locations/ancient-forest.jpg")';
       dialog.style.backgroundSize='cover';dialog.style.backgroundPosition='center';dialog.style.backgroundRepeat='no-repeat';
     }
     document.querySelector('#detail .detail-art').hidden=false;
     pic.hidden=false;pic.classList.remove('fallback');pic.alt=`${character.name} full artwork`;pic.src=`assets/outlanders/${slug}.webp`;
     pic.onerror=()=>{pic.hidden=true};
-    icon.hidden=!monsterRecord?.icon_url;icon.onerror=()=>{icon.hidden=true};if(monsterRecord?.icon_url){icon.alt=`${character.monster} icon`;icon.src=imageUrl(iconUrl(monsterRecord))}
+    icon.hidden=!monsterRecord?.icon_url;icon.style.display=monsterRecord?.icon_url?'':'none';icon.onerror=()=>{icon.hidden=true;icon.style.display='none'};if(monsterRecord?.icon_url){icon.alt=`${character.monster} icon`;icon.src=imageUrl(iconUrl(monsterRecord))}else{icon.removeAttribute('src');icon.removeAttribute('alt')}
     const weaponIconFile={"Great Sword":"MHWI-Great_Sword_Icon_Rare_2.png","Long Sword":"MHWI-Long_Sword_Icon_Rare_2.png","Longsword":"MHWI-Long_Sword_Icon_Rare_2.png","Dual Blades":"MHWI-Dual_Blades_Icon_Rare_2.png","Hammer":"MHWI-Hammer_Icon_Rare_2.png","Lance":"MHWI-Lance_Icon_Rare_2.png","Bow":"MHWI-Bow_Icon_Rare_2.png","Heavy Bowgun":"MHWI-Heavy_Bowgun_Icon_Rare_2.png"}[character.weapon];
-    weaponIcon.hidden=!weaponIconFile;weaponIcon.onerror=()=>{weaponIcon.hidden=true};if(weaponIconFile){weaponIcon.src=`assets/weapons/${weaponIconFile}`;weaponIcon.alt=`${character.weapon} icon`;weaponIcon.title=character.weapon}
+    weaponIcon.hidden=!weaponIconFile;weaponIcon.style.display=weaponIconFile?'':'none';weaponIcon.onerror=()=>{weaponIcon.hidden=true;weaponIcon.style.display='none'};if(weaponIconFile){weaponIcon.src=`assets/weapons/${weaponIconFile}`;weaponIcon.alt=`${character.weapon} icon`;weaponIcon.title=character.weapon}else{weaponIcon.removeAttribute('src');weaponIcon.removeAttribute('alt');weaponIcon.removeAttribute('title')}
     $('#detailName').textContent=character.name;$('#detailJp').textContent='';
     $('#detailClass').textContent=`OUTLANDERS · ${character.rarity}`;
     const captions=document.querySelectorAll('#detail .detail-caption');
