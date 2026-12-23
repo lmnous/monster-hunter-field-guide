@@ -310,8 +310,10 @@ function render(){
   for(const character of characters){
    const card=document.createElement('article');card.className='card outlanders-card';card.setAttribute('aria-label',character.name);
    const elementIcon=character.element==='All'?'':`<span class="outlanders-element-corner"><img class="outlanders-element-icon" src="assets/element-${ELEMENT_ICON[character.element]}.svg" alt="${character.element} element" title="${character.element}"></span>`;
+   const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(m=>m.name===character.monster):null;
+   const monsterIcon=monsterRecord?.icon_url?`<span class="outlanders-monster-corner" title="Inspired by ${character.monster}"><img class="outlanders-monster-icon" src="${imageUrl(iconUrl(monsterRecord))}" alt="${character.monster} icon" loading="lazy" decoding="async"></span>`:'';
    const artSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-   card.innerHTML=`<div class="outlanders-head-art"><img class="outlanders-character-art" src="assets/outlanders/${artSlug}.webp" alt="${character.name} head artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-art-mark">HEAD ART</span><span class="outlanders-rarity">${character.rarity}</span>${elementIcon}</div><div class="outlanders-card-info"><h3>${character.name}</h3><div class="outlanders-meta"><span class="outlanders-weapon">${character.weapon}</span></div></div>`;
+   card.innerHTML=`<div class="outlanders-head-art"><img class="outlanders-character-art" src="assets/outlanders/${artSlug}.webp" alt="${character.name} head artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-art-mark">HEAD ART</span><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${elementIcon}</div><div class="outlanders-card-info"><h3>${character.name}</h3><div class="outlanders-meta"><span class="outlanders-weapon">${character.weapon}</span></div></div>`;
    frag.append(card);
   }
   grid.append(frag);return;
