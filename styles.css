@@ -1853,3 +1853,14 @@ html body dialog#detail[open].has-monster-page-background{
 #detail .detail-fated-story-images img{display:block;position:static!important;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;border-radius:8px;filter:drop-shadow(0 12px 24px #0009)}
 #detail .detail-outlander-pair img.detail-fated-character{height:min(62vh,680px)}
 @media(max-width:650px){#detail .detail-fated-story-images{width:96vw;padding:0 8px 28px;gap:16px}}
+
+
+/* Fated Adventurer only: preserve the carefully offset dual-character pose on hover. */
+.grid[data-kind="outlanders"] .outlanders-card:hover .outlanders-card-art .fated-male-card-art,
+.grid[data-kind="outlanders"] .outlanders-card:focus-within .outlanders-card-art .fated-male-card-art{
+  transform:translate(-13%,2%) scale(1.08)!important;
+}
+.grid[data-kind="outlanders"] .outlanders-card:hover .outlanders-card-art .fated-female-card-art,
+.grid[data-kind="outlanders"] .outlanders-card:focus-within .outlanders-card-art .fated-female-card-art{
+  transform:translate(8%,0) scale(1.13)!important;
+}
