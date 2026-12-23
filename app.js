@@ -22,12 +22,35 @@ const $=s=>document.querySelector(s),grid=$('#grid'),gameSelect=$('#game'),class
 /* Advanced filters. Habitat is deliberately conservative: only explicit
    location mentions in World/Iceborne lore are accepted as confirmed data. */
 const HABITAT_NAMES=["Ancient Forest","Wildspire Waste","Coral Highlands","Rotten Vale","Elder's Recess","Hoarfrost Reach","Guiding Lands","Origin Isle","Caverns of El Dorado","Great Ravine","Everstream","Secluded Valley"];
+const MONSTER_DERIVED_CACHE=new WeakMap();
+const FAMILY_RECORD_CACHE=new WeakMap();
+const HABITAT_CACHE=new WeakMap();
 function confirmedHabitats(m){
-  if(!(m.title||[]).some(g=>g==="MHW"||g==="MHWI"))return [];
+  const cached=HABITAT_CACHE.get(m);
+  if(cached)return cached;
+  if(!(m.title||[]).some(g=>g==="MHW"||g==="MHWI")){HABITAT_CACHE.set(m,[]);return [];}
   const text=String(m.lore||"").toLowerCase();
-  return HABITAT_NAMES.filter(name=>text.includes(name.toLowerCase()));
+  const habitats=HABITAT_NAMES.filter(name=>text.includes(name.toLowerCase()));
+  HABITAT_CACHE.set(m,habitats);
+  return habitats;
 }
-function familyRecord(m){return (window.MONSTER_FAMILY_DATA||{})[m.name]||{type:"base",parent:m.name,familyId:String(m.name||"").toLowerCase().replace(/[^a-z0-9]+/g,"-")}}
+function familyRecord(m){
+  let record=FAMILY_RECORD_CACHE.get(m);
+  if(!record){
+    record=(window.MONSTER_FAMILY_DATA||{})[m.name]||{type:"base",parent:m.name,familyId:String(m.name||"").toLowerCase().replace(/[^a-z0-9]+/g,"-")};
+    FAMILY_RECORD_CACHE.set(m,record);
+  }
+  return record;
+}
+function derivedMonsterData(m){
+  let data=MONSTER_DERIVED_CACHE.get(m);
+  if(data)return data;
+  const searchFields=[pretty(m),m.name,...(m.aliases||[]),m.category||""].map(value=>String(value||"").toLocaleLowerCase());
+  const firstGameOrder=Math.min(...(m.title||[]).map(g=>{const index=GAME_ORDER.indexOf(g);return index<0?GAME_ORDER.length:index}));
+  data={searchFields,firstGameOrder};
+  MONSTER_DERIVED_CACHE.set(m,data);
+  return data;
+}
 function familyType(m){return familyRecord(m).type}
 function selectedValues(id){const el=document.getElementById(id);return el?[...el.selectedOptions].map(o=>o.value):[]}
 function setupAdvancedFilters(){
@@ -289,7 +312,7 @@ function render(){
   for(const item of entries){
    const card=document.createElement('article');card.className='card endemic-card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${item.name}`);
    const gameName=GAME_NAMES[item.introduced]||item.introduced;
-   card.innerHTML=`<div class="card-img endemic-card-art">${item.artwork_url?`<img class="endemic-artwork" src="${imageUrl(item.artwork_url)}" alt="${item.name} artwork" loading="lazy">`:'<span class="endemic-placeholder">ENDEMIC LIFE</span>'}${item.icon_url?`<img class="endemic-icon-badge" src="${imageUrl(item.icon_url)}" alt="${item.name} in-game icon" loading="lazy">`:''}<span class="class-chip">Introduced · ${gameName}</span></div><div class="card-body"><div><h3>${item.name}</h3></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
+   card.innerHTML=`<div class="card-img endemic-card-art">${item.artwork_url?`<img class="endemic-artwork" src="${imageUrl(item.artwork_url)}" alt="${item.name} artwork" loading="lazy">`:'<span class="endemic-placeholder">ENDEMIC LIFE</span>'}${item.icon_url?`<img class="endemic-icon-badge" src="${imageUrl(item.icon_url)}" alt="${item.name} in-game icon" loading="lazy" decoding="async">`:''}<span class="class-chip">Introduced · ${gameName}</span></div><div class="card-body"><div><h3>${item.name}</h3></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
    const cardImage=card.querySelector('.card-img'),habitatBackground=getMonsterPageBackground(item.name);if(habitatBackground){cardImage.classList.add('has-habitat-background');cardImage.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
 
    const open=()=>openDetail({...item,kind:'endemic',title:[item.introduced,item.latest],lore:item.description,lore_url:'https://monsterhunterwiki.org/wiki/'+encodeURIComponent(item.name.replaceAll(' ','_'))});
@@ -299,9 +322,9 @@ function render(){
   grid.append(frag);return;
  }
  gameButtons.hidden=false;
- filtered=applyAdvancedFilters(all.filter(m=>(activeKind==='small'?m.kind==='small':matchesLarge(m))&&(!q||pretty(m).toLowerCase().includes(q)||m.name.toLowerCase().includes(q)||(m.aliases||[]).some(a=>a.toLowerCase().includes(q))||(m.category||'').toLowerCase().includes(q))&&(!g||(m.title||[]).map(canonicalGameCode).includes(g))&&(!c||m.category===c)));
+ filtered=applyAdvancedFilters(all.filter(m=>(activeKind==='small'?m.kind==='small':matchesLarge(m))&&(!q||derivedMonsterData(m).searchFields.some(field=>field.includes(q)))&&(!g||(m.title||[]).some(code=>canonicalGameCode(code)===g))&&(!c||m.category===c)));
  updateAdvancedFilterSummary();
- const firstGame=m=>Math.min(...(m.title||[]).map(g=>{const n=GAME_ORDER.indexOf(g);return n<0?GAME_ORDER.length:n}));
+ const firstGame=m=>derivedMonsterData(m).firstGameOrder;
  filtered.sort((a,b)=>sortMode==='class'?(a.category||'').localeCompare(b.category||'')||pretty(a).localeCompare(pretty(b)):sortMode==='name'?pretty(a).localeCompare(pretty(b)):firstGame(a)-firstGame(b)||pretty(a).localeCompare(pretty(b)));
  grid.dataset.kind=activeKind;
  $('#count').textContent=`${filtered.length} ${activeKind.toUpperCase()} MONSTERS · ${all.filter(m=>activeKind==='small'?m.kind==='small':matchesLarge(m)).length} IN THE FIELD GUIDE`;
@@ -311,7 +334,7 @@ function render(){
  for(const m of filtered){
   const name=pretty(m),card=document.createElement('article');card.className='card';card.tabIndex=0;applyMonsterElementAura(card,m);card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${name}`);
   const weaknesses=(m.weakness_elements||[]).map(e=>`<img class="element-weakness-icon" src="assets/element-${ELEMENT_ICON[e]}.svg" alt="${e} weakness" title="${e} weakness">`).join('');
-  card.innerHTML=`<div class="card-img"><img class="monster-portrait" loading="lazy" alt="${name} artwork"><span class="index">${String(m.monster_id).slice(-3).toUpperCase()}</span><span class="class-chip">${m.category||'Monster'}</span><img class="monster-icon-badge" loading="lazy" src="${imageUrl(iconUrl(m))}" alt="${name} in-game icon"><div class="element-weaknesses" aria-label="${name} elemental weaknesses">${weaknesses||'<span class="element-weakness-unknown" title="Elemental weakness data unavailable">?</span>'}</div></div><div class="card-body"><div><h3>${name}</h3><div class="card-sub">${(m.title||[]).length} GAME APPEARANCES</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
+  card.innerHTML=`<div class="card-img"><img class="monster-portrait" loading="lazy" decoding="async" alt="${name} artwork"><span class="index">${String(m.monster_id).slice(-3).toUpperCase()}</span><span class="class-chip">${m.category||'Monster'}</span><img class="monster-icon-badge" loading="lazy" decoding="async" src="${imageUrl(iconUrl(m))}" alt="${name} in-game icon"><div class="element-weaknesses" aria-label="${name} elemental weaknesses">${weaknesses||'<span class="element-weakness-unknown" title="Elemental weakness data unavailable">?</span>'}</div></div><div class="card-body"><div><h3>${name}</h3><div class="card-sub">${(m.title||[]).length} GAME APPEARANCES</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
   const cardImage=card.querySelector('.card-img'),habitatBackground=getMonsterPageBackground(name);if(habitatBackground){cardImage.classList.add('has-habitat-background');cardImage.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
   const portrait=card.querySelector('.monster-portrait'),badge=card.querySelector('.monster-icon-badge');portrait.referrerPolicy='no-referrer';let portraitIndex=0;const portraitUrls=artCandidates(m);portrait.onerror=()=>{portraitIndex++;if(portraitIndex<portraitUrls.length)portrait.src=portraitUrls[portraitIndex];else portrait.style.display='none'};if(portraitUrls.length)portrait.src=portraitUrls[0];else portrait.style.display='none';badge.onerror=()=>{badge.onerror=null;badge.style.display='none'};
   card.addEventListener('click',()=>openDetail(m));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail(m)}});frag.append(card);
