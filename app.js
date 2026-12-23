@@ -437,6 +437,7 @@ function openDetail(m){
     document.querySelector('#detail .api-credit').textContent='Monster Hunter Outlanders · Adventurer profile.';
     dialog.showModal();return;
   }
+  const detailOutlanderPair=$('#detailOutlanderPair');if(detailOutlanderPair)detailOutlanderPair.hidden=true;
   const detailWeaponIcon=$('#detailWeaponIcon');if(detailWeaponIcon)detailWeaponIcon.hidden=true;
   setMonsterPageBackground(m.name || m.display_name || m.monster_name);
   const endemic=m.kind==='endemic';
