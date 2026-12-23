@@ -1864,3 +1864,13 @@ html body dialog#detail[open].has-monster-page-background{
 .grid[data-kind="outlanders"] .outlanders-card:focus-within .outlanders-card-art .fated-female-card-art{
   transform:translate(8%,0) scale(1.13)!important;
 }
+
+
+/* Bring the two Fated Adventurer renders closer together on the detail hero only. */
+#detail .detail-outlander-pair{
+  width:min(960px,96vw)!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  gap:0!important;
+}
+#detail .detail-outlander-male,
+#detail .detail-outlander-female{width:100%;min-width:0}
