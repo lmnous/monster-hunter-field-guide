@@ -1787,3 +1787,22 @@ html body dialog#detail[open].has-monster-page-background{
 .grid[data-kind="outlanders"] .outlanders-character-art[src*="ryunosuke"]{--art-scale:1.52;--art-x:1%;--art-y:1%}
 .grid[data-kind="outlanders"] .outlanders-character-art[src*="freya"]{--art-scale:1.40;--art-x:-1%}
 .grid[data-kind="outlanders"] .outlanders-character-art[src*="stylia"]{--art-scale:1.48;--art-x:1%;--art-y:1%}
+
+
+/* Fated Adventurer: dual-gender artwork presentation. */
+.grid[data-kind="outlanders"] .fated-male-card-art{z-index:0;transform:translate(-13%,2%) scale(1.08);transform-origin:center bottom;opacity:.94}
+.grid[data-kind="outlanders"] .fated-female-card-art{z-index:1;transform:translate(8%,0) scale(1.13);transform-origin:center bottom}
+.detail-art:has(.detail-outlander-pair:not([hidden])){height:auto;min-height:69vh;display:flex;align-items:flex-start;justify-content:center;padding:5vh 3vw 2vh}
+.detail-outlander-pair{width:min(1180px,96vw);display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:clamp(12px,3vw,42px)}
+.detail-outlander-pair[hidden]{display:none}
+.detail-outlander-male,.detail-outlander-female{min-width:0;display:flex;flex-direction:column;align-items:center;gap:14px}
+.detail-outlander-pair img{display:block;width:100%;height:min(57vh,620px);object-fit:contain;filter:drop-shadow(0 18px 32px #0009)}
+.detail-outlander-pair .detail-fated-bond{height:auto;max-height:310px;object-fit:contain;width:min(100%,560px);border-radius:10px;filter:drop-shadow(0 10px 22px #0008)}
+@media(max-width:650px){
+ .detail-art:has(.detail-outlander-pair:not([hidden])){min-height:0;padding:72px 3vw 12px}
+ .detail-outlander-pair{width:100%;gap:8px}
+ .detail-outlander-pair img{height:38vh}
+ .detail-outlander-pair .detail-fated-bond{height:auto;max-height:180px}
+ .grid[data-kind="outlanders"] .fated-male-card-art{transform:translate(-14%,3%) scale(1.02)}
+ .grid[data-kind="outlanders"] .fated-female-card-art{transform:translate(8%,0) scale(1.1)}
+}
