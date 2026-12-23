@@ -1845,3 +1845,11 @@ html body dialog#detail[open].has-monster-page-background{
  #detail .detail-outlander-pair img.detail-fated-character{height:42vh}
  #detail .detail-outlander-pair img.detail-fated-bond{width:100%}
 }
+
+
+/* Keep Fated bond illustrations below the complete lore, not beside the character renders. */
+#detail .detail-fated-story-images{display:flex;flex-direction:column;align-items:center;gap:24px;width:min(900px,92vw);margin:28px auto 0;padding:0 18px 36px}
+#detail .detail-fated-story-images[hidden]{display:none!important}
+#detail .detail-fated-story-images img{display:block;position:static!important;width:100%;height:auto;max-width:100%;max-height:none;object-fit:contain;border-radius:8px;filter:drop-shadow(0 12px 24px #0009)}
+#detail .detail-outlander-pair img.detail-fated-character{height:min(62vh,680px)}
+@media(max-width:650px){#detail .detail-fated-story-images{width:96vw;padding:0 8px 28px;gap:16px}}
