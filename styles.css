@@ -1620,3 +1620,21 @@ html body dialog#detail[open].has-monster-page-background{
 @media(prefers-reduced-motion:reduce){
  .grid .card.has-element-aura .card-img::after{transition:none}
 }
+
+
+/* Slowly pan large-monster card artwork through its full crop without scaling it. */
+#grid[data-kind="large"] .card-img img.monster-portrait{
+  animation:large-monster-art-pan 18s ease-in-out infinite alternate;
+  will-change:object-position;
+}
+@keyframes large-monster-art-pan{
+  from{object-position:center top}
+  to{object-position:center bottom}
+}
+@media(prefers-reduced-motion:reduce){
+  #grid[data-kind="large"] .card-img img.monster-portrait{
+    animation:none;
+    object-position:center center;
+    will-change:auto;
+  }
+}
