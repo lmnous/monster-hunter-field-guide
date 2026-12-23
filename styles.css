@@ -1756,3 +1756,9 @@ html body dialog#detail[open].has-monster-page-background{
 
 /* Character bond-story illustration shown after the full chapter text. */
 #detail .adventurer-bond-image{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:center;margin:22px 0 8px;border:1px solid rgba(185,164,106,.28);border-radius:4px;box-shadow:0 12px 32px #0008}
+
+
+/* Outlanders weapon badge sits beside the element badge, matching its glass medallion style. */
+.outlanders-weapon-corner{position:absolute;right:66px;bottom:12px;z-index:4;width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(210,198,155,.38);border-radius:50%;background:rgba(8,11,9,.78);box-shadow:0 4px 16px #0009;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.outlanders-weapon-icon{width:27px;height:27px;object-fit:contain;filter:drop-shadow(0 2px 5px #000b)}
+@media(max-width:650px){.outlanders-weapon-corner{right:54px;bottom:9px;width:40px;height:40px}.outlanders-weapon-icon{width:23px;height:23px}}
