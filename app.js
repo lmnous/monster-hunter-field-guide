@@ -266,6 +266,14 @@ function setupCardParallax(){
  });
  grid.addEventListener('pointerleave',()=>grid.querySelectorAll('.card.is-parallax-active').forEach(reset));
 }
+const ELEMENT_AURA_STYLES={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
+function applyMonsterElementAura(card,monster){
+ const elements=(monster.elements||[]).filter(element=>ELEMENT_AURA_STYLES[element]);
+ if(!elements.length)return;
+ card.classList.add('has-element-aura');
+ card.style.setProperty('--monster-element-aura',elements.map(element=>`var(--aura-${ELEMENT_AURA_STYLES[element]})`).join(','));
+ card.dataset.elements=elements.join(',');
+}
 function hydrate(){const endemicGames=(window.ENDEMIC_LIFE_DATA||[]).flatMap(m=>[m.introduced,m.latest].filter(Boolean).map(canonicalGameCode));const games=[...new Set([...all.flatMap(m=>(m.title||[]).map(canonicalGameCode)),...endemicGames])];for(const g of games){const o=document.createElement('option');o.value=g;o.textContent=(GAME_NAMES[g]||g).toUpperCase();gameSelect.append(o)}for(const g of GAME_ORDER.filter(g=>games.includes(g))){const b=document.createElement('button');b.type='button';b.className='game-button';b.dataset.game=g;b.setAttribute('aria-label','Show monsters from '+(GAME_NAMES[g]||g));b.title=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.src=imageUrl(GAME_LOGOS[g]);logo.alt='';logo.loading='lazy';logo.onerror=()=>{b.textContent='';const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)};b.append(logo)}else{const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)}b.addEventListener('click',()=>{gameSelect.value=gameSelect.value===g?'':g;render()});gameButtons.append(b)}const cats=[...new Set(all.map(m=>m.category))].sort((a,b)=>(CLASS_NAMES[a]||a).localeCompare(CLASS_NAMES[b]||b));for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=(CLASS_NAMES[c]||c).toUpperCase();classSelect.append(o)}}
 function render(){
  const q=$('#search').value.toLocaleLowerCase(),g=gameSelect.value,c=classSelect.value;
@@ -301,7 +309,7 @@ function render(){
  $('#empty').hidden=filtered.length>0;gameButtons.querySelectorAll('.game-button').forEach(b=>{const on=b.dataset.game===gameSelect.value;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
  grid.innerHTML='';const frag=document.createDocumentFragment();
  for(const m of filtered){
-  const name=pretty(m),card=document.createElement('article');card.className='card';card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${name}`);
+  const name=pretty(m),card=document.createElement('article');card.className='card';card.tabIndex=0;applyMonsterElementAura(card,m);card.setAttribute('role','button');card.setAttribute('aria-label',`Open field note for ${name}`);
   const weaknesses=(m.weakness_elements||[]).map(e=>`<img class="element-weakness-icon" src="assets/element-${ELEMENT_ICON[e]}.svg" alt="${e} weakness" title="${e} weakness">`).join('');
   card.innerHTML=`<div class="card-img"><img class="monster-portrait" loading="lazy" alt="${name} artwork"><span class="index">${String(m.monster_id).slice(-3).toUpperCase()}</span><span class="class-chip">${m.category||'Monster'}</span><img class="monster-icon-badge" loading="lazy" src="${imageUrl(iconUrl(m))}" alt="${name} in-game icon"><div class="element-weaknesses" aria-label="${name} elemental weaknesses">${weaknesses||'<span class="element-weakness-unknown" title="Elemental weakness data unavailable">?</span>'}</div></div><div class="card-body"><div><h3>${name}</h3><div class="card-sub">${(m.title||[]).length} GAME APPEARANCES</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
   const cardImage=card.querySelector('.card-img'),habitatBackground=getMonsterPageBackground(name);if(habitatBackground){cardImage.classList.add('has-habitat-background');cardImage.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
