@@ -1579,3 +1579,19 @@ html body dialog#detail[open].has-monster-page-background{
     flex:0 0 19px!important;
   }
 }
+
+
+/* Cursor-following parallax for card artwork only; no card tilt or extra motion. */
+.grid .card .monster-portrait,
+.grid .card .endemic-artwork{
+  transform:translate3d(var(--parallax-x,0px),var(--parallax-y,0px),0) scale(var(--parallax-scale,1))!important;
+  transition:transform 130ms ease-out!important;
+}
+.grid .card:hover .monster-portrait,
+.grid .card:hover .endemic-artwork{--parallax-scale:1.045}
+.grid .card.is-parallax-active .monster-portrait,
+.grid .card.is-parallax-active .endemic-artwork{transition:transform 45ms linear!important}
+@media(prefers-reduced-motion:reduce){
+  .grid .card .monster-portrait,
+  .grid .card .endemic-artwork{transform:none!important;transition:none!important}
+}
