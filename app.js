@@ -354,10 +354,35 @@ function openDetail(m){
   document.querySelector('#detail .api-credit').innerHTML=endemic?'Endemic life descriptions and game records: <a href="https://monsterhunterwiki.org/wiki/Endemic_Life_List" target="_blank" rel="noreferrer">Monster Hunter Wiki</a>.':'Monster notes: <a href="https://github.com/CrimsonNynja/monster-hunter-DB" target="_blank" rel="noreferrer">monster-hunter-DB</a> (MIT) · artwork from Monster Hunter Wiki.';
 const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=endemic?'Endemic Life':(m.category||'Monster');pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');if(endemic){if(m.artwork_url){pic.hidden=false;pic.src=imageUrl(m.artwork_url)}else{pic.removeAttribute('src');pic.hidden=true}}else{pic.hidden=false;loadArtwork(pic,m,false)}const holder=$('#detailGames');holder.innerHTML='';const gameCodes=[...new Set((m.title||[]).map(canonicalGameCode))];for(const g of gameCodes){const label=GAME_NAMES[g]||g;if(!GAME_LOGOS[g]){if(endemic)continue;const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback);continue}const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{if(endemic){logo.remove();return}const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);$('#detail').showModal()}
 $('#search').addEventListener('input',render);gameSelect.addEventListener('change',render);classSelect.addEventListener('change',render);$('#sort').addEventListener('click',()=>{sortMode=SORT_MODES[(SORT_MODES.indexOf(sortMode)+1)%SORT_MODES.length];$('#sort').innerHTML=`${sortMode==='debut'?'DEBUT':sortMode==='name'?'A—Z':'CLASS'} <span>↕</span>`;$('#sort').title=`Change order (current: ${sortMode})`;render()});$('#detail .close').addEventListener('click',()=>$('#detail').close());$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}});
-all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];initIntroMonsterShowcase();kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();setupAdvancedFilters();render();
+all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];initIntroMonsterShowcase();kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();setupAdvancedFilters();setupCardParallax();setupDetailParallax();render();
 
 
 
+
+
+function setupDetailParallax(){
+ const stage=document.querySelector('#detail .detail-art');
+ const image=document.querySelector('#detailImage');
+ const dialog=document.querySelector('#detail');
+ if(!stage||!image||!dialog||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const reset=()=>{
+  image.style.setProperty('--detail-parallax-x','0px');
+  image.style.setProperty('--detail-parallax-y','0px');
+  image.classList.remove('is-detail-parallax-active');
+ };
+ stage.addEventListener('pointermove',event=>{
+  if(event.pointerType!=='mouse'||image.hidden)return;
+  const rect=stage.getBoundingClientRect();
+  if(!rect.width||!rect.height)return;
+  const x=(event.clientX-(rect.left+rect.width/2))/(rect.width/2);
+  const y=(event.clientY-(rect.top+rect.height/2))/(rect.height/2);
+  image.style.setProperty('--detail-parallax-x',`${Math.max(-1,Math.min(1,x))*18}px`);
+  image.style.setProperty('--detail-parallax-y',`${Math.max(-1,Math.min(1,y))*12}px`);
+  image.classList.add('is-detail-parallax-active');
+ });
+ stage.addEventListener('pointerleave',reset);
+ dialog.addEventListener('close',reset);
+}
 
 // Rotating monster artwork in the roster header.
 function initIntroMonsterShowcase(){
