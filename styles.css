@@ -1597,7 +1597,7 @@ html body dialog#detail[open].has-monster-page-background{
 }
 
 
-/* Large-monster elemental aura: visible above artwork, with in-game element colors. */
+/* Large-monster elemental aura: use ::before so the existing ::after artwork overlay remains intact. */
 :root{
  --aura-fire:rgba(255,82,35,.72);
  --aura-water:rgba(45,166,255,.72);
@@ -1605,27 +1605,27 @@ html body dialog#detail[open].has-monster-page-background{
  --aura-ice:rgba(107,205,255,.76);
  --aura-dragon:rgba(172,83,255,.78);
 }
-.grid .card.has-element-aura .card-img::after{
+.grid .card.has-element-aura .card-img::before{
  content:"";
  position:absolute;
- inset:-8%;
- border-radius:inherit;
+ inset:0;
  pointer-events:none;
  opacity:0;
  transition:opacity .28s ease;
- background:radial-gradient(ellipse at center,var(--monster-element-aura),transparent 72%);
- filter:blur(16px);
+ background:
+  radial-gradient(ellipse at 50% 58%,var(--monster-element-aura),transparent 70%);
+ filter:blur(20px);
  z-index:2;
  mix-blend-mode:screen;
 }
-.grid .card.has-element-aura:hover .card-img::after,
-.grid .card.has-element-aura:focus-visible .card-img::after{opacity:.9}
+.grid .card.has-element-aura:hover .card-img::before,
+.grid .card.has-element-aura:focus-visible .card-img::before{opacity:.95}
 .grid .card.has-element-aura .monster-portrait{position:relative;z-index:1}
 @media(hover:none){
- .grid .card.has-element-aura:hover .card-img::after{opacity:0}
+ .grid .card.has-element-aura:hover .card-img::before{opacity:0}
 }
 @media(prefers-reduced-motion:reduce){
- .grid .card.has-element-aura .card-img::after{transition:none}
+ .grid .card.has-element-aura .card-img::before{transition:none}
 }
 
 
