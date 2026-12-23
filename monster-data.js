@@ -16,6 +16,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/abyssal-lagiacrus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c0/MH3U-Abyssal_Lagiacrus_Render_001.png/revision/latest?cb=20140830074100"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -58,6 +61,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/agnaktor.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/4a/MHGen-Agnaktor_Render_001.png/revision/latest?cb=20160216154811"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -98,6 +104,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ajarakan.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/a/ae/MHWilds-Ajarakan_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20241023142115"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -120,6 +129,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/akantor.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/8b/MH4-Akantor_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20150211210940"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -141,6 +154,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/aknosom.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/23/MHRise-Aknosom_Render_001.png/revision/latest?cb=20200917143656"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -166,6 +182,13 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/alatreon.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/d1/MHWI-Alatreon_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20200321125256"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon",
+      "Thunder",
+      "Ice",
+      "Water"
     ]
   },
   {
@@ -187,6 +210,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/almudron.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/71/MHRise-Almudron_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210217222745"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -209,6 +235,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/amatsu.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/ec/MHRS-Amatsu_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20230419141937"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -252,6 +281,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/anjanath.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/6b/MHRise-Anjanath_Render_001.png/revision/latest/scale-to-width-down/1092?cb=20210308144806"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -317,6 +349,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/apex-mizutsune.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/bf/MHRise-Apex_Mizutsune_Render_001.png/revision/latest?cb=20210409201334"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -338,6 +373,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/apex-rathalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/55/MHRise-Apex_Rathalos_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210427142855"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -359,6 +397,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/apex-rathian.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/70/MHRise-Apex_Rathian_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210409201005"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -381,6 +422,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/apex-zinogre.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/bf/MHRise-Apex_Zinogre_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20240731183127"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -400,6 +444,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/arkveld.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/3a/MHWilds-Arkveld_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20240925010255"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -444,6 +491,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ash-kecha-wacha.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c6/MH4U-Ash_Kecha_Wacha_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20150211212450"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -463,6 +513,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ashen-lao-shan-lung.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/8f/MHF1-Ashen_Lao-Shan_Lung_Render_001.png/revision/latest?cb=20140112102232"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -485,6 +538,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/astalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/be/MHRS-Astalos_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220315142856"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -506,6 +562,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/aurora-somnacanth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/b6/MHRS-Aurora_Somnacanth_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220510143239"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -531,6 +590,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/azure-rathalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/50/MHW-Azure_Rathalos_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20200929162339"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -550,6 +612,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/balahara.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/ba/MHWilds-Balahara_Render_001.png/revision/latest/scale-to-width-down/1117?cb=20240607225801"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -569,6 +634,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/baleful-gigginox.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/7d/3rdGen-Baleful_Gigginox_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20130304004506"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -615,6 +683,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/barioth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2f/MHRise-Barioth_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210107151601"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -664,6 +735,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/basarios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/36/MHRise-Basarios_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210217223050"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -688,6 +762,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/bazelgeuse.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/3c/MH20th-Bazelgeuse_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20231121183629"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -709,6 +786,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/behemoth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/cc/MHW-Behemoth_Render_001.png/revision/latest?cb=20180712144027"
+    ],
+    "elements": [
+      "Fire",
+      "Thunder"
     ]
   },
   {
@@ -730,6 +811,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/beotodus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/53/MHWI-Beotodus_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190509235624"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -815,6 +899,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/black-gravios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/44/MH4-Black_Gravios_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20140105235345"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -857,6 +944,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/blangonga.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/6b/MHWilds_Blangonga_Render_no_BG.png/revision/latest/scale-to-width-down/1200?cb=20250218150750"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -878,6 +968,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/blood-orange-bishaten.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/57/MHRS-Blood_Orange_Bishaten_Render_001.png/revision/latest?cb=20220315143115"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -918,6 +1011,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/blue-yian-kut-ku.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/78/MH4-Blue_Yian_Kut-Ku_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20140106000645"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -938,6 +1034,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/boltreaver-astalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/6e/MHGU-Boltreaver_Astalos_Render_001.png/revision/latest?cb=20161208105126"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -962,6 +1061,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/brachydios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/bf/MHWI-Brachydios_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190821002901"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1024,6 +1126,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ceadeus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c5/3rdGen-Ceadeus_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20150304071126"
+    ],
+    "elements": [
+      "Water",
+      "Dragon"
     ]
   },
   {
@@ -1046,6 +1152,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/cephadrome.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/e3/MH4U-Cephadrome_Render_001.png/revision/latest?cb=20140908174449"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -1070,6 +1179,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/chameleos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/0d/MHRise-Chameleos_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210427142621"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -1135,6 +1247,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/congalala.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/64/MHWilds-Congalala_Render_001.png/revision/latest/scale-to-width-down/1014?cb=20250205200933"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1174,6 +1289,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/coral-pukei-pukei.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/b4/MHWI-Coral_Pukei-Pukei_Render_001.png/revision/latest?cb=20190830163402"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -1196,6 +1314,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/crimson-fatalis.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/1/16/MH15th-Crimson_Fatalis_Render_001.png/revision/latest?cb=20231121184321"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -1215,6 +1337,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/crimson-qurupeco.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c0/MHP3-Crimson_Qurupeco_Render_001.png/revision/latest?cb=20140524131514"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -1238,6 +1363,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/crimson-glow-valstrax.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/78/MHRise-Crimson_Glow_Valstrax_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210526142732"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -1258,6 +1386,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/crystalbeard-uragaan.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/e5/MHGen-Crystalbeard_Uragaan_Render_001.png/revision/latest?cb=20160709093511"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1301,6 +1432,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/daimyo-hermitaur.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/cd/MHRS-Daimyo_Hermitaur_Render_001.png/revision/latest?cb=20220613224421"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -1340,6 +1474,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/deadeye-yian-garuga.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/b7/MHGen-Deadeye_Yian_Garuga_Render_001.png/revision/latest?cb=20160709093703"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1381,6 +1518,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/desert-seltas-queen.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/72/MH4U-Desert_Seltas_Queen_and_Desert_Seltas_Render_001.png/revision/latest?cb=20150120070854"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -1405,6 +1545,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/deviljho.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/cb/MHW-Deviljho_Render_001.png/revision/latest?cb=20180105132807"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -1452,6 +1595,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/dire-miralis.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/09/MH15th-Dire_Miralis_Render_001.png/revision/latest?cb=20231121184107"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1513,6 +1659,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/dreadking-rathalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/34/MHGen-Dreadking_Rathalos_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20160710151242"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1533,6 +1682,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/dreadqueen-rathian.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/55/MHGen-Dreadqueen_Rathian_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20160728104756"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1593,6 +1745,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ebony-odogaron.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/87/MHWI-Ebony_Odogaron_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190711083210"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -1613,6 +1768,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/elderfrost-gammoth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/d3/MHGU-Elderfrost_Gammoth_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20180517074616"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -1633,6 +1791,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/emerald-congalala.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/21/MH4-Emerald_Congalala_Render_001.png/revision/latest?cb=20150210083505"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1653,6 +1814,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/espinas.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/8e/MHRS-Espinas_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220613223637"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1677,6 +1841,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/fatalis.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/1/1c/MHWI-Fatalis_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20200828181257"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -1697,6 +1865,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/flaming-espinas.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/3f/MHRS-Flaming_Espinas_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220826031550"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1717,6 +1888,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/frostfang-barioth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/23/MHWI-Frostfang_Barioth_Render_001.png/revision/latest?cb=20200703125112"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -1738,6 +1912,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/fulgur-anjanath.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/d7/MHWI-Fulgur_Anjanath_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190711084239"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -1763,6 +1940,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/furious-rajang.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/0e/MHRS-Furious_Rajang_Render_001.png/revision/latest?cb=20220628131645"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -1804,6 +1984,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/gammoth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/52/MHGen-Gammoth_Render_002.png/revision/latest?cb=20160625165635"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -1827,6 +2010,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/garangolm.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2d/MHRS-Garangolm_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220315142816"
+    ],
+    "elements": [
+      "Fire",
+      "Water"
     ]
   },
   {
@@ -1869,6 +2056,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/giadrome.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/d5/MHGU-Giadrome_Render_001.png/revision/latest?cb=20170509095855"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -1908,6 +2098,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/glacial-agnaktor.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/bb/Glacial_Agnaktor_Render.png/revision/latest/scale-to-width-down/1200?cb=20140921001212"
+    ],
+    "elements": [
+      "Ice",
+      "Water"
     ]
   },
   {
@@ -1930,6 +2124,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/glavenus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/5c/MHWI-Glavenus_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190711084750"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1950,6 +2147,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/gobul.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/73/3rdGen-Gobul_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20150304063304"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -1971,6 +2171,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/gogmazios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/36/MHWilds-Gogmazios_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20251211101930"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -1998,6 +2201,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/gold-rathian.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c8/MHRS-Gold_Rathian_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220810033845"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2017,6 +2223,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/goldbeard-ceadeus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/69/MH3U-Goldbeard_Ceadeus_Render_001.png/revision/latest/scale-to-width-down/993?cb=20130127182030"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -2063,6 +2272,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/goss-harag.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/77/MHRise-Goss_Harag_Render_001.png/revision/latest/scale-to-width-down/1049?cb=20210107143026"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2085,6 +2297,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/gravios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/d0/MHWilds-Gravios_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250121213257"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2270,6 +2485,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/green-plesioth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/00/MH3U-Green_Plesioth_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20130127182555"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -2309,6 +2527,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/guardian-arkveld.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/7b/MHWilds-Guardian_Arkveld_Custom_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250326172906"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -2350,6 +2571,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/guardian-ebony-odogaron.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/07/MHWilds-Guardian_Ebony_Odogaron_Custom_Render_001.png/revision/latest?cb=20250414211515"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -2371,6 +2595,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/guardian-fulgur-anjanath.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/b7/MHWilds-Guardian_Fulgur_Anjanath_Custom_Render_001.png/revision/latest?cb=20250413214828"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -2391,6 +2618,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/guardian-rathalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/6d/MHWilds-Guardian_Rathalos_Custom_Render_001.png/revision/latest?cb=20250413160814"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2452,6 +2682,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/hellblade-glavenus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/fe/MHGU-Hellblade_Glavenus_Render_001.png/revision/latest?cb=20161208153446"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2472,6 +2705,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/hirabami.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/ec/MHWilds-Hirabami_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250204230627"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2533,6 +2769,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ivory-lagiacrus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/9a/MH3G-Lagiacrus_Subspecies.png/revision/latest?cb=20111020090927"
+    ],
+    "elements": [
+      "Thunder",
+      "Water"
     ]
   },
   {
@@ -2553,6 +2793,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/jade-barroth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/96/IceBarroth.png/revision/latest?cb=20110213064226"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2592,6 +2835,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/jin-dahaad.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c1/MHWilds-Jin_Dahaad_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250212222640"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2615,6 +2861,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/jyuratodus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/70/MHRise-Jyuratodus_Render_001.png/revision/latest/scale-to-width-down/550?cb=20210308135419"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -2636,6 +2885,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/kecha-wacha.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/cb/MH4-Kecha_Wacha_Render_001.png/revision/latest?cb=20140120060935"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -2659,6 +2911,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/khezu.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/46/MHWA-Khezu_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20260919164122"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -2678,6 +2933,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/king-shakalaka.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/65/2ndGen-King_Shakalaka_Render_001.png/revision/latest?cb=20150303033813"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2702,6 +2960,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/kirin.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/f5/MHW-Kirin_Render_001.png/revision/latest?cb=20180307103956"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -2746,6 +3007,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/kulve-taroth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/00/MHW-Kulve_Taroth_Render_002.png/revision/latest?cb=20180419051425"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2772,6 +3036,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/kushala-daora.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/ef/MHWA-Kushala_Daora_Render_001.webp/revision/latest?cb=20260903142726"
+    ],
+    "elements": [
+      "Dragon",
+      "Ice"
     ]
   },
   {
@@ -2793,6 +3061,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/lagiacrus.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/77/MHWilds-Lagiacrus_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250626232337"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -2817,6 +3088,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/lagombi.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/db/MHRise-Lagombi_Render_001.png/revision/latest/scale-to-width-down/1016?cb=20210107153206"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2879,6 +3153,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/lavasioth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/84/MHW-Lavasioth_Render_001.png/revision/latest?cb=20180610063924"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -2900,6 +3177,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/legiana.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/34/MHW-Legiana_Render_001.png/revision/latest?cb=20171112123234"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2962,6 +3242,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/lunagaron.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/b0/MHRS-Lunagaron_Render_001.png/revision/latest/scale-to-width-down/947?cb=20211210005633"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -2984,6 +3267,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/lunastra.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/f8/MHW-Lunastra_Render_001.png/revision/latest?cb=20180530122508"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -3005,6 +3292,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/magma-almudron.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/9d/MHRS-Magma_Almudron_Render_001.png/revision/latest?cb=20220510143425"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3067,6 +3357,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/malzeno.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/20/MHRS-Malzeno_Render_001.png/revision/latest?cb=20210930140533"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -3090,6 +3383,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/mizutsune.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/61/MHWilds-Mizutsune_Render_001.png/revision/latest?cb=20250325144419"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -3172,6 +3468,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/nakarkos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/81/MHGen-Nakarkos_Render_003.png/revision/latest?cb=20160128154544"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -3192,6 +3491,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/namielle.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/d/d6/MHWI-Namielle_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190829150307"
+    ],
+    "elements": [
+      "Water",
+      "Thunder"
     ]
   },
   {
@@ -3239,6 +3542,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/narwa-the-allmother.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/36/MH20th-Narwa_the_Allmother_Render_001.png/revision/latest?cb=20231121183257"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -3361,6 +3667,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/nu-udra.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/cf/MHWilds-Nu_Udra_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250202192746"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3402,6 +3711,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/omega-planetes.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/48/MHWilds-Omega_Planetes_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250925070012"
+    ],
+    "elements": [
+      "Fire",
+      "Ice"
     ]
   },
   {
@@ -3422,6 +3735,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/oroshi-kirin.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/87/MH4-Oroshi_Kirin_Render_001.png/revision/latest?cb=20150109111051"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -3467,6 +3783,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/pink-rathian.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/1/14/MHW-Pink_Rathian_Render_001.png/revision/latest?cb=20180610063906"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3489,6 +3808,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/plesioth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/a/ac/MHGen-Plesioth_Render_001.png/revision/latest?cb=20151027200256"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -3510,6 +3832,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/plum-daimyo-hermitaur.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2f/MH4U-Plum_Daimyo_Hermitaur_Render_001.png/revision/latest?cb=20141003081547"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -3530,6 +3855,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/primordial-malzeno.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/76/MH20th-Primordial_Malzeno_Render_001.png/revision/latest?cb=20240325035848"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -3614,6 +3942,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/pyre-rakna-kadaki.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/3b/MHRS-Pyre_Rakna-Kadaki_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220613224619"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3633,6 +3964,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/quematrice.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/04/MHWilds-Quematrice_Render_001.png/revision/latest/scale-to-width-down/1042?cb=20240925011001"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3652,6 +3986,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/qurupeco.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2c/3rdGen-Qurupeco_Render_001.png/revision/latest?cb=20150304012241"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3720,6 +4057,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rajang.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/6/6d/MHRise-Rajang_Render_001.png/revision/latest/scale-to-width-down/1010?cb=20210217224211"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -3741,6 +4081,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rakna-kadaki.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/5e/MHRise-Rakna-Kadaki_Render_001.png/revision/latest/scale-to-width-down/1017?cb=20210217222509"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3769,6 +4112,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rathalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/1/12/MHWilds-Rathalos_Render_001.png/revision/latest/scale-to-width-down/1134?cb=20251112050049"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3797,6 +4143,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rathian.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/52/RathianWilds.png/revision/latest/scale-to-width-down/1200?cb=20250207223610"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3817,6 +4166,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/red-khezu.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/95/MH4-Red_Khezu_Render_001.png/revision/latest?cb=20140106095810"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -3857,6 +4209,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rey-dau.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/56/MHWilds-Rey_Dau_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20240820200505"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -3899,6 +4254,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/risen-kushala-daora.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/8e/MHRS-Risen_Kushala_Daora_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20221116142618"
+    ],
+    "elements": [
+      "Dragon",
+      "Ice"
     ]
   },
   {
@@ -3941,6 +4300,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/risen-teostra.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/95/MHRS-Risen_Teostra_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20221116142311"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -3964,6 +4326,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/risen-crimson-glow-valstrax.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/87/MHRS-Risen_Crimson_Glow_Valstrax_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20230201231938"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -4006,6 +4371,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/royal-ludroth.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c9/MHRise-Royal_Ludroth_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20201211023126"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4025,6 +4393,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ruby-basarios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/f2/MH4-Ruby_Basarios_Render_001.png/revision/latest?cb=20150102235243"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4086,6 +4457,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rusted-kushala-daora.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/23/MH4U-Rusted_Kushala_Daora_Render_001.png/revision/latest?cb=20200219020013"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -4106,6 +4480,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/rustrazor-ceanataur.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/21/MHGU-Rustrazor_Ceanataur_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20180517073826"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4126,6 +4503,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/safi-jiiva.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/92/MHWI-Safi%27jiiva_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20191207124403"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4170,6 +4550,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/savage-deviljho.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/ff/MHWI-Savage_Deviljho_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190927174959"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -4192,6 +4575,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/scarred-yian-garuga.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/f0/MHWI-Scarred_Yian_Garuga_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20191117113342"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4236,6 +4622,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/seething-bazelgeuse.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/58/MHRS-Seething_Bazelgeuse_Render_001.png/revision/latest?cb=20220629042340"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4278,6 +4667,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/seltas-queen.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/be/MH4-Seltas_Queen_Render_001.png/revision/latest?cb=20140106121847"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4365,6 +4757,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/shara-ishvalda.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/0/0f/MHWI-Shara_Ishvalda_Render_002.png/revision/latest/scale-to-width-down/1200?cb=20201002185439"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4407,6 +4802,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/shogun-ceanataur.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/7b/MHRS-Shogun_Ceanataur_Render_001.png/revision/latest?cb=20210930140712"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4428,6 +4826,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/shrieking-legiana.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2d/MHWI-Shrieking_Legiana_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190604214028"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -4475,6 +4876,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/silver-rathalos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/75/MHRS-Silver_Rathalos_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220810033833"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4515,6 +4919,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/snowbaron-lagombi.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/47/MHGen-Snowbaron_Lagombi_Render_001.png/revision/latest?cb=20160709095110"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -4556,6 +4963,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/soulseer-mizutsune.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/37/MHGU-Soulseer_Mizutsune_Render_001.png/revision/latest?cb=20161208101819"
+    ],
+    "elements": [
+      "Fire",
+      "Water"
     ]
   },
   {
@@ -4576,6 +4987,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/steel-uragaan.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/3e/Uragaan_Subspecies_render.png/revision/latest/scale-to-width-down/1200?cb=20140920234431"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4595,6 +5009,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/stonefist-hermitaur.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/47/MHGen-Stonefist_Hermitaur_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20160728104526"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4617,6 +5034,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/stygian-zinogre.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/ee/MHWI-Stygian_Zinogre_Render_001.png/revision/latest?cb=20191124095634"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -4645,6 +5065,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/teostra.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/29/MHRise-Teostra_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210427142335"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -4664,6 +5088,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/terra-shogun-ceanataur.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/ed/2ndGen-Terra_Shogun_Ceanataur_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20150303232349"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4685,6 +5112,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/tetranadon.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/9e/MHRise-Tetranadon_Render_001.png/revision/latest?cb=20200917144558"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4727,6 +5157,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/thunder-serpent-narwa.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/e9/MHRise-Thunder_Serpent_Narwa_Render_001.png/revision/latest/scale-to-width-down/936?cb=20211022001824"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -4746,6 +5179,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/thunderlord-zinogre.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/fe/MHGen-Thunderlord_Zinogre_Render_001.png/revision/latest?cb=20160710151425"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -4766,6 +5202,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/tidal-najarala.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/9/97/MH4U-Tidal_Najarala_Render_001.png/revision/latest?cb=20150127045342"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4786,6 +5225,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/tigerstripe-zamtrios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/e/e9/MH4U-Tigerstripe_Zamtrios_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20141004225137"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4837,6 +5279,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/tobi-kadachi.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/22/MHRise-Tobi-Kadachi_Render_001.png/revision/latest/scale-to-width-down/778?cb=20210308135404"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -4881,6 +5326,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/ukanlos.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/8c/MH4U-Ukanlos_Render_001.png/revision/latest?cb=20141009142242"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -4904,6 +5352,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/uragaan.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/5/52/MHW-Uragaan_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20180224094156"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -4923,6 +5374,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/uth-duna.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/c/c1/MHWilds-Uth_Duna_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20240925012227"
+    ],
+    "elements": [
+      "Water"
     ]
   },
   {
@@ -4966,6 +5420,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/valstrax.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/f1/MHGU-Valstrax_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20180705170900"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -4990,6 +5447,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/velkhana.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/1/1d/MHRS-Velkhana_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20230201231825"
+    ],
+    "elements": [
+      "Ice"
     ]
   },
   {
@@ -5052,6 +5512,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/violet-mizutsune.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/78/MHRS-Violet_Mizutsune_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20220915142039"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -5119,6 +5582,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/white-fatalis.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/f/fc/MH15th-White_Fatalis_Render_001.png/revision/latest?cb=20231121184202"
+    ],
+    "elements": [
+      "Thunder",
+      "Dragon"
     ]
   },
   {
@@ -5160,6 +5627,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/wind-serpent-ibushi.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/b/b0/MHRise-Wind_Serpent_Ibushi_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20211022001605"
+    ],
+    "elements": [
+      "Dragon"
     ]
   },
   {
@@ -5184,6 +5654,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/xeno-jiiva.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2f/MHW-Xeno%27jiiva_Render_001.png/revision/latest?cb=20190412154741"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -5223,6 +5697,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/yama-tsukami.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/4/41/2ndGen-Yama_Tsukami_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20150303044338"
+    ],
+    "elements": [
+      "Fire",
+      "Dragon"
     ]
   },
   {
@@ -5246,6 +5724,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/yian-garuga.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/73/MHWI-Yian_Garuga_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20190829150308"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -5269,6 +5750,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/yian-kut-ku.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/7e/YianKutKuWilds.png/revision/latest/scale-to-width-down/1028?cb=20250204233513"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
@@ -5290,6 +5774,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/zamtrios.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/8/89/MH4-Zamtrios_Render_001.png/revision/latest?cb=20140120060817"
+    ],
+    "elements": [
+      "Water",
+      "Ice"
     ]
   },
   {
@@ -5316,6 +5804,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/zinogre.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/3/37/MHRise-Zinogre_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20210308141128"
+    ],
+    "elements": [
+      "Thunder"
     ]
   },
   {
@@ -5335,6 +5826,10 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/zoh-shia.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/2/2e/MHWilds-Zoh_Shia_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20250326022025"
+    ],
+    "elements": [
+      "Fire",
+      "Thunder"
     ]
   },
   {
@@ -5356,6 +5851,9 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/large/zorah-magdaros.webp",
       "https://static.wikia.nocookie.net/monsterhunter/images/7/73/MHW-Zorah_Magdaros_Render_001.png/revision/latest/scale-to-width-down/1200?cb=20170921090345"
+    ],
+    "elements": [
+      "Fire"
     ]
   },
   {
