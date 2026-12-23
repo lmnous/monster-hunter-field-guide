@@ -758,6 +758,18 @@ body::before{content:none!important}
   background:#b9a46a;
   box-shadow:0 0 6px rgba(185,164,106,.55);
 }
+.card-body .arrow svg{
+  display:block;
+  width:15px;height:15px;
+  overflow:visible;
+}
+.card-body .arrow svg path{
+  fill:none;
+  stroke:currentColor;
+  stroke-width:2.6;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
 .card-body .arrow{
   position:relative;z-index:1;
   display:grid;place-items:center;
