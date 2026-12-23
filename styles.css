@@ -1750,3 +1750,6 @@ html body dialog#detail[open].has-monster-page-background{
 .grid[data-kind="outlanders"] .outlanders-card-body .card-sub{font:9px 'DM Mono';color:#c9b47a;margin-top:6px}
 .grid[data-kind="outlanders"] .outlanders-card-body .arrow{color:var(--acid);font-size:18px}
 @media(max-width:650px){.grid[data-kind="outlanders"] .outlanders-rarity{top:8px;left:8px}.grid[data-kind="outlanders"] .outlanders-monster-corner{left:8px;bottom:8px;width:48px;height:48px}.grid[data-kind="outlanders"] .outlanders-element-corner{right:8px;bottom:8px}}
+
+/* Preserve chapter breaks in Outlanders adventurer bond-story notes. */
+#detailLoreText.adventurer-lore-text{white-space:pre-line;line-height:1.75}
