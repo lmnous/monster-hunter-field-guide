@@ -1658,3 +1658,36 @@ html body dialog#detail[open].has-monster-page-background{
     will-change:auto;
   }
 }
+
+
+/* Large-monster nameplates: lighter frosted glass so artwork remains visible behind them. */
+#grid[data-kind="large"] .card .card-body,
+#grid[data-kind="large"] .card:hover .card-body{
+  background:linear-gradient(110deg,rgba(9,10,9,.40),rgba(12,12,10,.30))!important;
+  border-top:1px solid rgba(220,207,164,.15)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(135%)!important;
+  backdrop-filter:blur(14px) saturate(135%)!important;
+  box-shadow:inset 0 1px rgba(255,245,215,.055),0 -4px 18px rgba(0,0,0,.10)!important;
+}
+#grid[data-kind="large"] .card .card-body h3{
+  color:#f6f1e4!important;
+  text-shadow:0 2px 8px rgba(0,0,0,.78)!important;
+}
+#grid[data-kind="large"] .card .card-sub{
+  background:rgba(8,9,8,.34)!important;
+  border-color:rgba(215,198,151,.20)!important;
+  color:#d0c5a6!important;
+  text-shadow:0 1px 5px rgba(0,0,0,.7);
+}
+#grid[data-kind="large"] .card .card-body .arrow{
+  background:rgba(8,9,8,.35)!important;
+  border-color:rgba(215,198,151,.24)!important;
+  box-shadow:0 2px 8px rgba(0,0,0,.2);
+}
+@media(prefers-reduced-transparency:reduce){
+  #grid[data-kind="large"] .card .card-body{
+    background:rgba(8,9,8,.78)!important;
+    -webkit-backdrop-filter:none!important;
+    backdrop-filter:none!important;
+  }
+}
