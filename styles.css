@@ -1697,3 +1697,21 @@ html body dialog#detail[open].has-monster-page-background{
 #grid[data-kind="large"] .card.has-element-aura:focus-visible .card-body h3{
   text-shadow:0 0 14px var(--monster-element-aura),0 2px 8px rgba(0,0,0,.82)!important;
 }
+
+/* Monster Hunter Outlanders adventurer cards */
+.grid[data-kind="outlanders"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+.outlanders-card{aspect-ratio:1/1;cursor:default}
+.outlanders-card:hover{transform:translateY(-3px)}
+.outlanders-head-art{position:relative;display:grid;place-items:center;flex:1;min-height:0;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#343b32 0%,#1b211c 48%,#0b0e0c 100%);border-bottom:1px solid rgba(185,164,106,.18)}
+.outlanders-head-art:before{content:"";position:absolute;width:48%;height:66%;top:17%;border:1px solid rgba(185,164,106,.15);border-radius:48% 48% 42% 42%;background:linear-gradient(145deg,rgba(185,164,106,.09),rgba(255,255,255,.015));box-shadow:0 0 48px #b9a46a0b}
+.outlanders-art-mark{position:relative;z-index:1;font:9px 'DM Mono',monospace;letter-spacing:.18em;color:#827d69}
+.outlanders-rarity{position:absolute;top:12px;left:12px;z-index:2;font:9px 'DM Mono',monospace;letter-spacing:.12em;color:#c9b47a;border:1px solid #b9a46a55;padding:4px 6px;background:#090b09a8}
+.outlanders-card-info{min-height:74px;padding:11px 13px;background:#171e19}
+.outlanders-card-info h3{margin:0 0 9px;font:700 18px 'Barlow Condensed';text-transform:uppercase;line-height:1.05;color:#f0f0e8}
+.outlanders-meta{display:flex;justify-content:space-between;align-items:center;gap:7px;font:9px 'DM Mono';letter-spacing:.04em;color:#a9b09f}
+.outlanders-element{display:inline-flex;align-items:center;gap:5px;min-width:0}
+.outlanders-element-icon{width:17px;height:17px;object-fit:contain}
+.outlanders-weapon{color:#c9b47a;text-align:right}
+@media(max-width:900px){.grid[data-kind="outlanders"]{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.grid[data-kind="outlanders"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.outlanders-card-info{padding:10px}.outlanders-card-info h3{font-size:16px}.outlanders-meta{font-size:8px}.outlanders-rarity{top:8px;left:8px}}
+@media(max-width:380px){.grid[data-kind="outlanders"]{grid-template-columns:1fr}}
