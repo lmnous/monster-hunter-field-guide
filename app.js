@@ -1,6 +1,6 @@
 const GAME_NAMES={MH2:'Monster Hunter 2 (Dos)',MH3:'Monster Hunter 3 (Tri)',MHWorld:'Monster Hunter: World',MHRise:'Monster Hunter Rise',MHRS:'Monster Hunter Rise: Sunbreak',MHST3:'Monster Hunter Stories 3: Twisted Reflection',MHFU:'Monster Hunter Freedom Unite',MH3U:'Monster Hunter 3 Ultimate',MH4U:'Monster Hunter 4 Ultimate',MHGU:'Monster Hunter Generations Ultimate',MHW:'Monster Hunter: World',MHWI:'Monster Hunter World: Iceborne',MHR:'Monster Hunter Rise',MHSB:'Monster Hunter Rise: Sunbreak',MHWilds:'Monster Hunter Wilds',MHOutlanders:'Monster Hunter Outlanders',MHST:'Monster Hunter Stories',MHST2:'Monster Hunter Stories 2'};
 const GAME_LOGOS={
-  MH2:'assets/mh2-dos-logo.webp',
+  MH2:'assets/mh2-dos-logo.webp?v=2',
   MH3:'https://assets.stickpng.com/images/61054cfddc0b38000460084b.png',
   MHFU:'https://static.wikia.nocookie.net/monsterhunter/images/9/92/Logo-MHFU.png/revision/latest?cb=20100101125755',
   MH3U:'https://static.wikia.nocookie.net/monsterhunter/images/8/8b/Logo-MH3U.png/revision/latest/scale-to-width-down/500?cb=20120914171355',
