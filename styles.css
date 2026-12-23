@@ -1810,3 +1810,38 @@ html body dialog#detail[open].has-monster-page-background{
 /* Ensure the two Fated Adventurer renders override per-character zoom rules. */
 .grid[data-kind="outlanders"] .outlanders-card-art .fated-male-card-art{z-index:0;transform:translate(-13%,2%) scale(1.08);transform-origin:center bottom;opacity:.94}
 .grid[data-kind="outlanders"] .outlanders-card-art .fated-female-card-art{z-index:1;transform:translate(8%,0) scale(1.13);transform-origin:center bottom}
+
+
+/* Fated Adventurer detail: two characters side-by-side; both bond illustrations stack beneath the female. */
+#detail .detail-art #detailImage[hidden],
+#detail .detail-art img[hidden],
+#detail .detail-outlander-pair[hidden]{display:none!important}
+#detail .detail-art:has(#detailOutlanderPair:not([hidden])){
+  display:block!important;width:100%;height:auto!important;min-height:0!important;max-height:none!important;
+  padding:64px 3vw 18px!important;overflow:visible!important;
+}
+#detail .detail-outlander-pair{
+  width:min(1180px,96vw);margin:0 auto;display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;
+  gap:clamp(18px,4vw,56px);
+}
+#detail .detail-outlander-pair[hidden]{display:none!important}
+#detail .detail-outlander-male,#detail .detail-outlander-female{
+  min-width:0;display:flex;flex-direction:column;align-items:center;gap:18px;
+}
+#detail .detail-outlander-pair img.detail-fated-character{
+  position:static!important;display:block;width:100%;height:min(62vh,680px);
+  max-width:100%;max-height:none;object-fit:contain;object-position:center bottom;
+}
+#detail .detail-outlander-pair img.detail-fated-bond{
+  position:static!important;display:block;width:min(100%,620px);height:auto;
+  max-height:none;max-width:100%;object-fit:contain;border-radius:8px;
+  margin:0 auto;filter:drop-shadow(0 12px 24px #0009);
+}
+@media(max-width:650px){
+ #detail .detail-art:has(#detailOutlanderPair:not([hidden])){padding:56px 3vw 14px!important}
+ #detail .detail-outlander-pair{width:100%;gap:10px}
+ #detail .detail-outlander-male,#detail .detail-outlander-female{gap:10px}
+ #detail .detail-outlander-pair img.detail-fated-character{height:42vh}
+ #detail .detail-outlander-pair img.detail-fated-bond{width:100%}
+}
