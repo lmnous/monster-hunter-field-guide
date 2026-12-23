@@ -8,7 +8,7 @@ window.OUTLANDERS_CHARACTER_DATA = [
   {name:"Luxheart",rarity:"SR",element:"Thunder",weapon:"Great Sword",monster:"Tzitzi-Ya-Ku"},
   {name:"Madelyn",rarity:"SR",element:"Water",weapon:"Bow",monster:"Pukei-Pukei"},
   {name:"Midori",rarity:"SSR",element:"Fire",weapon:"Longsword",monster:"Rathian"},
-  {name:"Ouyang Varen",rarity:"SR",element:"Water",weapon:"Lance",monster:null},
+  {name:"Ouyang Varen",rarity:"SR",element:"Water",weapon:"Lance",monster:"Barroth",monster:null},
   {name:"Pepper",rarity:"SSR",element:"Water",weapon:"Heavy Bowgun",monster:"Paolumu"},
   {name:"Pyro",rarity:"SSR",element:"Dragon",weapon:"Great Sword",monster:"Anjanath"},
   {name:"Raya",rarity:"SR",element:"Fire",weapon:"Dual Blades",monster:"Kulu-Ya-Ku"},
