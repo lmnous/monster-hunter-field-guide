@@ -1753,3 +1753,6 @@ html body dialog#detail[open].has-monster-page-background{
 
 /* Preserve chapter breaks in Outlanders adventurer bond-story notes. */
 #detailLoreText.adventurer-lore-text{white-space:pre-line;line-height:1.75}
+
+/* Character bond-story illustration shown after the full chapter text. */
+#detail .adventurer-bond-image{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:center;margin:22px 0 8px;border:1px solid rgba(185,164,106,.28);border-radius:4px;box-shadow:0 12px 32px #0008}
