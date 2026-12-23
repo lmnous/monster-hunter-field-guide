@@ -316,7 +316,7 @@ function render(){
   grid.append(frag);return;
  }
 
- const q=$('#search').value.toLocaleLowerCase(),g=gameSelect.value,c=classSelect.value;
+ const g=gameSelect.value,c=classSelect.value;
  if(activeKind==='endemic'){
   const entries=[...(window.ENDEMIC_LIFE_DATA||[])].filter(x=>{const games=[x.introduced,x.latest].filter(Boolean).map(canonicalGameCode);return (!g||games.includes(g))&&(!q||x.name.toLowerCase().includes(q)||x.description.toLowerCase().includes(q));});
   entries.sort((a,b)=>sortMode==='name'?a.name.localeCompare(b.name):a.name.localeCompare(b.name));
