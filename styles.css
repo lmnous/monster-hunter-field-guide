@@ -1727,3 +1727,8 @@ html body dialog#detail[open].has-monster-page-background{
 .outlanders-head-art:has(.outlanders-character-art:not([hidden])) .outlanders-art-mark{display:none}
 .outlanders-art-mark{z-index:1;pointer-events:none}
 .outlanders-rarity,.outlanders-element-corner{z-index:2}
+
+/* Outlanders represented-monster icon, paired opposite the element badge. */
+.outlanders-monster-corner{position:absolute;left:12px;bottom:12px;z-index:2;width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(210,198,155,.38);border-radius:50%;background:rgba(8,11,9,.78);box-shadow:0 4px 16px #0009;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.outlanders-monster-icon{width:29px;height:29px;object-fit:contain;filter:drop-shadow(0 2px 5px #000b)}
+@media(max-width:650px){.outlanders-monster-corner{left:9px;bottom:9px;width:40px;height:40px}.outlanders-monster-icon{width:25px;height:25px}}
