@@ -411,7 +411,8 @@ function openDetail(m){
     detailArt.hidden=false;
     if(character.name==="Fated Adventurer"){
       pic.hidden=true;fatedPair.hidden=false;
-      const male=$('#detailFatedMale'),female=$('#detailFatedFemale'),femaleBond=$('#detailFatedFemaleBond'),maleBond=$('#detailFatedMaleBond');
+      const male=$('#detailFatedMale'),female=$('#detailFatedFemale'),storyImages=$('#detailFatedStoryImages'),femaleBond=$('#detailFatedFemaleBond'),maleBond=$('#detailFatedMaleBond');
+      storyImages.hidden=false;
       male.src='assets/outlanders/fated-adventurer-male.webp';male.onerror=()=>{male.hidden=true};
       female.src='assets/outlanders/fated-adventurer.webp';female.onerror=()=>{female.hidden=true};
       femaleBond.src='assets/outlanders/fated-adventurer-bond-story.webp';femaleBond.onerror=()=>{femaleBond.hidden=true};
@@ -432,13 +433,14 @@ function openDetail(m){
     holder.innerHTML='';
     const loreText=$('#detailLoreText');loreText.classList.add('adventurer-lore-text');loreText.textContent=character.lore||'Adventurer lore and field notes will be added here soon.';
     const bondImage=document.querySelector('#detail .adventurer-bond-image');if(bondImage)bondImage.remove();
+    const fatedStoryImages=$('#detailFatedStoryImages');if(fatedStoryImages)fatedStoryImages.hidden=character.name!=='Fated Adventurer';
     const bondSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
     if(character.name!=='Fated Adventurer'){const image=document.createElement('img');image.className='adventurer-bond-image';image.src=`assets/outlanders/${bondSlug}-bond-story.webp`;image.alt=`${character.name} bond story artwork`;image.loading='lazy';image.decoding='async';image.onerror=()=>image.remove();loreText.insertAdjacentElement('afterend',image)}
     const source=$('#detailLoreSource');source.hidden=true;
     document.querySelector('#detail .api-credit').textContent='Monster Hunter Outlanders · Adventurer profile.';
     dialog.showModal();return;
   }
-  const detailOutlanderPair=$('#detailOutlanderPair');if(detailOutlanderPair)detailOutlanderPair.hidden=true;
+  const detailOutlanderPair=$('#detailOutlanderPair');if(detailOutlanderPair)detailOutlanderPair.hidden=true;const detailFatedStoryImages=$('#detailFatedStoryImages');if(detailFatedStoryImages)detailFatedStoryImages.hidden=true;
   const detailWeaponIcon=$('#detailWeaponIcon');if(detailWeaponIcon)detailWeaponIcon.hidden=true;
   setMonsterPageBackground(m.name || m.display_name || m.monster_name);
   const endemic=m.kind==='endemic';
