@@ -1715,3 +1715,8 @@ html body dialog#detail[open].has-monster-page-background{
 @media(max-width:900px){.grid[data-kind="outlanders"]{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.grid[data-kind="outlanders"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.outlanders-card-info{padding:10px}.outlanders-card-info h3{font-size:16px}.outlanders-meta{font-size:8px}.outlanders-rarity{top:8px;left:8px}}
 @media(max-width:380px){.grid[data-kind="outlanders"]{grid-template-columns:1fr}}
+
+/* Match the monster-card elemental badge placement on Outlanders cards. */
+.outlanders-element-corner{position:absolute;right:12px;bottom:12px;z-index:3;width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(210,198,155,.38);border-radius:50%;background:rgba(8,11,9,.78);box-shadow:0 4px 16px #0009;backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+.outlanders-element-corner .outlanders-element-icon{width:25px;height:25px;object-fit:contain;filter:drop-shadow(0 2px 5px #000b)}
+@media(max-width:650px){.outlanders-element-corner{right:9px;bottom:9px;width:40px;height:40px}.outlanders-element-corner .outlanders-element-icon{width:22px;height:22px}}
