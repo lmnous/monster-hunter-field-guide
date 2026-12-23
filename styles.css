@@ -1806,3 +1806,7 @@ html body dialog#detail[open].has-monster-page-background{
  .grid[data-kind="outlanders"] .fated-male-card-art{transform:translate(-14%,3%) scale(1.02)}
  .grid[data-kind="outlanders"] .fated-female-card-art{transform:translate(8%,0) scale(1.1)}
 }
+
+/* Ensure the two Fated Adventurer renders override per-character zoom rules. */
+.grid[data-kind="outlanders"] .outlanders-card-art .fated-male-card-art{z-index:0;transform:translate(-13%,2%) scale(1.08);transform-origin:center bottom;opacity:.94}
+.grid[data-kind="outlanders"] .outlanders-card-art .fated-female-card-art{z-index:1;transform:translate(8%,0) scale(1.13);transform-origin:center bottom}
