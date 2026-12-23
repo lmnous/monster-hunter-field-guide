@@ -1595,3 +1595,28 @@ html body dialog#detail[open].has-monster-page-background{
   .grid .card .monster-portrait,
   .grid .card .endemic-artwork{transform:none!important;transition:none!important}
 }
+
+
+/* Large-monster elemental aura: uses in-game elements, never weakness data. */
+:root{
+ --aura-fire:rgba(255,82,35,.72);
+ --aura-water:rgba(45,166,255,.72);
+ --aura-thunder:rgba(255,208,55,.76);
+ --aura-ice:rgba(107,205,255,.76);
+ --aura-dragon:rgba(172,83,255,.78);
+}
+.grid .card.has-element-aura .card-img::after{
+ content:"";position:absolute;inset:5%;border-radius:inherit;pointer-events:none;
+ opacity:0;transition:opacity .22s ease;
+ background:radial-gradient(ellipse at center,var(--monster-element-aura),transparent 68%);
+ filter:blur(19px);z-index:0;
+}
+.grid .card.has-element-aura:hover .card-img::after,
+.grid .card.has-element-aura:focus-visible .card-img::after{opacity:.72}
+.grid .card.has-element-aura .monster-portrait{position:relative;z-index:1}
+@media(hover:none){
+ .grid .card.has-element-aura:hover .card-img::after{opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+ .grid .card.has-element-aura .card-img::after{transition:none}
+}
