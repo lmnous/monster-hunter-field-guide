@@ -1620,34 +1620,3 @@ html body dialog#detail[open].has-monster-page-background{
 @media(prefers-reduced-motion:reduce){
  .grid .card.has-element-aura .card-img::after{transition:none}
 }
-
-
-/* Relic-gold wordmark glow: a restrained, living highlight over the existing logo. */
-.intro-row .intro-title-logo img{
-  filter:
-    drop-shadow(0 0 3px rgba(235,211,151,.62))
-    drop-shadow(0 0 11px rgba(205,174,103,.48))
-    drop-shadow(0 0 27px rgba(176,139,66,.28))
-    drop-shadow(0 9px 24px rgba(0,0,0,.5))!important;
-  transform:translateZ(0);
-  animation:wordmark-relic-glow 4.8s ease-in-out infinite;
-}
-@keyframes wordmark-relic-glow{
-  0%,100%{
-    filter:
-      drop-shadow(0 0 3px rgba(235,211,151,.52))
-      drop-shadow(0 0 10px rgba(205,174,103,.38))
-      drop-shadow(0 0 22px rgba(176,139,66,.22))
-      drop-shadow(0 9px 24px rgba(0,0,0,.5));
-  }
-  50%{
-    filter:
-      drop-shadow(0 0 5px rgba(255,232,174,.82))
-      drop-shadow(0 0 16px rgba(220,188,112,.62))
-      drop-shadow(0 0 34px rgba(190,151,76,.38))
-      drop-shadow(0 9px 24px rgba(0,0,0,.5));
-  }
-}
-@media(prefers-reduced-motion:reduce){
-  .intro-row .intro-title-logo img{animation:none}
-}
