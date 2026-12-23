@@ -316,6 +316,7 @@ function render(){
    card.innerHTML=`<div class="card-img outlanders-card-art"><img class="outlanders-character-art" src="assets/outlanders/${artSlug}.webp" alt="${character.name} artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${elementIcon}</div><div class="card-body outlanders-card-body"><div><h3>${character.name}</h3><div class="card-sub">${character.weapon}</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
    const artPanel=card.querySelector('.outlanders-card-art'),habitatBackground=character.monster?getMonsterPageBackground(character.monster):'assets/locations/ancient-forest.jpg';
    if(habitatBackground){artPanel.classList.add('has-habitat-background');artPanel.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
+   card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open adventurer profile for ${character.name}`);card.addEventListener('click',()=>openDetail({...character,kind:'adventurer'}));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail({...character,kind:'adventurer'})}});
    frag.append(card);
   }
   grid.append(frag);return;
@@ -393,6 +394,34 @@ function setMonsterPageBackground(monsterName) {
   }
 }
 function openDetail(m){
+  if(m.kind==='adventurer'){
+    const character=m,slug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+    const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(x=>x.name===character.monster):null;
+    const dialog=$('#detail'),pic=$('#detailImage'),icon=$('#detailIcon'),holder=$('#detailGames');
+    if(character.monster)setMonsterPageBackground(character.monster);
+    else{
+      dialog.classList.add('has-monster-page-background');
+      dialog.style.backgroundImage='linear-gradient(180deg,rgba(5,7,6,.22) 0%,rgba(5,7,6,.48) 48%,rgba(5,7,6,.78) 100%),url("assets/locations/ancient-forest.jpg")';
+      dialog.style.backgroundSize='cover';dialog.style.backgroundPosition='center';dialog.style.backgroundRepeat='no-repeat';
+    }
+    document.querySelector('#detail .detail-art').hidden=false;
+    pic.hidden=false;pic.classList.remove('fallback');pic.alt=`${character.name} full artwork`;pic.src=`assets/outlanders/${slug}.webp`;
+    pic.onerror=()=>{pic.hidden=true};
+    icon.hidden=!monsterRecord?.icon_url;icon.onerror=()=>{icon.hidden=true};if(monsterRecord?.icon_url){icon.alt=`${character.monster} icon`;icon.src=imageUrl(iconUrl(monsterRecord))}
+    $('#detailName').textContent=character.name;$('#detailJp').textContent='';
+    $('#detailClass').textContent=`OUTLANDERS · ${character.rarity}`;
+    const captions=document.querySelectorAll('#detail .detail-caption');
+    if(captions[0])captions[0].textContent='ADVENTURER PROFILE';
+    if(captions[1])captions[1].textContent='FIELD NOTES · ADVENTURER LORE';
+    holder.innerHTML='';
+    for(const label of [character.weapon,character.element&&character.element!=='All'?`${character.element} Element`:null,character.monster?`Inspired by ${character.monster}`:null].filter(Boolean)){
+      const tag=document.createElement('span');tag.className='game-logo-fallback';tag.textContent=label;holder.append(tag);
+    }
+    $('#detailLoreText').textContent=character.lore||'Adventurer lore and field notes will be added here soon.';
+    const source=$('#detailLoreSource');source.hidden=true;
+    document.querySelector('#detail .api-credit').textContent='Monster Hunter Outlanders · Adventurer profile.';
+    dialog.showModal();return;
+  }
   setMonsterPageBackground(m.name || m.display_name || m.monster_name);
   const endemic=m.kind==='endemic';
   document.querySelector('#detail .detail-art').hidden=false;
