@@ -315,7 +315,7 @@ function render(){
    const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(m=>m.name===character.monster):null;
    const monsterIcon=monsterRecord?.icon_url?`<span class="outlanders-monster-corner" title="Inspired by ${character.monster}"><img class="outlanders-monster-icon" src="${imageUrl(iconUrl(monsterRecord))}" alt="${character.monster} icon" loading="lazy" decoding="async"></span>`:'';
    const artSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-   card.innerHTML=`<div class="card-img outlanders-card-art"><img class="outlanders-character-art" src="assets/outlanders/${artSlug}.webp" alt="${character.name} artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${weaponIcon}${elementIcon}</div><div class="card-body outlanders-card-body"><div><h3>${character.name}</h3><div class="card-sub">${character.weapon}</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
+   card.innerHTML=`<div class="card-img outlanders-card-art">${character.name==="Fated Adventurer"?`<img class="outlanders-character-art fated-male-card-art" src="assets/outlanders/fated-adventurer-male.webp" alt="Male Fated Adventurer artwork" loading="lazy" decoding="async" onerror="this.hidden=true">`:``}<img class="outlanders-character-art ${character.name==="Fated Adventurer"?"fated-female-card-art":""}" src="assets/outlanders/${artSlug}.webp" alt="${character.name} artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${weaponIcon}${elementIcon}</div><div class="card-body outlanders-card-body"><div><h3>${character.name}</h3><div class="card-sub">${character.weapon}</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
    const artPanel=card.querySelector('.outlanders-card-art'),habitatBackground=character.monster?getMonsterPageBackground(character.monster):'assets/locations/ancient-forest.jpg';
    if(habitatBackground){artPanel.classList.add('has-habitat-background');artPanel.style.setProperty('--card-habitat-background',`url("${habitatBackground}")`)}
    card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`Open adventurer profile for ${character.name}`);card.addEventListener('click',()=>openDetail({...character,kind:'adventurer'}));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDetail({...character,kind:'adventurer'})}});
@@ -407,9 +407,18 @@ function openDetail(m){
       dialog.style.backgroundImage='linear-gradient(180deg,rgba(5,7,6,.22) 0%,rgba(5,7,6,.48) 48%,rgba(5,7,6,.78) 100%),url("assets/locations/ancient-forest.jpg")';
       dialog.style.backgroundSize='cover';dialog.style.backgroundPosition='center';dialog.style.backgroundRepeat='no-repeat';
     }
-    document.querySelector('#detail .detail-art').hidden=false;
-    pic.hidden=false;pic.classList.remove('fallback');pic.alt=`${character.name} full artwork`;pic.src=`assets/outlanders/${slug}.webp`;
-    pic.onerror=()=>{pic.hidden=true};
+    const detailArt=document.querySelector('#detail .detail-art'),fatedPair=$('#detailOutlanderPair');
+    detailArt.hidden=false;
+    if(character.name==="Fated Adventurer"){
+      pic.hidden=true;fatedPair.hidden=false;
+      const male=$('#detailFatedMale'),female=$('#detailFatedFemale'),bond=$('#detailFatedBond');
+      male.src='assets/outlanders/fated-adventurer-male.webp';male.onerror=()=>{male.hidden=true};
+      female.src='assets/outlanders/fated-adventurer.webp';female.onerror=()=>{female.hidden=true};
+      bond.src='assets/outlanders/fated-adventurer-male-bond-story.webp';bond.onerror=()=>{bond.hidden=true};
+    }else{
+      fatedPair.hidden=true;pic.hidden=false;pic.classList.remove('fallback');pic.alt=`${character.name} full artwork`;pic.src=`assets/outlanders/${slug}.webp`;
+      pic.onerror=()=>{pic.hidden=true};
+    }
     icon.hidden=!monsterRecord?.icon_url;icon.style.display=monsterRecord?.icon_url?'':'none';icon.onerror=()=>{icon.hidden=true;icon.style.display='none'};if(monsterRecord?.icon_url){icon.alt=`${character.monster} icon`;icon.src=imageUrl(iconUrl(monsterRecord))}else{icon.removeAttribute('src');icon.removeAttribute('alt')}
     const weaponIconFile={"Great Sword":"MHWI-Great_Sword_Icon_Rare_2.png","Long Sword":"MHWI-Long_Sword_Icon_Rare_2.png","Longsword":"MHWI-Long_Sword_Icon_Rare_2.png","Dual Blades":"MHWI-Dual_Blades_Icon_Rare_2.png","Hammer":"MHWI-Hammer_Icon_Rare_2.png","Lance":"MHWI-Lance_Icon_Rare_2.png","Bow":"MHWI-Bow_Icon_Rare_2.png","Heavy Bowgun":"MHWI-Heavy_Bowgun_Icon_Rare_2.png"}[character.weapon];
     weaponIcon.hidden=!weaponIconFile;weaponIcon.style.display=weaponIconFile?'':'none';weaponIcon.onerror=()=>{weaponIcon.hidden=true;weaponIcon.style.display='none'};if(weaponIconFile){weaponIcon.src=`assets/weapons/${weaponIconFile}`;weaponIcon.alt=`${character.weapon} icon`;weaponIcon.title=character.weapon}else{weaponIcon.removeAttribute('src');weaponIcon.removeAttribute('alt');weaponIcon.removeAttribute('title')}
@@ -423,7 +432,7 @@ function openDetail(m){
     const loreText=$('#detailLoreText');loreText.classList.add('adventurer-lore-text');loreText.textContent=character.lore||'Adventurer lore and field notes will be added here soon.';
     const bondImage=document.querySelector('#detail .adventurer-bond-image');if(bondImage)bondImage.remove();
     const bondSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-    const image=document.createElement('img');image.className='adventurer-bond-image';image.src=`assets/outlanders/${bondSlug}-bond-story.webp`;image.alt=`${character.name} bond story artwork`;image.loading='lazy';image.decoding='async';image.onerror=()=>image.remove();loreText.insertAdjacentElement('afterend',image);
+    if(character.name!=='Fated Adventurer'){const image=document.createElement('img');image.className='adventurer-bond-image';image.src=`assets/outlanders/${bondSlug}-bond-story.webp`;image.alt=`${character.name} bond story artwork`;image.loading='lazy';image.decoding='async';image.onerror=()=>image.remove();loreText.insertAdjacentElement('afterend',image)}
     const source=$('#detailLoreSource');source.hidden=true;
     document.querySelector('#detail .api-credit').textContent='Monster Hunter Outlanders · Adventurer profile.';
     dialog.showModal();return;
