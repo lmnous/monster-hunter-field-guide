@@ -299,6 +299,23 @@ function applyMonsterElementAura(card,monster){
 }
 function hydrate(){const endemicGames=(window.ENDEMIC_LIFE_DATA||[]).flatMap(m=>[m.introduced,m.latest].filter(Boolean).map(canonicalGameCode));const games=[...new Set([...all.flatMap(m=>(m.title||[]).map(canonicalGameCode)),...endemicGames])];for(const g of games){const o=document.createElement('option');o.value=g;o.textContent=(GAME_NAMES[g]||g).toUpperCase();gameSelect.append(o)}for(const g of GAME_ORDER.filter(g=>games.includes(g))){const b=document.createElement('button');b.type='button';b.className='game-button';b.dataset.game=g;b.setAttribute('aria-label','Show monsters from '+(GAME_NAMES[g]||g));b.title=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.src=imageUrl(GAME_LOGOS[g]);logo.alt='';logo.loading='lazy';logo.onerror=()=>{b.textContent='';const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)};b.append(logo)}else{const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)}b.addEventListener('click',()=>{gameSelect.value=gameSelect.value===g?'':g;render()});gameButtons.append(b)}const cats=[...new Set(all.map(m=>m.category))].sort((a,b)=>(CLASS_NAMES[a]||a).localeCompare(CLASS_NAMES[b]||b));for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=(CLASS_NAMES[c]||c).toUpperCase();classSelect.append(o)}}
 function render(){
+ const q=$('#search').value.toLocaleLowerCase();
+ if(activeKind==='outlanders'){
+  const characters=[...(window.OUTLANDERS_CHARACTER_DATA||[])].filter(c=>!q||c.name.toLocaleLowerCase().includes(q));
+  characters.sort((a,b)=>sortMode==='name'?a.name.localeCompare(b.name):0);
+  grid.dataset.kind='outlanders';gameButtons.hidden=true;
+  $('#count').textContent=`${characters.length} OUTLANDERS ADVENTURERS · 16 IN THE FIELD GUIDE`;
+  kindButtons.forEach(b=>{const on=b.dataset.kind==='outlanders';b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
+  $('#empty').hidden=characters.length>0;grid.innerHTML='';const frag=document.createDocumentFragment();
+  for(const character of characters){
+   const card=document.createElement('article');card.className='card outlanders-card';card.setAttribute('aria-label',character.name);
+   const elementIcon=character.element==='All'?'':`<img class="outlanders-element-icon" src="assets/element-${ELEMENT_ICON[character.element]}.svg" alt="${character.element} element" title="${character.element}">`;
+   card.innerHTML=`<div class="outlanders-head-art" role="img" aria-label="${character.name} head artwork pending"><span class="outlanders-art-mark">HEAD ART</span><span class="outlanders-rarity">${character.rarity}</span></div><div class="outlanders-card-info"><h3>${character.name}</h3><div class="outlanders-meta"><span class="outlanders-element">${elementIcon}<span>${character.element}</span></span><span class="outlanders-weapon">${character.weapon}</span></div></div>`;
+   frag.append(card);
+  }
+  grid.append(frag);return;
+ }
+
  const q=$('#search').value.toLocaleLowerCase(),g=gameSelect.value,c=classSelect.value;
  if(activeKind==='endemic'){
   const entries=[...(window.ENDEMIC_LIFE_DATA||[])].filter(x=>{const games=[x.introduced,x.latest].filter(Boolean).map(canonicalGameCode);return (!g||games.includes(g))&&(!q||x.name.toLowerCase().includes(q)||x.description.toLowerCase().includes(q));});
