@@ -235,6 +235,37 @@ function loadArtwork(img,m,hideOnFailure=false){const urls=artCandidates(m);img.
 function canonicalGameCode(code){return ({MHWorld:'MHW',MHRise:'MHR',MHRS:'MHSB'}[code]||code)}
 function iconUrl(m){return m.icon_url||''}
 function imageUrl(url){if(!url||!/^https?:\/\//i.test(url))return url||'';if(/^https?:\/\/monsterhunterwiki\.org\/wiki\/Special:FilePath\//i.test(url))return url;return 'https://images.weserv.nl/?url='+encodeURIComponent(url.replace(/^https?:\/\//i,''))}
+function setupCardParallax(){
+ if(!grid||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const reset=card=>{
+  const artwork=card&&card.querySelector('.monster-portrait, .endemic-artwork');
+  if(!artwork)return;
+  artwork.style.setProperty('--parallax-x','0px');
+  artwork.style.setProperty('--parallax-y','0px');
+  card.classList.remove('is-parallax-active');
+ };
+ grid.addEventListener('pointermove',event=>{
+  if(event.pointerType!=='mouse')return;
+  const target=event.target instanceof Element?event.target:null;
+  const card=target&&target.closest('.card');
+  if(!card||!grid.contains(card))return;
+  const artwork=card.querySelector('.monster-portrait, .endemic-artwork');
+  if(!artwork)return;
+  const rect=card.getBoundingClientRect();
+  const x=(event.clientX-(rect.left+rect.width/2))/(rect.width/2);
+  const y=(event.clientY-(rect.top+rect.height/2))/(rect.height/2);
+  artwork.style.setProperty('--parallax-x',`${Math.max(-1,Math.min(1,x))*10}px`);
+  artwork.style.setProperty('--parallax-y',`${Math.max(-1,Math.min(1,y))*7}px`);
+  card.classList.add('is-parallax-active');
+ });
+ grid.addEventListener('pointerout',event=>{
+  const target=event.target instanceof Element?event.target:null;
+  const card=target&&target.closest('.card');
+  if(!card||card.contains(event.relatedTarget))return;
+  reset(card);
+ });
+ grid.addEventListener('pointerleave',()=>grid.querySelectorAll('.card.is-parallax-active').forEach(reset));
+}
 function hydrate(){const endemicGames=(window.ENDEMIC_LIFE_DATA||[]).flatMap(m=>[m.introduced,m.latest].filter(Boolean).map(canonicalGameCode));const games=[...new Set([...all.flatMap(m=>(m.title||[]).map(canonicalGameCode)),...endemicGames])];for(const g of games){const o=document.createElement('option');o.value=g;o.textContent=(GAME_NAMES[g]||g).toUpperCase();gameSelect.append(o)}for(const g of GAME_ORDER.filter(g=>games.includes(g))){const b=document.createElement('button');b.type='button';b.className='game-button';b.dataset.game=g;b.setAttribute('aria-label','Show monsters from '+(GAME_NAMES[g]||g));b.title=GAME_NAMES[g]||g;if(GAME_LOGOS[g]){const logo=document.createElement('img');logo.src=imageUrl(GAME_LOGOS[g]);logo.alt='';logo.loading='lazy';logo.onerror=()=>{b.textContent='';const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)};b.append(logo)}else{const t=document.createElement('span');t.className='game-button-fallback';t.textContent=GAME_NAMES[g]||g;b.append(t)}b.addEventListener('click',()=>{gameSelect.value=gameSelect.value===g?'':g;render()});gameButtons.append(b)}const cats=[...new Set(all.map(m=>m.category))].sort((a,b)=>(CLASS_NAMES[a]||a).localeCompare(CLASS_NAMES[b]||b));for(const c of cats){const o=document.createElement('option');o.value=c;o.textContent=(CLASS_NAMES[c]||c).toUpperCase();classSelect.append(o)}}
 function render(){
  const q=$('#search').value.toLocaleLowerCase(),g=gameSelect.value,c=classSelect.value;
