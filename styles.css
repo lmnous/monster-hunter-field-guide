@@ -1874,3 +1874,7 @@ html body dialog#detail[open].has-monster-page-background{
 }
 #detail .detail-outlander-male,
 #detail .detail-outlander-female{width:100%;min-width:0}
+
+
+/* Do not render the optional weapon icon slot on monster/endemic detail headings. */
+#detail .detail-name img[hidden]{display:none!important}
