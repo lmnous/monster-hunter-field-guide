@@ -82,6 +82,7 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Radiant Legiana",
     "Radiant Paolumu",
     "Radiant Pukei-Pukei",
+    "Radiant Azure Rathalos",
     "Radiant Rathalos",
     "Radiant Rathian",
     "Radiant Pink Rathian",
@@ -437,6 +438,10 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Uragaan",
     "Volvidon",
     "Radiant Anjanath",
+    "Radiant Dodogama",
+    "Radiant Lavasioth",
+    "Radiant Barnos",
+    "Radiant Gastodon",
     "Radiant Barroth",
     "Uroktor",
     // Endemic life (primary habitat / closest biome equivalent)
@@ -558,6 +563,7 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Shara Ishvalda",
     "White Fatalis",
     "Zoh Shia",
+    "Umbral Ruger Aidal",
     "Ruger Aidal",
     // Endemic life (primary habitat / closest biome equivalent)
     "Curioshell Crab",
