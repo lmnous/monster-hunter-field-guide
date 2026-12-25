@@ -3159,5 +3159,22 @@ window.SMALL_MONSTER_DATA = [
     "weakness_elements": [],
     "lore": "Radiant Gastodon is the Radiantite-altered form of Gastodon, a small monster encountered in the Elder's Recess and recorded in Monster Hunter Outlanders. The Radiant form carries the characteristic transformation associated with Radiant species in Aesoland.\n\nFIELD READING\nGastodon are territorial, ground-dwelling monsters that react aggressively to intruders. They can rush at targets with force despite their smaller size, so hunters should remain aware of nearby individuals when fighting in their territory.\n\nFORM & IDENTITY\nThis small-monster entry records the Radiant form of Gastodon. Radiant species are mutated by Radiantite found in Aesoland. Specific elemental weaknesses and detailed combat behavior for this small variant are not confirmed in the available field references.",
     "lore_url": "https://monsterhunterwiki.org/wiki/Gastodon"
+  },
+  {
+    "monster_id": "mhwilds-omega-micros",
+    "name": "Omega Micros",
+    "category": "Unknown",
+    "kind": "small",
+    "title": [
+      "MHWilds"
+    ],
+    "icon_url": "assets/monsters/inbox/72px-MHWA-Omega_Micros_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHWA-Omega_Micros_Render_001.webp",
+    "art_urls": [
+      "assets/monsters/inbox/MHWA-Omega_Micros_Render_001.webp"
+    ],
+    "weakness_elements": [],
+    "lore": "Omega Micros are small, quadrupedal mechanical drones mass-produced by Omega Planetes. Their silver armor, red visor, and compact frame distinguish them from their enormous creator. They serve as reconnaissance and combat units, often appearing in groups.\n\nFIELD READING\nWhen they detect a target, Omega Micros home in on it and self-destruct on contact. They are highly sensitive to sound, and a Screamer Pod can attract their attention. Some units emit a blue-white glow; when destroyed, these special units generate a temporary energy shield that can protect hunters from certain attacks.\n\nORIGIN & BEHAVIOR\nOmega Micros are artificial machines rather than naturally occurring wildlife. They act as extensions of Omega Planetes, assisting it in gathering data and engaging threats. They are encountered in the Iceshard Cliffs and around Rimechain Peak, including as units deployed by Omega Planetes.\n\nRECORDED APPEARANCES\nOmega Micros first appeared in Monster Hunter Wilds as part of the Final Fantasy XIV collaboration.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Omega_Micros_(MHWilds)"
   }
 ];
