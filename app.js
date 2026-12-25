@@ -424,18 +424,19 @@ function renderRelatedMonsterArtwork(monster){
   }).sort((left,right)=>left.name.localeCompare(right.name));
   if(!related.length){section.hidden=true;return}
   section.hidden=false;
-  related.forEach(candidate=>{
-    const button=document.createElement('button');
-    button.type='button';button.className='related-monster-card';
-    button.setAttribute('aria-label',`View ${candidate.name} details`);
-    const artwork=document.createElement('img');
-    artwork.className='related-monster-artwork';artwork.alt=`${candidate.name} artwork`;
-    artwork.loading='lazy';artwork.decoding='async';
-    loadArtwork(artwork,candidate,true);
+  related.forEach((candidate,index)=>{
+    const record=familyRecord(candidate);
+    const relation=({base:'ORIGINAL FORM',subspecies:'SUBSPECIES',variant:'VARIANT',rare:'RARE SPECIES',deviant:'DEVIANT',apex:'APEX FORM',risen:'RISEN FORM',radiant:'RADIANT FORM',crossover:'CROSSOVER'})[record.type]||'RELATED FORM';
+    const button=document.createElement('button');button.type='button';button.className='related-monster-card';
+    button.setAttribute('aria-label',`View ${candidate.name} details · ${relation}`);
+    const stage=document.createElement('span');stage.className='related-monster-art-stage';
+    const artwork=document.createElement('img');artwork.className='related-monster-artwork';artwork.alt=`${candidate.name} artwork`;artwork.loading='lazy';artwork.decoding='async';loadArtwork(artwork,candidate,true);
+    const number=document.createElement('span');number.className='related-monster-number';number.textContent=String(index+1).padStart(2,'0');stage.append(artwork,number);
+    const meta=document.createElement('span');meta.className='related-monster-meta';meta.textContent=relation;
     const label=document.createElement('span');label.className='related-monster-name';label.textContent=candidate.name;
-    button.append(artwork,label);
-    button.addEventListener('click',()=>{$('#detail').close();requestAnimationFrame(()=>openDetail(candidate))});
-    grid.append(button);
+    const action=document.createElement('span');action.className='related-monster-action';action.textContent='VIEW FIELD NOTES ↗';
+    button.append(stage,meta,label,action);
+    button.addEventListener('click',()=>{$('#detail').close();requestAnimationFrame(()=>openDetail(candidate))});grid.append(button);
   });
 }
 function openDetail(m){
