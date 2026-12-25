@@ -2,6 +2,7 @@
    Cross-game assignments are visual best-fit, not canonical habitat claims. */
 window.MONSTER_PAGE_BACKGROUNDS = {
   "assets/locations/ancient-forest.jpg": [ // Ancient Forest
+    "Estrellian",
     "Aknosom",
     "Ancient Leshen",
     "Anjanath",
