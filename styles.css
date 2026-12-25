@@ -2027,3 +2027,22 @@ html body dialog#detail[open].has-monster-page-background{
 .related-monster-card:focus-visible .related-monster-artwork{
   filter:drop-shadow(0 10px 15px rgba(0,0,0,.48))!important;
 }
+
+
+/* Mobile catalogue layout: use the full-width, single-card presentation from Endemic Life across every section. */
+@media(max-width:650px){
+  #grid.grid,
+  #grid.grid[data-kind="large"],
+  #grid.grid[data-kind="small"],
+  #grid.grid[data-kind="outlanders"]{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:14px!important;
+  }
+  #grid.grid>.card,
+  #grid.grid>.outlanders-card{
+    width:100%;
+    max-width:none;
+    aspect-ratio:1/1!important;
+    margin:0;
+  }
+}
