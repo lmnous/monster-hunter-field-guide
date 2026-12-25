@@ -782,8 +782,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Nightcloak Malfestio": {
     "type": "deviant",
-    "parent": "Nightcloak Malfestio",
-    "familyId": "nightcloak-malfestio"
+    "parent": "Malfestio",
+    "familyId": "malfestio"
   },
   "Nightshade Paolumu": {
     "type": "subspecies",
