@@ -6223,5 +6223,35 @@ window.MONSTER_DATA = [
       "assets/monsters/inbox/MHOnline-Estrellian_Render_002.webp"
     ],
     "elements": []
+  },
+  {
+    "monster_id": "mhonline-arbiter-estrellian",
+    "name": "Arbiter Estrellian",
+    "category": "Unclassified",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Arbiter_Estrellian_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Arbiter_Estrellian_Render.png",
+    "lore": "Arbiter Estrellian, known as the Destruction Star Wyvern, is an exceptionally rare and powerful form of Estrellian. Its body is covered in ashen scales, and it commands explosive Destruction Star Butterflies. When fully armored and charged, it can unleash fierce draconic flames. Unlike the normally peaceful Estrellian, Arbiter Estrellian is highly aggressive and is feared as an omen of destruction.\n\nFIELD READING\nArbiter Estrellian's Destruction Star Butterflies are central to its combat behavior. These explosive insects gather around the monster and amplify its already formidable attacks. Accounts also describe it as draining vitality from nearby life. It is exceptionally territorial and may even hunt other Estrellians, making its presence a threat to its own kind as well as other creatures.\n\nFORM & IDENTITY\nArbiter Estrellian is classified as a rare species of Estrellian. The available records do not establish a confirmed Guild classification, elemental weakness, or complete ecological profile, so those details are left unspecified rather than inferred from its appearance or attacks.\n\nRECORDED APPEARANCES\nArbiter Estrellian was introduced in Monster Hunter Online. Its documented traits identify it as one of the most powerful known forms of the Estrellian family.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Arbiter_Estrellian",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Arbiter_Estrellian_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-doom-estrellian",
+    "name": "Doom Estrellian",
+    "category": "Unclassified",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Doom_Estrellian_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Doom_Estrellian_Render.png",
+    "lore": "Doom Estrellian, known as the Disaster Star Wyvern, is a subspecies of Estrellian distinguished by its pale, whitened scales and purple spikes. It has a more formidable relationship with Star Butterflies than the standard species, commanding unusual butterflies capable of ambushing intruders and gathering around its body as an additional shroud of violet, wing-like fins.\n\nFIELD READING\nDoom Estrellian is described as more tenacious and intelligent than the standard Estrellian. Its Star Butterflies are not merely a defensive covering: they can be sent to attack from unexpected angles, making the space around the monster dangerous even when it is not striking directly. The violet butterfly mantle is a distinctive sign that this form is using its enhanced abilities.\n\nFORM & IDENTITY\nDoom Estrellian is classified as a subspecies of Estrellian. The available records do not establish a confirmed Guild classification, elemental weakness, or complete ecological profile, so those details are left unspecified rather than inferred from its coloration or butterfly effects.\n\nRECORDED APPEARANCES\nDoom Estrellian was introduced in Monster Hunter Online. It is regarded as an omen of disaster, in contrast with the favorable omens traditionally associated with the standard Estrellian.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Doom_Estrellian",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Doom_Estrellian_Render.png"
+    ],
+    "elements": []
   }
 ];
