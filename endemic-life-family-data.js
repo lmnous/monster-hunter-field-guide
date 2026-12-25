@@ -6,7 +6,7 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   ],
   "Hymstrigian": [
     "amstrigian",
-    "rare"
+    "related"
   ],
   "Andangler": [
     "angler",
@@ -30,11 +30,11 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   ],
   "Cactuar Cutting": [
     "cactuar",
-    "variant"
+    "related"
   ],
   "Flowering Cactuar Cutting": [
     "cactuar",
-    "rare"
+    "related"
   ],
   "Cobalt Flutterfly": [
     "flutterfly",
@@ -98,7 +98,7 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   ],
   "Great Thunderbug": [
     "thunderbug",
-    "variant"
+    "related"
   ],
   "Hercudrome": [
     "hercudrome",
@@ -118,19 +118,19 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   ],
   "Soldier Helmcrab": [
     "helmcrab",
-    "variant"
+    "related"
   ],
   "Emerald Helmcrab": [
     "helmcrab",
-    "rare"
+    "related"
   ],
   "Gold Helmcrab": [
     "helmcrab",
-    "rare"
+    "related"
   ],
   "Shiny Gold Helmcrab": [
     "helmcrab",
-    "rare"
+    "related"
   ],
   "Jewel Scarab": [
     "jewel-scarab",
@@ -142,19 +142,19 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   ],
   "Golden Lampsquid": [
     "lampsquid",
-    "base"
+    "related"
   ],
   "Green Lampsquid": [
     "lampsquid",
-    "variant"
+    "related"
   ],
   "Red Lampsquid": [
     "lampsquid",
-    "variant"
+    "related"
   ],
   "Yellow Lampsquid": [
     "lampsquid",
-    "variant"
+    "related"
   ],
   "Moly": [
     "moly",
@@ -286,6 +286,6 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   ],
   "Forest Pteryx": [
     "pteryx",
-    "rare"
+    "related"
   ]
 };
