@@ -51,9 +51,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "amatsu"
   },
   "Ancient Leshen": {
-    "type": "crossover",
-    "parent": "Ancient Leshen",
-    "familyId": "ancient-leshen"
+    "type": "variant",
+    "parent": "Leshen",
+    "familyId": "leshen"
   },
   "Anjanath": {
     "type": "base",
@@ -207,8 +207,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Bloodbath Diablos": {
     "type": "deviant",
-    "parent": "Bloodbath Diablos",
-    "familyId": "bloodbath-diablos"
+    "parent": "Diablos",
+    "familyId": "diablos"
   },
   "Blue Yian Kut-Ku": {
     "type": "subspecies",
@@ -292,8 +292,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Crystalbeard Uragaan": {
     "type": "deviant",
-    "parent": "Crystalbeard Uragaan",
-    "familyId": "crystalbeard-uragaan"
+    "parent": "Uragaan",
+    "familyId": "uragaan"
   },
   "Dah'ren Mohran": {
     "type": "base",
@@ -312,8 +312,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Deadeye Yian Garuga": {
     "type": "deviant",
-    "parent": "Deadeye Yian Garuga",
-    "familyId": "deadeye-yian-garuga"
+    "parent": "Yian Garuga",
+    "familyId": "yian-garuga"
   },
   "Desert Seltas": {
     "type": "base",
@@ -362,8 +362,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Drilltusk Tetsucabra": {
     "type": "deviant",
-    "parent": "Drilltusk Tetsucabra",
-    "familyId": "drilltusk-tetsucabra"
+    "parent": "Tetsucabra",
+    "familyId": "tetsucabra"
   },
   "Duramboros": {
     "type": "base",
@@ -377,8 +377,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Elderfrost Gammoth": {
     "type": "deviant",
-    "parent": "Elderfrost Gammoth",
-    "familyId": "elderfrost-gammoth"
+    "parent": "Gammoth",
+    "familyId": "gammoth"
   },
   "Emerald Congalala": {
     "type": "subspecies",
@@ -537,8 +537,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Grimclaw Tigrex": {
     "type": "deviant",
-    "parent": "Grimclaw Tigrex",
-    "familyId": "grimclaw-tigrex"
+    "parent": "Tigrex",
+    "familyId": "tigrex"
   },
   "Guardian Arkveld": {
     "type": "guardian",
@@ -577,8 +577,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Hellblade Glavenus": {
     "type": "deviant",
-    "parent": "Hellblade Glavenus",
-    "familyId": "hellblade-glavenus"
+    "parent": "Glavenus",
+    "familyId": "glavenus"
   },
   "Hirabami": {
     "type": "base",
@@ -947,8 +947,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Ruby Basarios": {
     "type": "subspecies",
-    "parent": "Ruby Basarios",
-    "familyId": "ruby-basarios"
+    "parent": "Basarios",
+    "familyId": "basarios"
   },
   "Ruiner Nergigante": {
     "type": "variant",
@@ -967,8 +967,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Rustrazor Ceanataur": {
     "type": "deviant",
-    "parent": "Rustrazor Ceanataur",
-    "familyId": "rustrazor-ceanataur"
+    "parent": "Shogun Ceanataur",
+    "familyId": "shogun-ceanataur"
   },
   "Safi'jiiva": {
     "type": "base",
@@ -977,8 +977,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Sand Barioth": {
     "type": "subspecies",
-    "parent": "Sand Barioth",
-    "familyId": "sand-barioth"
+    "parent": "Barioth",
+    "familyId": "barioth"
   },
   "Savage Deviljho": {
     "type": "variant",
@@ -1052,18 +1052,18 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Silver Rathalos": {
     "type": "rare",
-    "parent": "Silver Rathalos",
-    "familyId": "silver-rathalos"
+    "parent": "Rathalos",
+    "familyId": "rathalos"
   },
   "Silverwind Nargacuga": {
     "type": "deviant",
-    "parent": "Silverwind Nargacuga",
-    "familyId": "silverwind-nargacuga"
+    "parent": "Nargacuga",
+    "familyId": "nargacuga"
   },
   "Snowbaron Lagombi": {
     "type": "deviant",
-    "parent": "Snowbaron Lagombi",
-    "familyId": "snowbaron-lagombi"
+    "parent": "Lagombi",
+    "familyId": "lagombi"
   },
   "Somnacanth": {
     "type": "base",
@@ -1082,8 +1082,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Stonefist Hermitaur": {
     "type": "deviant",
-    "parent": "Stonefist Hermitaur",
-    "familyId": "stonefist-hermitaur"
+    "parent": "Daimyo Hermitaur",
+    "familyId": "daimyo-hermitaur"
   },
   "Stygian Zinogre": {
     "type": "subspecies",
@@ -1117,8 +1117,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Thunderlord Zinogre": {
     "type": "deviant",
-    "parent": "Thunderlord Zinogre",
-    "familyId": "thunderlord-zinogre"
+    "parent": "Zinogre",
+    "familyId": "zinogre"
   },
   "Tidal Najarala": {
     "type": "subspecies",
@@ -1277,8 +1277,8 @@ window.MONSTER_FAMILY_DATA = {
   },
   "Radiant Diablos": {
     "type": "radiant",
-    "parent": "Radiant Diablos",
-    "familyId": "radiant-diablos"
+    "parent": "Diablos",
+    "familyId": "diablos"
   },
   "Radiant Black Diablos": {
     "type": "radiant",
@@ -1815,14 +1815,139 @@ window.MONSTER_FAMILY_DATA = {
     "parent": "Estrellian",
     "familyId": "estrellian"
   },
-  "Malfestio": {
+  "Radiant Azure Rathalos": {
+    "type": "radiant",
+    "parent": "Rathalos",
+    "familyId": "rathalos"
+  },
+  "Radiant Dodogama": {
+    "type": "radiant",
+    "parent": "Dodogama",
+    "familyId": "dodogama"
+  },
+  "Radiant Lavasioth": {
+    "type": "radiant",
+    "parent": "Lavasioth",
+    "familyId": "lavasioth"
+  },
+  "Umbral Ruger Aidal": {
+    "type": "apex",
+    "parent": "Ruger Aidal",
+    "familyId": "ruger-aidal"
+  },
+  "Caeserber": {
     "type": "base",
-    "parent": "Malfestio",
-    "familyId": "malfestio"
+    "parent": "Caeserber",
+    "familyId": "caeserber"
   },
-  "Nightcloak Malfestio": {
-    "type": "deviant",
-    "parent": "Malfestio",
-    "familyId": "malfestio"
+  "Ghost Caeserber": {
+    "type": "variant",
+    "parent": "Caeserber",
+    "familyId": "caeserber"
   },
+  "Yellow Caeserber": {
+    "type": "subspecies",
+    "parent": "Caeserber",
+    "familyId": "caeserber"
+  },
+  "Lightenna": {
+    "type": "base",
+    "parent": "Lightenna",
+    "familyId": "lightenna"
+  },
+  "Poikilos Lightenna": {
+    "type": "subspecies",
+    "parent": "Lightenna",
+    "familyId": "lightenna"
+  },
+  "Jie Lung": {
+    "type": "base",
+    "parent": "Jie Lung",
+    "familyId": "jie-lung"
+  },
+  "Chramine": {
+    "type": "base",
+    "parent": "Chramine",
+    "familyId": "chramine"
+  },
+  "Ice Chramine": {
+    "type": "subspecies",
+    "parent": "Chramine",
+    "familyId": "chramine"
+  },
+  "Tartaronis": {
+    "type": "base",
+    "parent": "Tartaronis",
+    "familyId": "tartaronis"
+  },
+  "Infernal Tartaronis": {
+    "type": "subspecies",
+    "parent": "Tartaronis",
+    "familyId": "tartaronis"
+  },
+  "Slicemargl": {
+    "type": "base",
+    "parent": "Slicemargl",
+    "familyId": "slicemargl"
+  },
+  "Purple Slicemargl": {
+    "type": "subspecies",
+    "parent": "Slicemargl",
+    "familyId": "slicemargl"
+  },
+  "Merphistophelin": {
+    "type": "base",
+    "parent": "Merphistophelin",
+    "familyId": "merphistophelin"
+  },
+  "Elemental Merphistophelin": {
+    "type": "variant",
+    "parent": "Merphistophelin",
+    "familyId": "merphistophelin"
+  },
+  "Baelidae": {
+    "type": "base",
+    "parent": "Baelidae",
+    "familyId": "baelidae"
+  },
+  "Dread Baelidae": {
+    "type": "subspecies",
+    "parent": "Baelidae",
+    "familyId": "baelidae"
+  },
+  "Onimusha": {
+    "type": "base",
+    "parent": "Onimusha",
+    "familyId": "onimusha"
+  },
+  "Godzilla": {
+    "type": "crossover",
+    "parent": "Godzilla",
+    "familyId": "godzilla"
+  },
+  "Shin Godzilla": {
+    "type": "variant",
+    "parent": "Godzilla",
+    "familyId": "godzilla"
+  },
+  "Mothra": {
+    "type": "crossover",
+    "parent": "Mothra",
+    "familyId": "mothra"
+  },
+  "Rodan": {
+    "type": "crossover",
+    "parent": "Rodan",
+    "familyId": "rodan"
+  },
+  "King Ghidorah": {
+    "type": "crossover",
+    "parent": "King Ghidorah",
+    "familyId": "king-ghidorah"
+  },
+  "Anguirus": {
+    "type": "crossover",
+    "parent": "Anguirus",
+    "familyId": "anguirus"
+  }
 };
