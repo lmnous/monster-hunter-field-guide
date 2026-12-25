@@ -1998,3 +1998,32 @@ html body dialog#detail[open].has-monster-page-background{
   border-color:transparent!important;
   box-shadow:0 10px 24px rgba(0,0,0,.18),0 0 18px rgba(186,151,77,.045)!important;
 }
+
+
+/* Final lineage-card treatment: artwork-first, no visible card panels. */
+.related-monster-card{
+  border:0!important;
+  border-color:transparent!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  overflow:visible;
+}
+.related-monster-card:after{
+  content:none!important;
+  display:none!important;
+}
+.related-monster-card:hover,.related-monster-card:focus-visible{
+  border:0!important;
+  border-color:transparent!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.related-monster-number{ text-shadow:0 1px 5px #000; }
+.related-monster-artwork{
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.38))!important;
+}
+.related-monster-card:hover .related-monster-artwork,
+.related-monster-card:focus-visible .related-monster-artwork{
+  filter:drop-shadow(0 10px 15px rgba(0,0,0,.48))!important;
+}
