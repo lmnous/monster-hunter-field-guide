@@ -6563,7 +6563,7 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/inbox/shin-godzilla-render.png"
     ]
-  },,
+  },
   {
     "monster_id": "GODZILLA-02",
     "name": "Godzilla",
