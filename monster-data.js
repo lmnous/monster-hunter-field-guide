@@ -6253,5 +6253,245 @@ window.MONSTER_DATA = [
       "assets/monsters/inbox/MHOnline-Doom_Estrellian_Render.png"
     ],
     "elements": []
+  },
+  {
+    "monster_id": "mhonline-caeserber",
+    "name": "Caeserber",
+    "category": "Fanged Beast",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Caeserber_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Caeserber_Render.png",
+    "lore": "Caeserber is a highly territorial Fanged Beast with thick brown fur and powerful front teeth. It cuts down trees and uses the timber to build dams around its nesting grounds, defending its territory with brute force and even wielding nearby trees as weapons.\n\nFIELD READING\nBase species. Caeserber's dam-building behavior shapes its nesting territory; intruders are met with powerful physical attacks and improvised tree weapons.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Caeserber",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Caeserber_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-ghost-caeserber",
+    "name": "Ghost Caeserber",
+    "category": "Fanged Beast",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Ghost_Caeserber_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Ghost_Caeserber_Render.png",
+    "lore": "Ghost Caeserber is a battle-hardened form of Caeserber, feared as the War Ghost. Its bloodied appearance reflects a life of constant fighting, and it has grown far stronger and more brutal than its kin.\n\nFIELD READING\nVariant. Ghost Caeserber dominates other Caeserber through overwhelming strength and aggression. Its long history of combat makes it a particularly dangerous territorial opponent.\n\nFORM & IDENTITY\nThis is a variant of Caeserber. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Ghost_Caeserber",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Ghost_Caeserber_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-yellow-caeserber",
+    "name": "Yellow Caeserber",
+    "category": "Fanged Beast",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Yellow_Caeserber_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Yellow_Caeserber_Render.png",
+    "lore": "Yellow Caeserber is a desert-dwelling subspecies of Caeserber. It fiercely guards the water sources within its territory and may raid the nests of competing animals. By mixing sand and water, it creates sticky mud that can hinder its opponents.\n\nFIELD READING\nSubspecies. Unlike the forest-dwelling base species, Yellow Caeserber is adapted to arid habitats where water is a valuable resource. Its mud-based attacks can restrict movement and leave prey vulnerable.\n\nFORM & IDENTITY\nThis monster is a subspecies of its related species. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Yellow_Caeserber",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Yellow_Caeserber_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-lightenna",
+    "name": "Lightenna",
+    "category": "Neopteron",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Lightenna_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Lightenna_Render.png",
+    "lore": "Lightenna is a large, winged Neopteron with a gold-and-blue shell and a prominent bladed horn. Its wings generate enormous electrical charges, which it can separate between the front and rear of its body to produce two distinct polarities.\n\nFIELD READING\nBase species. Lightenna is usually peaceful, but can become enraged. Its unusual ability to control electrical polarity makes its wing movements and charge buildup important signs to watch.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Lightenna",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Lightenna_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-poikilos-lightenna",
+    "name": "Poikilos Lightenna",
+    "category": "Neopteron",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Poikilos_Lightenna_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Poikilos_Lightenna_Render.png",
+    "lore": "Poikilos Lightenna is a red, canyon-dwelling subspecies of Lightenna. Its wings generate unstable Dragon energy instead of ordinary lightning, which it uses to lure prey and unleash violent attacks.\n\nFIELD READING\nSubspecies. Poikilos Lightenna is highly temperamental and dangerous. Its unstable Dragon energy distinguishes it from the electrical attacks of the standard Lightenna.\n\nFORM & IDENTITY\nThis monster is a subspecies of its related species. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Poikilos_Lightenna",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Poikilos_Lightenna_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-jie-lung",
+    "name": "Jie Lung",
+    "category": "Brute Wyvern",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Jie_Lung_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Jie_Lung_Render.png",
+    "lore": "Jie Lung is a large, bipedal Brute Wyvern covered in pale-green scales and angular armor-like plates around its face and arms. Its high body temperature boils water stored within its body, allowing it to expel pressurized, scalding steam.\n\nFIELD READING\nJie Lung uses steam as both propulsion and a weapon, powering devastating ramming and punching attacks. Its armored forequarters and sudden bursts of movement make close-range encounters especially dangerous.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Jie_Lung",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Jie_Lung_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-chramine",
+    "name": "Chramine",
+    "category": "Bird Wyvern",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Chramine_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Chramine_Render.png",
+    "lore": "Chramine is a Bird Wyvern with a sandy-colored body, red crest, compact wings, powerful legs, and a hard shell. Despite its resemblance to Gypceros, it has a distinct method of hunting based on volatile mucus.\n\nFIELD READING\nChramine secretes an explosive mucus that reacts violently when stimulated. It combines this substance with swallowed or surrounding sand to launch explosive attacks and set traps beneath the ground. It is aggressive but surprisingly cunning.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Chramine",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Chramine_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-ice-chramine",
+    "name": "Ice Chramine",
+    "category": "Bird Wyvern",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Ice_Chramine_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Ice_Chramine_Render.png",
+    "lore": "Ice Chramine is a cold-adapted subspecies of Chramine that inhabits snowy regions. Its specialized mucus is less explosive and endothermic, allowing it to use cold rather than the standard species' volatile blasts.\n\nFIELD READING\nSubspecies. Ice Chramine tempers the base species' impulsive aggression with a more calculating hunting style. It sets traps that freeze prey solid before shattering them with explosive force.\n\nFORM & IDENTITY\nThis monster is a subspecies of its related species. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Ice_Chramine",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Ice_Chramine_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-tartaronis",
+    "name": "Tartaronis",
+    "category": "Elder Dragon",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Tartaronis_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Tartaronis_Render.png",
+    "lore": "Tartaronis is an enormous, sand-swimming Elder Dragon with flipper-like limbs and a gigantic, spike-covered shell. It roams desert regions beneath the sand, devouring anything that crosses its path.\n\nFIELD READING\nTartaronis can launch volleys of spikes from its shell to bombard enemies. It also manipulates hot air to raise sandstorms and even take flight despite its immense size, making the desert itself part of its threat.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Tartaronis",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Tartaronis_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-infernal-tartaronis",
+    "name": "Infernal Tartaronis",
+    "category": "Elder Dragon",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Infernal_Tartaronis_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Infernal_Tartaronis_Render.png",
+    "lore": "Infernal Tartaronis is a rare relative of Tartaronis adapted to volcanic regions. Its scales and shell are ash-colored, and its body can store and release tremendous amounts of heat and molten material.\n\nFIELD READING\nRare form. Infernal Tartaronis can create fiery tornadoes and trigger volcanic activity around itself. Swarms of Burning Fireflies are said to follow it when it appears, an unusual association with the volcanic environment.\n\nFORM & IDENTITY\nThis is a rare, specialized form of its related species. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Infernal_Tartaronis",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Infernal_Tartaronis_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-slicemargl",
+    "name": "Slicemargl",
+    "category": "Fanged Beast",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Slicemargl_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Slicemargl_Render.png",
+    "lore": "Slicemargl is a pale-furred Fanged Beast with fast-regrowing bony spikes along its arms and back. These growths serve as natural blades for close-range slashing and can also be launched as piercing projectiles.\n\nFIELD READING\nSlicemargl displays unusually chivalrous behavior for a predator. It may ignore or even protect weaker prey while seeking out opponents capable of giving it a challenging fight.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Slicemargl",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Slicemargl_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-purple-slicemargl",
+    "name": "Purple Slicemargl",
+    "category": "Fanged Beast",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Purple_Slicemargl_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Purple_Slicemargl_Render.png",
+    "lore": "Purple Slicemargl is a purple-tinged relative of Slicemargl that inhabits swamps and ambushes prey from concealed positions. Its bony spikes are more brittle than those of the standard species, but carry a potent toxin.\n\nFIELD READING\nVariant. The toxin on Purple Slicemargl's spikes can incapacitate and weaken prey, with effects that persist long after the monster has left the area. Its ambush tactics make the surrounding terrain especially dangerous.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Purple_Slicemargl",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Purple_Slicemargl_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-merphistophelin",
+    "name": "Merphistophelin",
+    "category": "Elder Dragon",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Merphistophelin_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Merphistophelin_Render.png",
+    "lore": "Merphistophelin is a gaunt, pale Elder Dragon with a thin serpentine body, skeletal wings lacking membranes, and a beak-like head. A claw-like organ on its chest allows it to absorb elemental energy from its surroundings and from other monsters.\n\nFIELD READING\nMerphistophelin particularly consumes Fire and Dragon energy, then changes its form to wield powerful elemental attacks. It is nomadic and brutally aggressive, feared as a bringer of catastrophe wherever it settles.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Merphistophelin",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Merphistophelin_Render.png"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-elemental-merphistophelin",
+    "name": "Elemental Merphistophelin",
+    "category": "Elder Dragon",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Elemental_Merphistophelin_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHO-Merphistophelin_29_Render_001.webp",
+    "lore": "Elemental Merphistophelin is a rare and exceptionally powerful form of Merphistophelin, once known primarily through prophecy. It has a larger body and far more developed control over elemental energy.\n\nFIELD READING\nRare variant. Whereas the standard Merphistophelin is especially associated with Fire and Dragon energy, Elemental Merphistophelin can command all five elements: Fire, Water, Thunder, Ice, and Dragon.\n\nFORM & IDENTITY\nThis is a rare, specialized form of its related species. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Elemental_Merphistophelin",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHO-Merphistophelin_29_Render_001.webp"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-baelidae",
+    "name": "Baelidae",
+    "category": "Carapaceon",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Baelidae_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/756px-MHOnline-Baelidae_Render.png.webp",
+    "lore": "Baelidae is a gray Carapaceon with a huge, skull-like shell on its abdomen, complete with false eyes and fang-like structures. Although it resembles a spider, it is classified as a Carapaceon.\n\nFIELD READING\nBaelidae inhabits caverns and spins sticky webs to trap unsuspecting prey. Once prey is caught, it descends and attacks with its sharp claws. Its skull-like shell helps disguise its silhouette among the darkness of its habitat.\n\nFORM & IDENTITY\nThis is the standard species entry in the field guide. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Baelidae",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/756px-MHOnline-Baelidae_Render.png.webp"
+    ],
+    "elements": []
+  },
+  {
+    "monster_id": "mhonline-dread-baelidae",
+    "name": "Dread Baelidae",
+    "category": "Carapaceon",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Dread_Baelidae_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Dread_Baelidae_Render.png",
+    "lore": "Dread Baelidae is a subspecies of Baelidae that develops a vivid yellow body and purple claws during its mating season. It is considerably more aggressive than the standard species and actively hunts its prey.\n\nFIELD READING\nSubspecies. Its webs carry a dangerous secretion with both toxic and paralytic properties. Combined with its sharp claws and predatory behavior, this makes Dread Baelidae a serious threat in its cavern habitat.\n\nFORM & IDENTITY\nThis monster is a subspecies of its related species. Its game tag has intentionally been left empty, and no elemental weakness is listed here unless confirmed by a reliable source.\n\nRECORDED APPEARANCES\nThe available field records document this monster in Monster Hunter Online. The guide leaves the game-tag field blank as requested.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Dread_Baelidae",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Dread_Baelidae_Render.png"
+    ],
+    "elements": []
   }
 ];
