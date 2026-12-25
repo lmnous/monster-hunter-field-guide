@@ -106,9 +106,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "kecha-wacha"
   },
   "Ashen Lao-Shan Lung": {
-    "type": "base",
-    "parent": "Ashen Lao-Shan Lung",
-    "familyId": "ashen-lao-shan-lung"
+    "type": "subspecies",
+    "parent": "Lao-Shan Lung",
+    "familyId": "lao-shan-lung"
   },
   "Astalos": {
     "type": "base",
@@ -171,9 +171,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "beotodus"
   },
   "Berserk Tetsucabra": {
-    "type": "base",
-    "parent": "Berserk Tetsucabra",
-    "familyId": "berserk-tetsucabra"
+    "type": "subspecies",
+    "parent": "Tetsucabra",
+    "familyId": "tetsucabra"
   },
   "Bishaten": {
     "type": "base",
@@ -316,14 +316,14 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "yian-garuga"
   },
   "Desert Seltas": {
-    "type": "base",
-    "parent": "Desert Seltas",
-    "familyId": "desert-seltas"
+    "type": "subspecies",
+    "parent": "Seltas",
+    "familyId": "seltas"
   },
   "Desert Seltas Queen": {
-    "type": "base",
-    "parent": "Desert Seltas Queen",
-    "familyId": "desert-seltas-queen"
+    "type": "subspecies",
+    "parent": "Seltas Queen",
+    "familyId": "seltas-queen"
   },
   "Deviljho": {
     "type": "base",
@@ -446,9 +446,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "gigginox"
   },
   "Glacial Agnaktor": {
-    "type": "base",
-    "parent": "Glacial Agnaktor",
-    "familyId": "glacial-agnaktor"
+    "type": "subspecies",
+    "parent": "Agnaktor",
+    "familyId": "agnaktor"
   },
   "Glavenus": {
     "type": "base",
@@ -761,9 +761,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "nargacuga"
   },
   "Narwa the Allmother": {
-    "type": "base",
-    "parent": "Narwa the Allmother",
-    "familyId": "narwa-the-allmother"
+    "type": "variant",
+    "parent": "Thunder Serpent Narwa",
+    "familyId": "thunder-serpent-narwa"
   },
   "Nergigante": {
     "type": "base",
@@ -896,9 +896,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "rathian"
   },
   "Red Khezu": {
-    "type": "base",
-    "parent": "Red Khezu",
-    "familyId": "red-khezu"
+    "type": "subspecies",
+    "parent": "Khezu",
+    "familyId": "khezu"
   },
   "Redhelm Arzuros": {
     "type": "deviant",
@@ -971,9 +971,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "shogun-ceanataur"
   },
   "Safi'jiiva": {
-    "type": "base",
-    "parent": "Safi'jiiva",
-    "familyId": "safi-jiiva"
+    "type": "variant",
+    "parent": "Xeno'jiiva",
+    "familyId": "xeno-jiiva"
   },
   "Sand Barioth": {
     "type": "subspecies",
@@ -1201,9 +1201,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "volvidon"
   },
   "White Fatalis": {
-    "type": "base",
-    "parent": "White Fatalis",
-    "familyId": "white-fatalis"
+    "type": "variant",
+    "parent": "Fatalis",
+    "familyId": "fatalis"
   },
   "White Monoblos": {
     "type": "subspecies",
