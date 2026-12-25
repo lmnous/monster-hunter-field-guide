@@ -6216,7 +6216,9 @@ window.MONSTER_DATA = [
     "art_url": "assets/monsters/inbox/MHOnline-Estrellian_Render_002.webp",
     "lore": "Estrellian, known as the Star Wyvern, is a rare monster originally introduced in Monster Hunter Online and confirmed for Monster Hunter Outlanders. It has a long, serpentine quadrupedal body covered in orange scales and tan spikes. Despite its imposing appearance, Estrellian is described as unusually peaceful, and sightings are regarded as signs of good fortune.\n\nFIELD READING\nEstrellian has a mysterious ecological relationship with Star Butterflies. It can summon these star-shaped butterflies to gather around its body, forming protective armor, and use them to attack intruders with showers of flame. Its unusual reliance on the butterflies makes their behavior an important part of understanding the monster.\n\nFORM & IDENTITY\nEstrellian remains unclassified in the available field records. Its taxonomy, elemental attributes, and confirmed weaknesses have not been established here, so this guide leaves those details unspecified rather than guessing.\n\nRECORDED APPEARANCES\nEstrellian first appeared in Monster Hunter Online and has been revealed for Monster Hunter Outlanders. Its Outlanders appearance was revealed during the July 2026 TapTap product event.",
     "lore_url": "https://www.monsterhunterwiki.org/wiki/Estrellian",
-    "weakness_elements": [],
+    "weakness_elements": [
+      "Water"
+    ],
     "art_urls": [
       "assets/monsters/inbox/MHOnline-Estrellian_Render_002.webp"
     ],
