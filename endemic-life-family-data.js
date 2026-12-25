@@ -1,351 +1,675 @@
-/* Curated endemic-life relationships. Types describe the relationship to the family's representative form. */
+/* Broad endemic-life groupings by shared animal type or clearly documented close relationship. These are display groups, not claims of formal taxonomy. */
 window.ENDEMIC_LIFE_FAMILY_DATA = {
   "Amstrigian": [
-    "amstrigian",
+    "birds",
     "base"
   ],
   "Hymstrigian": [
-    "amstrigian",
+    "birds",
+    "related"
+  ],
+  "Blissbill": [
+    "birds",
+    "related"
+  ],
+  "Blue Diva": [
+    "birds",
+    "related"
+  ],
+  "Dapperwing": [
+    "birds",
+    "related"
+  ],
+  "Dazzlewing": [
+    "birds",
+    "related"
+  ],
+  "Downy Crake": [
+    "birds",
+    "related"
+  ],
+  "Bristly Crake": [
+    "birds",
+    "related"
+  ],
+  "Dapper Coralbird": [
+    "birds",
+    "related"
+  ],
+  "Elegant Coralbird": [
+    "birds",
+    "related"
+  ],
+  "Felicicrow": [
+    "birds",
+    "related"
+  ],
+  "Fortune Owl": [
+    "birds",
+    "related"
+  ],
+  "Gargolda": [
+    "birds",
+    "related"
+  ],
+  "Hellbill": [
+    "birds",
+    "related"
+  ],
+  "Nothpecker": [
+    "birds",
+    "related"
+  ],
+  "Revolture": [
+    "birds",
+    "related"
+  ],
+  "Stonebill": [
+    "birds",
+    "related"
+  ],
+  "Wailnard": [
+    "birds",
+    "related"
+  ],
+  "Woodland Pteryx": [
+    "birds",
+    "related"
+  ],
+  "Forest Pteryx": [
+    "birds",
+    "related"
+  ],
+  "Green Spiribird": [
+    "birds",
+    "related"
+  ],
+  "Orange Spiribird": [
+    "birds",
+    "related"
+  ],
+  "Prism Spiribird": [
+    "birds",
+    "related"
+  ],
+  "Red Spiribird": [
+    "birds",
+    "related"
+  ],
+  "Yellow Spiribird": [
+    "birds",
+    "related"
+  ],
+  "Windrustler": [
+    "birds",
+    "related"
+  ],
+  "Black Windrustler": [
+    "birds",
+    "related"
+  ],
+  "Duffel Penguin": [
+    "birds",
     "related"
   ],
   "Andangler": [
-    "angler",
+    "fish",
     "base"
   ],
   "Blink Angler": [
-    "angler",
+    "fish",
+    "related"
+  ],
+  "Blind Perch": [
+    "fish",
     "related"
   ],
   "Burst Arowana": [
-    "arowana",
-    "base"
+    "fish",
+    "related"
   ],
   "Bomb Arowana": [
-    "arowana",
-    "related"
-  ],
-  "Cactuar": [
-    "cactuar",
-    "base"
-  ],
-  "Cactuar Cutting": [
-    "cactuar",
-    "related"
-  ],
-  "Flowering Cactuar Cutting": [
-    "cactuar",
-    "related"
-  ],
-  "Cobalt Flutterfly": [
-    "flutterfly",
-    "base"
-  ],
-  "Phantom Flutterfly": [
-    "flutterfly",
-    "rare"
-  ],
-  "Copper Calappa": [
-    "calappa",
-    "base"
-  ],
-  "Gold Calappa": [
-    "calappa",
-    "rare"
-  ],
-  "Dapperwing": [
-    "dapperwing",
-    "base"
-  ],
-  "Dazzlewing": [
-    "dapperwing",
-    "variant"
-  ],
-  "Downy Crake": [
-    "crake",
-    "base"
-  ],
-  "Bristly Crake": [
-    "crake",
-    "rare"
-  ],
-  "Escunite": [
-    "escunite",
-    "base"
-  ],
-  "Grand Escunite": [
-    "escunite",
-    "variant"
-  ],
-  "Golden Spiribug": [
-    "spiribug",
-    "base"
-  ],
-  "Gilded Spiribug": [
-    "spiribug",
+    "fish",
     "related"
   ],
   "Virid Bowfin": [
-    "bowfin",
-    "base"
-  ],
-  "Gravid Bowfin": [
-    "bowfin",
+    "fish",
     "related"
   ],
-  "Thunderbug": [
-    "thunderbug",
+  "Gravid Bowfin": [
+    "fish",
+    "related"
+  ],
+  "Gajau": [
+    "fish",
+    "related"
+  ],
+  "Gastronome Tuna": [
+    "fish",
+    "related"
+  ],
+  "Giganha": [
+    "fish",
+    "related"
+  ],
+  "Glass Parexus": [
+    "fish",
+    "related"
+  ],
+  "Pink Parexus": [
+    "fish",
+    "related"
+  ],
+  "Goldenfish": [
+    "fish",
+    "related"
+  ],
+  "Goldenfry": [
+    "fish",
+    "related"
+  ],
+  "Great Trevally": [
+    "fish",
+    "related"
+  ],
+  "Gunpowderfish": [
+    "fish",
+    "related"
+  ],
+  "Hopguppy": [
+    "fish",
+    "related"
+  ],
+  "Petricanths": [
+    "fish",
+    "related"
+  ],
+  "Platinumfish": [
+    "fish",
+    "related"
+  ],
+  "Sealord's Crestfish": [
+    "fish",
+    "related"
+  ],
+  "Speartuna": [
+    "fish",
+    "related"
+  ],
+  "Starduster": [
+    "fish",
+    "related"
+  ],
+  "Sushifish": [
+    "fish",
+    "related"
+  ],
+  "Whetfish": [
+    "fish",
+    "related"
+  ],
+  "Bitterbug": [
+    "beetles",
     "base"
   ],
-  "Great Thunderbug": [
-    "thunderbug",
+  "Bomb Beetle": [
+    "beetles",
+    "related"
+  ],
+  "Dung Beetle": [
+    "beetles",
+    "related"
+  ],
+  "Firebeetle": [
+    "beetles",
+    "related"
+  ],
+  "Flashbug": [
+    "beetles",
+    "related"
+  ],
+  "Godbug": [
+    "beetles",
+    "related"
+  ],
+  "Golden Spiribug": [
+    "beetles",
+    "related"
+  ],
+  "Gilded Spiribug": [
+    "beetles",
     "related"
   ],
   "Hercudrome": [
-    "hercudrome",
-    "base"
+    "beetles",
+    "related"
   ],
   "Gold Hercudrome": [
-    "hercudrome",
-    "rare"
+    "beetles",
+    "related"
   ],
   "Prism Hercudrome": [
-    "hercudrome",
-    "rare"
-  ],
-  "Iron Helmcrab": [
-    "helmcrab",
-    "base"
-  ],
-  "Soldier Helmcrab": [
-    "helmcrab",
-    "related"
-  ],
-  "Emerald Helmcrab": [
-    "helmcrab",
-    "related"
-  ],
-  "Gold Helmcrab": [
-    "helmcrab",
-    "related"
-  ],
-  "Shiny Gold Helmcrab": [
-    "helmcrab",
+    "beetles",
     "related"
   ],
   "Jewel Scarab": [
-    "jewel-scarab",
-    "base"
+    "beetles",
+    "related"
   ],
   "Regal Jewel Scarab": [
-    "jewel-scarab",
-    "rare"
-  ],
-  "Golden Lampsquid": [
-    "lampsquid",
+    "beetles",
     "related"
   ],
-  "Green Lampsquid": [
-    "lampsquid",
+  "Mudbeetle": [
+    "beetles",
     "related"
   ],
-  "Red Lampsquid": [
-    "lampsquid",
+  "Rime Beetle": [
+    "beetles",
     "related"
   ],
-  "Yellow Lampsquid": [
-    "lampsquid",
+  "Snowbeetle": [
+    "beetles",
     "related"
   ],
-  "Moly": [
-    "moly",
-    "base"
+  "Starburst Bug": [
+    "beetles",
+    "related"
   ],
-  "Fluffy Moly": [
-    "moly",
-    "variant"
+  "Thunderbeetle": [
+    "beetles",
+    "related"
   ],
-  "Frosty Moly": [
-    "moly",
-    "variant"
+  "Thunderbug": [
+    "beetles",
+    "related"
   ],
-  "Mossy Moly": [
-    "moly",
-    "variant"
-  ],
-  "Rocky Moly": [
-    "moly",
-    "variant"
-  ],
-  "Rowdy Moly": [
-    "moly",
-    "variant"
-  ],
-  "Spiny Moly": [
-    "moly",
-    "variant"
-  ],
-  "Pearlspring Macaque": [
-    "macaque",
-    "base"
-  ],
-  "Goldspring Macaque": [
-    "macaque",
-    "rare"
-  ],
-  "Rufflizard": [
-    "rufflizard",
-    "base"
-  ],
-  "Ember Rufflizard": [
-    "rufflizard",
-    "variant"
-  ],
-  "Azure Rufflizard": [
-    "rufflizard",
-    "variant"
-  ],
-  "Scalebat": [
-    "scalebat",
-    "base"
-  ],
-  "Gold Scalebat": [
-    "scalebat",
-    "rare"
-  ],
-  "Sparklerjelly": [
-    "sparklerjelly",
-    "base"
-  ],
-  "Peony Sparklerjelly": [
-    "sparklerjelly",
-    "rare"
-  ],
-  "Green Spiribird": [
-    "spiribird",
-    "variant"
-  ],
-  "Orange Spiribird": [
-    "spiribird",
-    "variant"
-  ],
-  "Prism Spiribird": [
-    "spiribird",
-    "rare"
-  ],
-  "Red Spiribird": [
-    "spiribird",
-    "variant"
-  ],
-  "Yellow Spiribird": [
-    "spiribird",
-    "variant"
-  ],
-  "Emperor Hopper": [
-    "hopper",
-    "base"
-  ],
-  "Tyrant Hopper": [
-    "hopper",
-    "variant"
-  ],
-  "Vigorwasp": [
-    "vigorwasp",
-    "base"
-  ],
-  "Giant Vigorwasp": [
-    "vigorwasp",
-    "variant"
-  ],
-  "Windrustler": [
-    "windrustler",
-    "base"
-  ],
-  "Black Windrustler": [
-    "windrustler",
-    "variant"
+  "Wedge Beetle": [
+    "beetles",
+    "related"
   ],
   "Wirebug": [
-    "wirebug",
-    "base"
+    "beetles",
+    "related"
   ],
   "Great Wirebug": [
-    "wirebug",
-    "variant"
+    "beetles",
+    "related"
   ],
   "Gold Wirebug": [
-    "wirebug",
-    "rare"
+    "beetles",
+    "related"
   ],
   "Ruby Wirebug": [
-    "wirebug",
-    "rare"
+    "beetles",
+    "related"
   ],
-  "Woodland Pteryx": [
-    "pteryx",
+  "Butterflame": [
+    "butterflies",
     "base"
   ],
-  "Forest Pteryx": [
-    "pteryx",
+  "Clothfly": [
+    "butterflies",
     "related"
   ],
-  "Blastoad": [
-    "toad",
+  "Cobalt Flutterfly": [
+    "butterflies",
+    "related"
+  ],
+  "Phantom Flutterfly": [
+    "butterflies",
+    "related"
+  ],
+  "Cutterfly": [
+    "butterflies",
+    "related"
+  ],
+  "Myriads": [
+    "butterflies",
+    "related"
+  ],
+  "Peepersects": [
+    "butterflies",
+    "related"
+  ],
+  "Petalfly": [
+    "butterflies",
+    "related"
+  ],
+  "Quatreflies": [
+    "butterflies",
+    "related"
+  ],
+  "Omenfly": [
+    "butterflies",
+    "related"
+  ],
+  "Augurfly": [
+    "butterflies",
+    "related"
+  ],
+  "Copper Calappa": [
+    "crustaceans",
     "base"
   ],
-  "Nitrotoad": [
-    "toad",
-    "related"
-  ],
-  "Paratoad": [
-    "toad",
-    "related"
-  ],
-  "Poisontoad": [
-    "toad",
-    "related"
-  ],
-  "Sleeptoad": [
-    "toad",
-    "related"
-  ],
-  "Thornytoad": [
-    "toad",
-    "related"
-  ],
-  "Tricktoad": [
-    "toad",
+  "Gold Calappa": [
+    "crustaceans",
     "related"
   ],
   "Crudeshell Crab": [
-    "shell-crab",
-    "base"
-  ],
-  "Florashell Crab": [
-    "shell-crab",
+    "crustaceans",
     "related"
   ],
   "Curioshell Crab": [
-    "shell-crab",
-    "variant"
+    "crustaceans",
+    "related"
+  ],
+  "Florashell Crab": [
+    "crustaceans",
+    "related"
+  ],
+  "Gustcrab": [
+    "crustaceans",
+    "related"
+  ],
+  "Iron Helmcrab": [
+    "crustaceans",
+    "related"
+  ],
+  "Soldier Helmcrab": [
+    "crustaceans",
+    "related"
+  ],
+  "Emerald Helmcrab": [
+    "crustaceans",
+    "related"
+  ],
+  "Gold Helmcrab": [
+    "crustaceans",
+    "related"
+  ],
+  "Shiny Gold Helmcrab": [
+    "crustaceans",
+    "related"
   ],
   "Pincercrab": [
-    "hermit-crab",
-    "base"
+    "crustaceans",
+    "related"
   ],
   "Slicercrab": [
-    "hermit-crab",
+    "crustaceans",
+    "related"
+  ],
+  "Landlight Shrimp": [
+    "crustaceans",
+    "related"
+  ],
+  "Pink Landlight Shrimp": [
+    "crustaceans",
+    "related"
+  ],
+  "Crowned Prawn": [
+    "crustaceans",
+    "related"
+  ],
+  "Arrowhead Gekko": [
+    "lizards",
+    "base"
+  ],
+  "Forest Gekko": [
+    "lizards",
+    "related"
+  ],
+  "Gloom Gekko": [
+    "lizards",
+    "related"
+  ],
+  "Moonlight Gekko": [
+    "lizards",
+    "related"
+  ],
+  "Wildspire Gekko": [
+    "lizards",
+    "related"
+  ],
+  "Smokeshroud Gekko": [
+    "lizards",
+    "related"
+  ],
+  "Tracktail Lizard": [
+    "lizards",
+    "related"
+  ],
+  "Rock Lizard": [
+    "lizards",
+    "related"
+  ],
+  "Boulder Lizard": [
+    "lizards",
+    "related"
+  ],
+  "Scale Lizard": [
+    "lizards",
+    "related"
+  ],
+  "Rufflizard": [
+    "lizards",
+    "related"
+  ],
+  "Ember Rufflizard": [
+    "lizards",
+    "related"
+  ],
+  "Azure Rufflizard": [
+    "lizards",
+    "related"
+  ],
+  "Blastoad": [
+    "toads",
+    "base"
+  ],
+  "Nitrotoad": [
+    "toads",
     "related"
   ],
   "Paratoad": [
-    "gas-toad",
+    "toads",
     "related"
   ],
   "Poisontoad": [
-    "gas-toad",
+    "toads",
     "related"
   ],
   "Sleeptoad": [
-    "gas-toad",
+    "toads",
+    "related"
+  ],
+  "Thornytoad": [
+    "toads",
+    "related"
+  ],
+  "Tricktoad": [
+    "toads",
+    "related"
+  ],
+  "Marionette Spider": [
+    "spiders",
+    "base"
+  ],
+  "Puppet Spider": [
+    "spiders",
+    "related"
+  ],
+  "Scavantula": [
+    "spiders",
+    "related"
+  ],
+  "Vaporonid": [
+    "spiders",
+    "related"
+  ],
+  "Escuregot": [
+    "snails",
+    "base"
+  ],
+  "Monksnail": [
+    "snails",
+    "related"
+  ],
+  "Goliath Squid": [
+    "squid",
+    "base"
+  ],
+  "Golden Lampsquid": [
+    "squid",
+    "related"
+  ],
+  "Green Lampsquid": [
+    "squid",
+    "related"
+  ],
+  "Red Lampsquid": [
+    "squid",
+    "related"
+  ],
+  "Yellow Lampsquid": [
+    "squid",
+    "related"
+  ],
+  "Spearsquid": [
+    "squid",
+    "related"
+  ],
+  "Sparklerjelly": [
+    "jellyfish",
+    "base"
+  ],
+  "Peony Sparklerjelly": [
+    "jellyfish",
+    "related"
+  ],
+  "Flying Meduso": [
+    "jellyfish",
+    "related"
+  ],
+  "Moon Slug": [
+    "jellyfish",
+    "related"
+  ],
+  "Wintermoon Nettle": [
+    "jellyfish",
+    "related"
+  ],
+  "Brewhare": [
+    "mammals",
+    "base"
+  ],
+  "Shepherd Hare": [
+    "mammals",
+    "related"
+  ],
+  "Pilot Hare": [
+    "mammals",
+    "related"
+  ],
+  "Pearlspring Macaque": [
+    "mammals",
+    "related"
+  ],
+  "Goldspring Macaque": [
+    "mammals",
+    "related"
+  ],
+  "Moly": [
+    "mammals",
+    "related"
+  ],
+  "Fluffy Moly": [
+    "mammals",
+    "related"
+  ],
+  "Frosty Moly": [
+    "mammals",
+    "related"
+  ],
+  "Mossy Moly": [
+    "mammals",
+    "related"
+  ],
+  "Rocky Moly": [
+    "mammals",
+    "related"
+  ],
+  "Rowdy Moly": [
+    "mammals",
+    "related"
+  ],
+  "Spiny Moly": [
+    "mammals",
+    "related"
+  ],
+  "Sandstar": [
+    "mammals",
+    "related"
+  ],
+  "Snow-faced Fox": [
+    "mammals",
+    "related"
+  ],
+  "Stinkmink": [
+    "mammals",
+    "related"
+  ],
+  "Gawkie": [
+    "mammals",
+    "related"
+  ],
+  "Carrier Ant": [
+    "ants",
+    "base"
+  ],
+  "Leaflugger Ant": [
+    "ants",
+    "related"
+  ],
+  "Aurortle": [
+    "ants",
+    "related"
+  ],
+  "Dark Hornet": [
+    "wasps",
+    "base"
+  ],
+  "Purewasp": [
+    "wasps",
+    "related"
+  ],
+  "Vigorwasp": [
+    "wasps",
+    "related"
+  ],
+  "Giant Vigorwasp": [
+    "wasps",
+    "related"
+  ],
+  "Vigormantle Bug": [
+    "wasps",
+    "related"
+  ],
+  "Antidobra": [
+    "snakes",
+    "base"
+  ],
+  "Quetzalcobra": [
+    "snakes",
+    "related"
+  ],
+  "Climbing Joyperch": [
+    "amphibians",
+    "base"
+  ],
+  "Scarlet Joyperch": [
+    "amphibians",
     "related"
   ]
 };
