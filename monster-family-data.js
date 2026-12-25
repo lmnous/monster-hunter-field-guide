@@ -1799,7 +1799,7 @@ window.MONSTER_FAMILY_DATA = {
     "type": "base",
     "parent": "Warrior Atecoli",
     "familyId": "warrior-atecoli"
-  }
+  },
   "Arbiter Estrellian": {
     "type": "rare",
     "parent": "Estrellian",
