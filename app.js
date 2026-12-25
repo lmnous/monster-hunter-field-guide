@@ -9,6 +9,7 @@ const GAME_LOGOS={
   MHW:'https://static.wikia.nocookie.net/monsterhunter/images/4/42/Logo-MHW.png/revision/latest/scale-to-width-down/500?cb=20170613042934',
   MHR:'https://static.wikia.nocookie.net/monsterhunter/images/b/b6/Logo-MHRise.png/revision/latest/scale-to-width-down/500?cb=20210110205840',
   MHWilds:'https://static.wikia.nocookie.net/monsterhunter/images/5/50/Logo-MHWilds.png/revision/latest/scale-to-width-down/500?cb=20250404185004',
+  MHOnline:'assets/ui/Logo-MHO.webp',
   MHOutlanders:'monster-hunter-outlanders-logo.png',
   MHWI:'assets/iceborne-title.png',MHSB:'assets/sunbreak-title.png',
   MHST: 'assets/mhst-title.webp',
