@@ -411,6 +411,33 @@ function setMonsterPageBackground(monsterName) {
     dialog.style.removeProperty("background-repeat");
   }
 }
+function renderRelatedMonsterArtwork(monster){
+  const section=$('#relatedMonsterSection'),grid=$('#relatedMonsterGrid');
+  if(!section||!grid)return;
+  grid.innerHTML='';
+  const current=familyRecord(monster);
+  const related=(window.MONSTER_DATA||[]).filter(candidate=>{
+    if(!candidate||candidate===monster||candidate.name===monster.name||candidate.kind==='small')return false;
+    if(candidate.secret&&!godzillaUnlocked)return false;
+    const family=familyRecord(candidate);
+    return current.familyId&&family.familyId===current.familyId;
+  }).sort((left,right)=>left.name.localeCompare(right.name));
+  if(!related.length){section.hidden=true;return}
+  section.hidden=false;
+  related.forEach(candidate=>{
+    const button=document.createElement('button');
+    button.type='button';button.className='related-monster-card';
+    button.setAttribute('aria-label',`View ${candidate.name} details`);
+    const artwork=document.createElement('img');
+    artwork.className='related-monster-artwork';artwork.alt=`${candidate.name} artwork`;
+    artwork.loading='lazy';artwork.decoding='async';
+    loadArtwork(artwork,candidate,true);
+    const label=document.createElement('span');label.className='related-monster-name';label.textContent=candidate.name;
+    button.append(artwork,label);
+    button.addEventListener('click',()=>{$('#detail').close();requestAnimationFrame(()=>openDetail(candidate))});
+    grid.append(button);
+  });
+}
 function openDetail(m){
   if(m.kind==='adventurer'){
     const character=m,slug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -462,7 +489,7 @@ function openDetail(m){
   const endemic=m.kind==='endemic';
   document.querySelector('#detail .detail-art').hidden=false;
   document.querySelector('#detail .api-credit').innerHTML=endemic?'Endemic life descriptions and game records: <a href="https://monsterhunterwiki.org/wiki/Endemic_Life_List" target="_blank" rel="noreferrer">Monster Hunter Wiki</a>.':'Monster notes: <a href="https://github.com/CrimsonNynja/monster-hunter-DB" target="_blank" rel="noreferrer">monster-hunter-DB</a> (MIT) · artwork from Monster Hunter Wiki.';
-const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=endemic?'Endemic Life':(m.category||'Monster');pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');if(endemic){if(m.artwork_url){pic.hidden=false;pic.src=imageUrl(m.artwork_url)}else{pic.removeAttribute('src');pic.hidden=true}}else{pic.hidden=false;loadArtwork(pic,m,false)}const holder=$('#detailGames');holder.innerHTML='';const gameCodes=[...new Set((m.title||[]).map(canonicalGameCode))];for(const g of gameCodes){const label=GAME_NAMES[g]||g;if(!GAME_LOGOS[g]){if(endemic)continue;const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback);continue}const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{if(endemic){logo.remove();return}const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.classList.remove('adventurer-lore-text');document.querySelector('#detail .adventurer-bond-image')?.remove();source.hidden=false;lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);$('#detail').showModal()}
+const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=endemic?'Endemic Life':(m.category||'Monster');pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');if(endemic){if(m.artwork_url){pic.hidden=false;pic.src=imageUrl(m.artwork_url)}else{pic.removeAttribute('src');pic.hidden=true}}else{pic.hidden=false;loadArtwork(pic,m,false)}const holder=$('#detailGames');holder.innerHTML='';const gameCodes=[...new Set((m.title||[]).map(canonicalGameCode))];for(const g of gameCodes){const label=GAME_NAMES[g]||g;if(!GAME_LOGOS[g]){if(endemic)continue;const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback);continue}const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{if(endemic){logo.remove();return}const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.classList.remove('adventurer-lore-text');document.querySelector('#detail .adventurer-bond-image')?.remove();source.hidden=false;lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);renderRelatedMonsterArtwork(m);$('#detail').showModal()}
 $('#search').addEventListener('input',()=>{if($('#search').value.trim().toLocaleLowerCase()==='godzilla'&&!godzillaUnlocked){godzillaUnlocked=true;try{localStorage.setItem('mhfg-godzilla-discovered','true')}catch(e){}$('#search').value='';render();$('#count').textContent='CLASSIFIED KAIJU FILES LOCATED · GODZILLA COLLECTION UNSEALED';return}render()});gameSelect.addEventListener('change',render);classSelect.addEventListener('change',render);$('#sort').addEventListener('click',()=>{sortMode=SORT_MODES[(SORT_MODES.indexOf(sortMode)+1)%SORT_MODES.length];$('#sort').innerHTML=`${sortMode==='debut'?'DEBUT':sortMode==='name'?'A—Z':'CLASS'} <span>↕</span>`;$('#sort').title=`Change order (current: ${sortMode})`;render()});$('#detail .close').addEventListener('click',()=>$('#detail').close());$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}});
 all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];initIntroMonsterShowcase();kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();setupAdvancedFilters();setupCardParallax();render();
 
