@@ -2917,7 +2917,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHR",
-      "MHSB"
+      "MHSB",
+      "MHWA"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Khezu_Icon.png",
     "art_url": "assets/monsters/large/khezu.webp",
@@ -3042,7 +3043,8 @@ window.MONSTER_DATA = [
       "MHR",
       "MHOutlanders",
       "MHWI",
-      "MHSB"
+      "MHSB",
+      "MHWA"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Kushala_Daora_Icon.png",
     "art_url": "assets/monsters/large/kushala-daora.webp",
@@ -3136,7 +3138,8 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHFU",
-      "MHGU"
+      "MHGU",
+      "MHWA"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHGU-Lao-Shan_Lung_Icon.png",
     "art_url": "assets/monsters/large/lao-shan-lung.webp",
@@ -5069,7 +5072,8 @@ window.MONSTER_DATA = [
       "MHR",
       "MHOutlanders",
       "MHWI",
-      "MHSB"
+      "MHSB",
+      "MHWA"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Teostra_Icon.png",
     "art_url": "assets/monsters/large/teostra.webp",
