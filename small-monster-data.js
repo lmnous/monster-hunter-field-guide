@@ -3130,4 +3130,32 @@ window.SMALL_MONSTER_DATA = [
     "lore_url": "https://monsterhunterwiki.org/wiki/Warrior_Atecoli",
     "art_url": "assets/monsters/small/warrior-atecoli.webp"
   }
+,
+
+  {
+    "monster_id": "mhoutlanders-radiant_barnos",
+    "name": "Radiant Barnos",
+    "category": "Wingdrake",
+    "kind": "small",
+    "title": ["MHOutlanders"],
+    "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Barnos_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Barnos_Field_Guide_Illustration_001.webp",
+    "art_urls": ["assets/monsters/inbox/MHOutlanders-Radiant_Barnos_Field_Guide_Illustration_001.webp"],
+    "weakness_elements": [],
+    "lore": "Radiant Barnos is the Radiantite-altered form of Barnos, a small Wingdrake found in Monster Hunter Outlanders. Radiantite corruption marks this normally hostile wingdrake with the energy characteristic of Radiant species.\\n\\nFIELD READING\\nBarnos are aggressive wingdrakes that harass intruders and can attack in groups. Their ability to take to the air makes them difficult to ignore in exposed areas; watch for multiple individuals and avoid being surrounded while focused on a larger target.\\n\\nFORM & IDENTITY\\nThis small-monster entry records the Radiant form of Barnos. Radiant species are mutated by Radiantite found in Aesoland. Specific elemental weaknesses and detailed combat behavior for this small variant are not confirmed in the available field references.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Barnos"
+  },
+  {
+    "monster_id": "mhoutlanders-radiant_gastodon",
+    "name": "Radiant Gastodon",
+    "category": "Fanged Wyvern",
+    "kind": "small",
+    "title": ["MHOutlanders"],
+    "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Gastodon_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Gastodon_Field_Guide_Illustration_001.webp",
+    "art_urls": ["assets/monsters/inbox/MHOutlanders-Radiant_Gastodon_Field_Guide_Illustration_001.webp"],
+    "weakness_elements": [],
+    "lore": "Radiant Gastodon is the Radiantite-altered form of Gastodon, a small monster encountered in the Elder's Recess and recorded in Monster Hunter Outlanders. The Radiant form carries the characteristic transformation associated with Radiant species in Aesoland.\\n\\nFIELD READING\\nGastodon are territorial, ground-dwelling monsters that react aggressively to intruders. They can rush at targets with force despite their smaller size, so hunters should remain aware of nearby individuals when fighting in their territory.\\n\\nFORM & IDENTITY\\nThis small-monster entry records the Radiant form of Gastodon. Radiant species are mutated by Radiantite found in Aesoland. Specific elemental weaknesses and detailed combat behavior for this small variant are not confirmed in the available field references.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Gastodon"
+  }
 ];
