@@ -209,143 +209,211 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
     "related"
   ],
   "Bitterbug": [
-    "beetles",
+    "insects",
     "base"
   ],
   "Bomb Beetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Dung Beetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Firebeetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Flashbug": [
-    "beetles",
+    "insects",
+    "related"
+  ],
+  "Flashfly": [
+    "insects",
     "related"
   ],
   "Godbug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Golden Spiribug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Gilded Spiribug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Hercudrome": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Gold Hercudrome": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Prism Hercudrome": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Jewel Scarab": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Regal Jewel Scarab": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Mudbeetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Rime Beetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Snowbeetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Starburst Bug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Thunderbeetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Thunderbug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Wedge Beetle": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Wirebug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Great Wirebug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Gold Wirebug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Ruby Wirebug": [
-    "beetles",
+    "insects",
     "related"
   ],
   "Butterflame": [
-    "butterflies",
-    "base"
+    "insects",
+    "related"
   ],
   "Clothfly": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Cobalt Flutterfly": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Phantom Flutterfly": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Cutterfly": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Myriads": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Peepersects": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Petalfly": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Quatreflies": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Omenfly": [
-    "butterflies",
+    "insects",
     "related"
   ],
   "Augurfly": [
-    "butterflies",
+    "insects",
+    "related"
+  ],
+  "Carrier Ant": [
+    "insects",
+    "related"
+  ],
+  "Leaflugger Ant": [
+    "insects",
+    "related"
+  ],
+  "Dark Hornet": [
+    "insects",
+    "related"
+  ],
+  "Purewasp": [
+    "insects",
+    "related"
+  ],
+  "Vigorwasp": [
+    "insects",
+    "related"
+  ],
+  "Giant Vigorwasp": [
+    "insects",
+    "related"
+  ],
+  "Vigormantle Bug": [
+    "insects",
+    "related"
+  ],
+  "Chillmantle Bug": [
+    "insects",
+    "related"
+  ],
+  "Heatmantle Bug": [
+    "insects",
+    "related"
+  ],
+  "Lanternbug": [
+    "insects",
+    "related"
+  ],
+  "Trapbugs": [
+    "insects",
+    "related"
+  ],
+  "Emperor Hopper": [
+    "insects",
+    "related"
+  ],
+  "Tyrant Hopper": [
+    "insects",
+    "related"
+  ],
+  "Great Thunderbug": [
+    "insects",
+    "related"
+  ],
+  "Wiggly Litchi": [
+    "insects",
+    "related"
+  ],
+  "Pallbug": [
+    "insects",
     "related"
   ],
   "Copper Calappa": [
@@ -465,79 +533,87 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
     "related"
   ],
   "Blastoad": [
-    "toads",
+    "amphibians",
     "base"
   ],
   "Nitrotoad": [
-    "toads",
+    "amphibians",
     "related"
   ],
   "Paratoad": [
-    "toads",
+    "amphibians",
     "related"
   ],
   "Poisontoad": [
-    "toads",
+    "amphibians",
     "related"
   ],
   "Sleeptoad": [
-    "toads",
+    "amphibians",
     "related"
   ],
   "Thornytoad": [
-    "toads",
+    "amphibians",
     "related"
   ],
   "Tricktoad": [
-    "toads",
+    "amphibians",
+    "related"
+  ],
+  "Climbing Joyperch": [
+    "amphibians",
+    "related"
+  ],
+  "Scarlet Joyperch": [
+    "amphibians",
     "related"
   ],
   "Marionette Spider": [
-    "spiders",
+    "arachnids",
     "base"
   ],
   "Puppet Spider": [
-    "spiders",
+    "arachnids",
     "related"
   ],
   "Scavantula": [
-    "spiders",
+    "arachnids",
     "related"
   ],
   "Vaporonid": [
-    "spiders",
+    "arachnids",
     "related"
   ],
   "Escuregot": [
-    "snails",
+    "mollusks",
     "base"
   ],
   "Monksnail": [
-    "snails",
+    "mollusks",
     "related"
   ],
   "Goliath Squid": [
-    "squid",
-    "base"
+    "mollusks",
+    "related"
   ],
   "Golden Lampsquid": [
-    "squid",
+    "mollusks",
     "related"
   ],
   "Green Lampsquid": [
-    "squid",
+    "mollusks",
     "related"
   ],
   "Red Lampsquid": [
-    "squid",
+    "mollusks",
     "related"
   ],
   "Yellow Lampsquid": [
-    "squid",
+    "mollusks",
     "related"
   ],
   "Spearsquid": [
-    "squid",
+    "mollusks",
     "related"
   ],
   "Sparklerjelly": [
@@ -624,52 +700,16 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
     "mammals",
     "related"
   ],
-  "Carrier Ant": [
-    "ants",
-    "base"
-  ],
-  "Leaflugger Ant": [
-    "ants",
-    "related"
-  ],
-  "Aurortle": [
-    "ants",
-    "related"
-  ],
-  "Dark Hornet": [
-    "wasps",
-    "base"
-  ],
-  "Purewasp": [
-    "wasps",
-    "related"
-  ],
-  "Vigorwasp": [
-    "wasps",
-    "related"
-  ],
-  "Giant Vigorwasp": [
-    "wasps",
-    "related"
-  ],
-  "Vigormantle Bug": [
-    "wasps",
-    "related"
-  ],
   "Antidobra": [
-    "snakes",
+    "reptiles",
     "base"
   ],
   "Quetzalcobra": [
-    "snakes",
+    "reptiles",
     "related"
   ],
-  "Climbing Joyperch": [
-    "amphibians",
-    "base"
-  ],
-  "Scarlet Joyperch": [
-    "amphibians",
+  "Aurortle": [
+    "reptiles",
     "related"
   ]
 };
