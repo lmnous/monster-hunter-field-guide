@@ -1960,3 +1960,30 @@ html body dialog#detail[open].has-monster-page-background{
 @media(prefers-reduced-motion:reduce){
   .related-monster-card,.related-monster-card::before,.related-monster-artwork{transition:none!important}
 }
+
+
+/* Cinematic lineage gallery */
+.related-monster-section{max-width:1040px;margin:46px auto 12px;padding:25px 0 4px;border-top:1px solid rgba(199,171,104,.24);position:relative}
+.related-monster-section:before{content:"";position:absolute;top:-1px;left:0;width:92px;height:1px;background:linear-gradient(90deg,#d5b66e,transparent)}
+.related-monster-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:0 0 20px}
+.related-monster-heading .detail-caption{margin:0 0 7px;color:#c4a967;font:10px 'DM Mono',monospace;letter-spacing:.22em}
+.related-monster-heading h3{margin:0;color:#f0e5c9;font:500 clamp(23px,3vw,31px) 'Barlow Condensed',sans-serif;letter-spacing:.075em;line-height:1;text-transform:uppercase}
+.related-monster-intro{margin:8px 0 0;color:rgba(225,216,195,.56);font:11px 'DM Mono',monospace}
+.related-monster-stamp{flex:none;padding:6px 9px;border:1px solid rgba(190,164,103,.22);color:rgba(207,183,126,.7);font:9px 'DM Mono',monospace;letter-spacing:.16em}
+.related-monster-grid{grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:9px}
+.related-monster-card{position:relative;isolation:isolate;overflow:hidden;min-height:196px;gap:0;padding:8px 9px 12px;border:1px solid rgba(190,174,124,.11)!important;border-radius:3px;background:linear-gradient(155deg,rgba(34,34,27,.76),rgba(10,12,10,.46) 72%)!important;color:#e7e0ce;box-shadow:inset 0 1px rgba(255,255,255,.025),0 8px 22px rgba(0,0,0,.12);transition:transform .28s ease,border-color .28s ease,background .28s ease}
+.related-monster-card:after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(135deg,rgba(211,179,105,.09),transparent 42%,rgba(255,255,255,.015));opacity:.4;pointer-events:none;transition:opacity .28s ease}
+.related-monster-card:hover,.related-monster-card:focus-visible{border-color:rgba(211,179,105,.48)!important;background:linear-gradient(155deg,rgba(47,42,29,.9),rgba(13,15,12,.72))!important;transform:translateY(-5px);outline:none;box-shadow:0 13px 28px rgba(0,0,0,.28),0 0 20px rgba(186,151,77,.07)}
+.related-monster-card:hover:after,.related-monster-card:focus-visible:after{opacity:1}
+.related-monster-art-stage{position:relative;display:grid;place-items:center;width:100%;height:122px;margin-bottom:8px}
+.related-monster-art-stage:before{content:"";position:absolute;width:82%;height:72%;border-radius:50%;background:radial-gradient(ellipse,rgba(204,174,105,.19),rgba(139,119,74,.055) 48%,transparent 74%);filter:blur(12px);transition:transform .3s ease,opacity .3s ease}
+.related-monster-card:hover .related-monster-art-stage:before{transform:scale(1.2);opacity:1}
+.related-monster-artwork{position:relative;z-index:1;width:100%;height:100%;max-width:170px;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(0,0,0,.75));transition:transform .3s ease,filter .3s ease}
+.related-monster-card:hover .related-monster-artwork,.related-monster-card:focus-visible .related-monster-artwork{transform:translateY(-3px) scale(1.055);filter:drop-shadow(0 13px 14px rgba(0,0,0,.8)) drop-shadow(0 0 7px rgba(210,179,109,.14))}
+.related-monster-number{position:absolute;top:0;left:0;color:rgba(211,190,143,.42);font:9px 'DM Mono',monospace}
+.related-monster-meta{display:block;margin:0 0 5px;color:#c0a365;font:8px 'DM Mono',monospace;letter-spacing:.17em}
+.related-monster-name{display:block;min-height:29px;color:#eee6d4;font:600 13px 'Barlow Condensed',sans-serif;letter-spacing:.045em;line-height:1.15;text-transform:uppercase}
+.related-monster-action{display:block;margin-top:7px;color:rgba(210,194,158,.42);font:8px 'DM Mono',monospace;letter-spacing:.1em;transition:color .2s ease}
+.related-monster-card:hover .related-monster-action,.related-monster-card:focus-visible .related-monster-action{color:#d5b66e}
+@media(max-width:600px){.related-monster-section{margin-top:34px;padding-top:20px}.related-monster-heading{align-items:flex-start}.related-monster-stamp{font-size:8px;padding:5px 6px}.related-monster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.related-monster-card{min-height:178px;padding:7px}.related-monster-art-stage{height:106px}.related-monster-name{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.related-monster-card,.related-monster-card:after,.related-monster-artwork,.related-monster-art-stage:before,.related-monster-action{transition:none!important}}
