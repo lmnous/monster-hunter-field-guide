@@ -711,5 +711,41 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   "Aurortle": [
     "reptiles",
     "related"
+  ],
+  "Cactuar": [
+    "cactuar",
+    "base"
+  ],
+  "Cactuar Cutting": [
+    "cactuar",
+    "related"
+  ],
+  "Flowering Cactuar Cutting": [
+    "cactuar",
+    "related"
+  ],
+  "Escunite": [
+    "mollusks",
+    "base"
+  ],
+  "Grand Escunite": [
+    "mollusks",
+    "related"
+  ],
+  "Echobat": [
+    "bats",
+    "base"
+  ],
+  "Scalebat": [
+    "bats",
+    "related"
+  ],
+  "Gold Scalebat": [
+    "bats",
+    "related"
+  ],
+  "Regalfin": [
+    "mammals",
+    "related"
   ]
 };
