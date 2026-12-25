@@ -8,7 +8,7 @@ window.MONSTER_DATA = [
     ],
     "icon_url": "assets/monsters/inbox/araketa-icon.png",
     "art_url": "assets/monsters/inbox/MHWA-Araketa_Render_001.webp",
-    "lore": "Known as the Jetstream Wyvern, Araketa is a newly discovered Bird Wyvern that inhabits the Skybound Eyrie. Its wing organs release powerful bursts of air, allowing it to propel itself through the sky at remarkable speed and cover vast distances.\\n\\nAraketa are pack hunters. Their movements are coordinated around a leader, whose distinctive calls direct the flock and signal synchronized attacks. The alpha's commands turn an encounter with a single Araketa into a coordinated aerial assault.\\n\\nFIELD READING\\nBird Wyverns encompass a diverse range of avian and bird-like monsters. Araketa's defining adaptations are its air-propelling wing organs and highly coordinated pack behavior. Watch the movement of the flock and the leader's calls rather than focusing only on the nearest individual.\\n\\nRECORDED APPEARANCES\\nAraketa makes its debut in Monster Hunter Wilds: Ascendance, where it is encountered in the Skybound Eyrie. Its elemental weaknesses and other detailed hunt data have not been reliably established, so this guide leaves those fields unassigned.",
+    "lore": "Known as the Jetstream Wyvern, Araketa is a newly discovered Bird Wyvern that inhabits the Skybound Eyrie. Its wing organs release powerful bursts of air, allowing it to propel itself through the sky at remarkable speed and cover vast distances.\n\nAraketa are pack hunters. Their movements are coordinated around a leader, whose distinctive calls direct the flock and signal synchronized attacks. The alpha's commands turn an encounter with a single Araketa into a coordinated aerial assault.\n\nFIELD READING\nBird Wyverns encompass a diverse range of avian and bird-like monsters. Araketa's defining adaptations are its air-propelling wing organs and highly coordinated pack behavior. Watch the movement of the flock and the leader's calls rather than focusing only on the nearest individual.\n\nRECORDED APPEARANCES\nAraketa makes its debut in Monster Hunter Wilds: Ascendance, where it is encountered in the Skybound Eyrie. Its elemental weaknesses and other detailed hunt data have not been reliably established, so this guide leaves those fields unassigned.",
     "lore_url": "https://monsterhunterwiki.org/wiki/Araketa_(MHWA)",
     "weakness_elements": [],
     "art_urls": [
@@ -6661,5 +6661,4 @@ window.MONSTER_DATA = [
       "assets/monsters/inbox/anguirus-render.png"
     ]
   }
-
 ];
