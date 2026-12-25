@@ -379,6 +379,7 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Wiggler",
     "Wiggler Queen",
     "Poikilos Lightenna",
+    "Araketa",
   ],
 
   "assets/locations/rotten-vale.jpg": [ // Rotten Vale
