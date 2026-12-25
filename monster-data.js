@@ -6563,5 +6563,81 @@ window.MONSTER_DATA = [
     "art_urls": [
       "assets/monsters/inbox/shin-godzilla-render.png"
     ]
+  },,
+  {
+    "monster_id": "GODZILLA-02",
+    "name": "Godzilla",
+    "category": "Kaiju",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/godzilla-icon.png",
+    "art_url": "assets/monsters/inbox/godzilla-render.webp",
+    "lore": "Known as the King of the Monsters, Godzilla is a colossal prehistoric creature awakened and transformed by humanity's nuclear age. Across the long-running series, Godzilla has been portrayed as both a terrifying force of destruction and, in later stories, a defender of Earth. Its signature atomic breath and immense physical power make it one of the defining kaiju of Japanese cinema.\n\nFIELD READING\nThis is a crossover kaiju entry, not a native Monster Hunter species. Godzilla has no assigned Monster Hunter class, elemental weakness, or conventional hunt ecology; those fields are intentionally left unclassified.\n\nFRANCHISE RECORD\nGodzilla first appeared in the 1954 film and has since been reinterpreted across multiple cinematic eras.",
+    "lore_url": "https://godzilla.com/blogs/monsterpedia/godzilla-1954-1975",
+    "weakness_elements": [],
+    "elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/godzilla-render.webp"
+    ]
   },
+  {
+    "monster_id": "GODZILLA-03",
+    "name": "Mothra",
+    "category": "Kaiju",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/mothra-icon.png",
+    "art_url": "assets/monsters/inbox/mothra-render.webp",
+    "lore": "Mothra is a giant moth kaiju traditionally associated with Infant Island and revered as a benevolent guardian of Earth. It appears in both larval and winged forms: the larva can ensnare opponents with silk, while the adult can fly at tremendous speed and use powerful wing gusts and reflective scales in battle. Mothra is often called upon to protect humanity and the natural world.\n\nFIELD READING\nThis is a crossover kaiju entry, not a native Monster Hunter species. Mothra has no assigned Monster Hunter class, elemental weakness, or conventional hunt ecology; those fields are intentionally left unclassified.\n\nFRANCHISE RECORD\nMothra debuted in her own 1961 film before becoming one of the Godzilla series' most recurring kaiju.",
+    "lore_url": "https://godzilla.com/blogs/monsterpedia/mothra",
+    "weakness_elements": [],
+    "elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/mothra-render.webp"
+    ]
+  },
+  {
+    "monster_id": "GODZILLA-04",
+    "name": "Rodan",
+    "category": "Kaiju",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/rodan-icon.png",
+    "art_url": "assets/monsters/inbox/rodan-render.png",
+    "lore": "Rodan is a colossal pterosaur-like kaiju that first emerged from the skies in 1956. Its enormous wings generate devastating shock waves and gale-force winds, while its speed and aerial mobility make it a formidable opponent. Depending on the story, Rodan has fought Godzilla or allied with him when a greater threat endangers the planet.\n\nFIELD READING\nThis is a crossover kaiju entry, not a native Monster Hunter species. Rodan has no assigned Monster Hunter class, elemental weakness, or conventional hunt ecology; those fields are intentionally left unclassified.\n\nFRANCHISE RECORD\nRodan became a recurring member of the Godzilla universe and is especially associated with high-speed aerial combat.",
+    "lore_url": "https://godzilla.com/blogs/monsterpedia/rodan",
+    "weakness_elements": [],
+    "elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/rodan-render.png"
+    ]
+  },
+  {
+    "monster_id": "GODZILLA-05",
+    "name": "King Ghidorah",
+    "category": "Kaiju",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/ghidorah-icon.png",
+    "art_url": "assets/monsters/inbox/ghidorah-render.png",
+    "lore": "King Ghidorah, also known as Monster Zero, is a gigantic three-headed dragon and one of Godzilla's most fearsome archenemies. Each head can unleash destructive gravity beams, while its immense wings allow it to fly at tremendous speed. Often depicted as an extraterrestrial threat, King Ghidorah has repeatedly challenged Godzilla and the other defenders of Earth.\n\nFIELD READING\nThis is a crossover kaiju entry, not a native Monster Hunter species. King Ghidorah has no assigned Monster Hunter class, elemental weakness, or conventional hunt ecology; those fields are intentionally left unclassified.\n\nFRANCHISE RECORD\nKing Ghidorah made its debut in 1964's Ghidorah, the Three-Headed Monster.",
+    "lore_url": "https://godzilla.com/blogs/monsterpedia/king-ghidorah",
+    "weakness_elements": [],
+    "elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/ghidorah-render.png"
+    ]
+  },
+  {
+    "monster_id": "GODZILLA-06",
+    "name": "Anguirus",
+    "category": "Kaiju",
+    "title": [],
+    "icon_url": "assets/monsters/inbox/anguirus-icon.png",
+    "art_url": "assets/monsters/inbox/anguirus-render.png",
+    "lore": "Anguirus is a heavily armored, four-legged kaiju with a spiked shell and a tenacious fighting style. First introduced as Godzilla's opponent, Anguirus later became one of Godzilla's most dependable allies, standing alongside him against extraterrestrial enemies. Its tough armor, agility, and powerful body-check attacks make it a stubborn close-range combatant.\n\nFIELD READING\nThis is a crossover kaiju entry, not a native Monster Hunter species. Anguirus has no assigned Monster Hunter class, elemental weakness, or conventional hunt ecology; those fields are intentionally left unclassified.\n\nFRANCHISE RECORD\nAnguirus first appeared in Godzilla Raids Again (1955), the first sequel to the original Godzilla film.",
+    "lore_url": "https://godzilla.com/blogs/monsterpedia/anguirus",
+    "weakness_elements": [],
+    "elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/anguirus-render.png"
+    ]
+  }
+
 ];
