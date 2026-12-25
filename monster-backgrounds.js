@@ -534,6 +534,7 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Tricktoad",
     "Wintermoon Nettle",
     "Ice Chramine",
+    "Omega Micros",
   ],
 
   "assets/locations/guiding-lands.jpg": [ // Guiding Lands
