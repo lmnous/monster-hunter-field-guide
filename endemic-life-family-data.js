@@ -289,8 +289,52 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
     "related"
   ],
   "Blastoad": [
-    "gas-toad",
+    "toad",
     "base"
+  ],
+  "Nitrotoad": [
+    "toad",
+    "related"
+  ],
+  "Paratoad": [
+    "toad",
+    "related"
+  ],
+  "Poisontoad": [
+    "toad",
+    "related"
+  ],
+  "Sleeptoad": [
+    "toad",
+    "related"
+  ],
+  "Thornytoad": [
+    "toad",
+    "related"
+  ],
+  "Tricktoad": [
+    "toad",
+    "related"
+  ],
+  "Crudeshell Crab": [
+    "shell-crab",
+    "base"
+  ],
+  "Florashell Crab": [
+    "shell-crab",
+    "related"
+  ],
+  "Curioshell Crab": [
+    "shell-crab",
+    "variant"
+  ],
+  "Pincercrab": [
+    "hermit-crab",
+    "base"
+  ],
+  "Slicercrab": [
+    "hermit-crab",
+    "related"
   ],
   "Paratoad": [
     "gas-toad",
