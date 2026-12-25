@@ -6141,5 +6141,66 @@ window.MONSTER_DATA = [
     "weakness_elements": [
       "Dragon"
     ]
+  },
+  {
+    "monster_id": "mhoutlanders-radiant_azure_rathalos",
+    "name": "Radiant Azure Rathalos",
+    "category": "Flying Wyvern",
+    "title": [
+      "MHOutlanders"
+    ],
+    "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Azure_Rathalos_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Azure_Rathalos_Field_Guide_Illustration_001.webp",
+    "lore": "Radiant Azure Rathalos is a Radiant variant of Azure Rathalos recorded in Monster Hunter Outlanders. Like other Radiant species, it has been altered by exposure to Radiantite, with radiant energy illuminating parts of its body and making the hunt more dangerous.\\n\\nFIELD READING\\nAzure Rathalos is a Flying Wyvern adapted to dominate the skies. Its aerial mobility lets it survey territory and strike from above, so hunters should watch its flight path and avoid staying directly beneath its attacks.\\n\\nFORM & IDENTITY\\nThis Outlanders variant combines Azure Rathalos's aerial hunting style with the dangerous Radiant transformation. Radiant monsters are empowered by Radiantite and cannot be captured.\\n\\nRECORDED APPEARANCES\\nThis field guide records Radiant Azure Rathalos in Monster Hunter Outlanders. Its documented weakness is Dragon; consult the linked field record for updated hunt information.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Radiant_Azure_Rathalos",
+    "weakness_elements": [
+      "Dragon"
+    ]
+  },
+  {
+    "monster_id": "mhoutlanders-radiant_dodogama",
+    "name": "Radiant Dodogama",
+    "category": "Fanged Wyvern",
+    "title": [
+      "MHOutlanders"
+    ],
+    "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Dodogama_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Dodogama_Field_Guide_Illustration_001.webp",
+    "lore": "Radiant Dodogama is a Radiant variant of Dodogama introduced in Monster Hunter Outlanders. The normally rock-eating Fanged Wyvern has been transformed by Radiantite, giving this familiar species a more dangerous presence.\\n\\nFIELD READING\\nDodogama feeds on mineral-rich rocks, which react with its saliva to form explosive material. Its powerful jaws and explosive projectiles make distance and awareness important when it begins spitting its stored minerals.\\n\\nFORM & IDENTITY\\nRadiant energy changes the monster while preserving its underlying species identity. Radiant monsters are empowered by Radiantite and cannot be captured.\\n\\nRECORDED APPEARANCES\\nThis field guide records Radiant Dodogama in Monster Hunter Outlanders. Its documented weakness is Dragon; consult the linked field record for updated hunt information.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Radiant_Dodogama",
+    "weakness_elements": [
+      "Dragon"
+    ]
+  },
+  {
+    "monster_id": "mhoutlanders-radiant_lavasioth",
+    "name": "Radiant Lavasioth",
+    "category": "Piscine Wyvern",
+    "title": [
+      "MHOutlanders"
+    ],
+    "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Lavasioth_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Lavasioth_Field_Guide_Illustration_001.webp",
+    "lore": "Radiant Lavasioth is a Radiant variant of Lavasioth found in Monster Hunter Outlanders. This Piscine Wyvern, already adapted to life in magma, has also been changed by exposure to Radiantite.\\n\\nFIELD READING\\nLavasioth swims through molten rock and protects itself with layers of cooled magma. Its hardened coating can make attacks ineffective until the armor is softened, so hunters should pay attention to its surface and the changing state of its magma shell.\\n\\nFORM & IDENTITY\\nThe Radiant transformation adds another threat to an already formidable volcanic monster. Radiant monsters are empowered by Radiantite and cannot be captured.\\n\\nRECORDED APPEARANCES\\nThis field guide records Radiant Lavasioth in Monster Hunter Outlanders. Its documented weakness is Ice; consult the linked field record for updated hunt information.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Radiant_Lavasioth",
+    "weakness_elements": [
+      "Ice"
+    ]
+  },
+  {
+    "monster_id": "mhoutlanders-umbral_ruger_aidal",
+    "name": "Umbral Ruger Aidal",
+    "category": "Elder Dragon",
+    "title": [
+      "MHOutlanders"
+    ],
+    "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Umbral_Ruger_Aidal_Icon.webp",
+    "art_url": "assets/monsters/inbox/MHOutlanders-Umbral_Ruger_Aidal_Field_Guide_Illustration_001.webp",
+    "lore": "Umbral Ruger Aidal is an empowered form of Ruger Aidal, the Elder Dragon at the center of Monster Hunter Outlanders' Aurora mystery. As an Apex threat, it represents a more dangerous manifestation of this unusual Elder Dragon.\\n\\nFIELD READING\\nRuger Aidal absorbs Radiant particles and crystallizes them into armor and weapon-like formations. Its immense power can manifest as intense, sun-like blasts, making its crystalline defenses and radiant attacks central hazards of the encounter.\\n\\nFORM & IDENTITY\\nThe Umbral form is the Apex variant of Ruger Aidal. Available field information identifies Ice and Dragon as its weaknesses; unlike the standard Ruger Aidal, Fire is not listed as a weakness.\\n\\nRECORDED APPEARANCES\\nThis field guide records Umbral Ruger Aidal in Monster Hunter Outlanders. It is classified as an Elder Dragon; consult the linked field record for updated Apex hunt information.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Umbral_Ruger_Aidal",
+    "weakness_elements": [
+      "Ice",
+      "Dragon"
+    ]
   }
 ];
