@@ -121,9 +121,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "somnacanth"
   },
   "Azure Rathalos": {
-    "type": "base",
-    "parent": "Azure Rathalos",
-    "familyId": "azure-rathalos"
+    "type": "subspecies",
+    "parent": "Rathalos",
+    "familyId": "rathalos"
   },
   "Balahara": {
     "type": "base",
@@ -1800,4 +1800,29 @@ window.MONSTER_FAMILY_DATA = {
     "parent": "Warrior Atecoli",
     "familyId": "warrior-atecoli"
   }
+  "Arbiter Estrellian": {
+    "type": "rare",
+    "parent": "Estrellian",
+    "familyId": "estrellian"
+  },
+  "Doom Estrellian": {
+    "type": "subspecies",
+    "parent": "Estrellian",
+    "familyId": "estrellian"
+  },
+  "Estrellian": {
+    "type": "base",
+    "parent": "Estrellian",
+    "familyId": "estrellian"
+  },
+  "Malfestio": {
+    "type": "base",
+    "parent": "Malfestio",
+    "familyId": "malfestio"
+  },
+  "Nightcloak Malfestio": {
+    "type": "deviant",
+    "parent": "Malfestio",
+    "familyId": "malfestio"
+  },
 };
