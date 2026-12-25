@@ -1987,3 +1987,14 @@ html body dialog#detail[open].has-monster-page-background{
 .related-monster-card:hover .related-monster-action,.related-monster-card:focus-visible .related-monster-action{color:#d5b66e}
 @media(max-width:600px){.related-monster-section{margin-top:34px;padding-top:20px}.related-monster-heading{align-items:flex-start}.related-monster-stamp{font-size:8px;padding:5px 6px}.related-monster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.related-monster-card{min-height:178px;padding:7px}.related-monster-art-stage{height:106px}.related-monster-name{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.related-monster-card,.related-monster-card:after,.related-monster-artwork,.related-monster-art-stage:before,.related-monster-action{transition:none!important}}
+
+
+/* Borderless lineage cards: retain the warm gold atmospheric fade. */
+.related-monster-card{
+  border-color:transparent!important;
+  box-shadow:none!important;
+}
+.related-monster-card:hover,.related-monster-card:focus-visible{
+  border-color:transparent!important;
+  box-shadow:0 10px 24px rgba(0,0,0,.18),0 0 18px rgba(186,151,77,.045)!important;
+}
