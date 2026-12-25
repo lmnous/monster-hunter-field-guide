@@ -412,31 +412,57 @@ function setMonsterPageBackground(monsterName) {
   }
 }
 function renderRelatedMonsterArtwork(monster){
+  renderRelatedFieldForms(monster,false);
+}
+function renderRelatedEndemicLife(item){
+  renderRelatedFieldForms(item,true);
+}
+function renderRelatedFieldForms(current,isEndemic){
   const section=$('#relatedMonsterSection'),grid=$('#relatedMonsterGrid');
   if(!section||!grid)return;
   grid.innerHTML='';
-  const current=familyRecord(monster);
-  const related=(window.MONSTER_DATA||[]).filter(candidate=>{
-    if(!candidate||candidate===monster||candidate.name===monster.name||candidate.kind==='small')return false;
+  const source=isEndemic?(window.ENDEMIC_LIFE_DATA||[]):(window.MONSTER_DATA||[]);
+  const familyData=isEndemic?(window.ENDEMIC_LIFE_FAMILY_DATA||{}):null;
+  const currentFamily=isEndemic?familyData[current.name]?.[0]:familyRecord(current).familyId;
+  const related=source.filter(candidate=>{
+    if(!candidate||candidate.name===current.name)return false;
+    if(isEndemic)return !!currentFamily&&familyData[candidate.name]?.[0]===currentFamily;
+    if(candidate.kind==='small')return false;
     if(candidate.secret&&classSelect.value!=='Kaiju')return false;
     const family=familyRecord(candidate);
-    return current.familyId&&family.familyId===current.familyId;
+    return currentFamily&&family.familyId===currentFamily;
   }).sort((left,right)=>left.name.localeCompare(right.name));
+  const heading=section.querySelector('.related-monster-heading .detail-caption');
+  const title=section.querySelector('.related-monster-heading h3');
+  const intro=section.querySelector('.related-monster-intro');
+  const stamp=section.querySelector('.related-monster-stamp');
+  if(heading)heading.textContent=isEndemic?'ENDEMIC LIFE FAMILIES':'MONSTER LINEAGE';
+  if(title)title.textContent=isEndemic?'RELATED ENDEMIC LIFE':'RELATED MONSTER FORMS';
+  if(intro)intro.textContent=isEndemic?'Explore related species, rare forms, and natural variations.':'Explore subspecies, variants, and alternate forms.';
+  if(stamp)stamp.textContent=isEndemic?'FIELD ECOLOGY':'FIELD ARCHIVE';
+  section.setAttribute('aria-label',isEndemic?'Related endemic life':'Related monster forms');
   if(!related.length){section.hidden=true;return}
   section.hidden=false;
+  const relationLabels={base:'ORIGINAL FORM',subspecies:'SUBSPECIES',variant:'VARIANT',rare:'RARE FORM',deviant:'DEVIANT',apex:'APEX FORM',risen:'RISEN FORM',radiant:'RADIANT FORM',crossover:'CROSSOVER',related:'RELATED SPECIES'};
   related.forEach((candidate,index)=>{
-    const record=familyRecord(candidate);
-    const relation=({base:'ORIGINAL FORM',subspecies:'SUBSPECIES',variant:'VARIANT',rare:'RARE SPECIES',deviant:'DEVIANT',apex:'APEX FORM',risen:'RISEN FORM',radiant:'RADIANT FORM',crossover:'CROSSOVER'})[record.type]||'RELATED FORM';
+    const record=isEndemic?{type:familyData[candidate.name]?.[1]}:familyRecord(candidate);
+    const relation=relationLabels[record.type]||'RELATED FORM';
     const button=document.createElement('button');button.type='button';button.className='related-monster-card';
     button.setAttribute('aria-label',`View ${candidate.name} details · ${relation}`);
     const stage=document.createElement('span');stage.className='related-monster-art-stage';
-    const artwork=document.createElement('img');artwork.className='related-monster-artwork';artwork.alt=`${candidate.name} artwork`;artwork.loading='lazy';artwork.decoding='async';loadArtwork(artwork,candidate,true);
+    const artwork=document.createElement('img');artwork.className='related-monster-artwork';artwork.alt=`${candidate.name} artwork`;artwork.loading='lazy';artwork.decoding='async';
+    if(isEndemic){if(candidate.artwork_url)artwork.src=imageUrl(candidate.artwork_url);else artwork.hidden=true}
+    else loadArtwork(artwork,candidate,true);
     const number=document.createElement('span');number.className='related-monster-number';number.textContent=String(index+1).padStart(2,'0');stage.append(artwork,number);
     const meta=document.createElement('span');meta.className='related-monster-meta';meta.textContent=relation;
     const label=document.createElement('span');label.className='related-monster-name';label.textContent=candidate.name;
     const action=document.createElement('span');action.className='related-monster-action';action.textContent='VIEW FIELD NOTES ↗';
     button.append(stage,meta,label,action);
-    button.addEventListener('click',()=>{$('#detail').close();requestAnimationFrame(()=>openDetail(candidate))});grid.append(button);
+    button.addEventListener('click',()=>{
+      const next=isEndemic?{...candidate,kind:'endemic',title:[candidate.introduced,candidate.latest],lore:candidate.description,lore_url:'https://monsterhunterwiki.org/wiki/'+encodeURIComponent(candidate.name.replaceAll(' ','_'))}:candidate;
+      $('#detail').close();requestAnimationFrame(()=>openDetail(next));
+    });
+    grid.append(button);
   });
 }
 function openDetail(m){
@@ -490,7 +516,7 @@ function openDetail(m){
   const endemic=m.kind==='endemic';
   document.querySelector('#detail .detail-art').hidden=false;
   document.querySelector('#detail .api-credit').innerHTML=endemic?'Endemic life descriptions and game records: <a href="https://monsterhunterwiki.org/wiki/Endemic_Life_List" target="_blank" rel="noreferrer">Monster Hunter Wiki</a>.':'Monster notes: <a href="https://github.com/CrimsonNynja/monster-hunter-DB" target="_blank" rel="noreferrer">monster-hunter-DB</a> (MIT) · artwork from Monster Hunter Wiki.';
-const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=endemic?'Endemic Life':(m.category||'Monster');pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');if(endemic){if(m.artwork_url){pic.hidden=false;pic.src=imageUrl(m.artwork_url)}else{pic.removeAttribute('src');pic.hidden=true}}else{pic.hidden=false;loadArtwork(pic,m,false)}const holder=$('#detailGames');holder.innerHTML='';const gameCodes=[...new Set((m.title||[]).map(canonicalGameCode))];for(const g of gameCodes){const label=GAME_NAMES[g]||g;if(!GAME_LOGOS[g]){if(endemic)continue;const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback);continue}const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{if(endemic){logo.remove();return}const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.classList.remove('adventurer-lore-text');document.querySelector('#detail .adventurer-bond-image')?.remove();source.hidden=false;lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);renderRelatedMonsterArtwork(m);$('#detail').showModal()}
+const name=pretty(m),pic=$('#detailImage'),icon=$('#detailIcon');$('#detailName').textContent=name;icon.alt=`${name} icon`;icon.hidden=!m.icon_url;icon.onerror=()=>{icon.hidden=true};icon.src=imageUrl(iconUrl(m));$('#detailJp').textContent='';$('#detailClass').textContent=endemic?'Endemic Life':(m.category||'Monster');pic.alt=`Full artwork of ${name}`;pic.classList.remove('fallback');if(endemic){if(m.artwork_url){pic.hidden=false;pic.src=imageUrl(m.artwork_url)}else{pic.removeAttribute('src');pic.hidden=true}}else{pic.hidden=false;loadArtwork(pic,m,false)}const holder=$('#detailGames');holder.innerHTML='';const gameCodes=[...new Set((m.title||[]).map(canonicalGameCode))];for(const g of gameCodes){const label=GAME_NAMES[g]||g;if(!GAME_LOGOS[g]){if(endemic)continue;const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.append(fallback);continue}const logo=document.createElement('img');logo.className='game-logo';logo.src=imageUrl(GAME_LOGOS[g]);logo.alt=label;logo.title=label;logo.loading='lazy';logo.onerror=()=>{if(endemic){logo.remove();return}const fallback=document.createElement('span');fallback.className='game-logo-fallback';fallback.textContent=label;holder.replaceChild(fallback,logo)};holder.append(logo)}const lore=$('#detailLoreText'),source=$('#detailLoreSource');lore.classList.remove('adventurer-lore-text');document.querySelector('#detail .adventurer-bond-image')?.remove();source.hidden=false;lore.textContent=m.lore||'No field note has been recorded for this monster yet.';source.href=m.lore_url||`https://monsterhunterwiki.org/wiki/${name.replaceAll(' ','_')}`;source.setAttribute('aria-label',`Read the Monster Hunter Wiki profile for ${name}`);if(endemic)renderRelatedEndemicLife(m);else renderRelatedMonsterArtwork(m);$('#detail').showModal()}
 $('#search').addEventListener('input',render);gameSelect.addEventListener('change',render);classSelect.addEventListener('change',render);$('#sort').addEventListener('click',()=>{sortMode=SORT_MODES[(SORT_MODES.indexOf(sortMode)+1)%SORT_MODES.length];$('#sort').innerHTML=`${sortMode==='debut'?'DEBUT':sortMode==='name'?'A—Z':'CLASS'} <span>↕</span>`;$('#sort').title=`Change order (current: ${sortMode})`;render()});$('#detail .close').addEventListener('click',()=>$('#detail').close());$('#detail').addEventListener('click',e=>{if(e.target===$('#detail'))$('#detail').close()});document.addEventListener('keydown',e=>{if(e.key==='/'&&!['INPUT','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();$('#search').focus()}});
 all=[...(window.MONSTER_DATA||[]),...(window.SMALL_MONSTER_DATA||[])];initIntroMonsterShowcase();kindButtons.forEach(b=>b.addEventListener('click',()=>{activeKind=b.dataset.kind||'large';render()}));hydrate();setupAdvancedFilters();setupCardParallax();render();
 
