@@ -6530,5 +6530,22 @@ window.MONSTER_DATA = [
       "assets/monsters/inbox/MHOnline-Dread_Baelidae_Render.png"
     ],
     "elements": []
+  },
+  {
+    "monster_id": "mhonline-onimusha",
+    "name": "Onimusha",
+    "category": "Carapaceon",
+    "title": [
+      "MHOnline"
+    ],
+    "icon_url": "assets/monsters/inbox/72px-MHOnline-Onimusha_Icon.png.webp",
+    "art_url": "assets/monsters/inbox/MHOnline-Onimusha_Render.png",
+    "lore": "Onimusha, known as the Martial Sickle Crab, is a Lone Species of Shogun Ceanataur found in Monster Hunter Online. Its pale white-and-turquoise carapace and asymmetrical claws give it a distinctive fighting style: the left claw bends inward like a shield, while the right claw can unfold into a long, serrated blade. Highly intelligent for a Carapaceon, Onimusha combines offense and defense with deliberate, hunter-like combat techniques. It also makes use of venom absorbed from the swamps it inhabits.\n\nFIELD READING\nCarapaceons are crustacean monsters protected by hard shells and wielding powerful claws. Onimusha's unusual paired weapons make its stance especially important to read: the inward-curved left claw can guard its body while the extended right claw threatens with sweeping cuts. Watch for shifts in claw position before approaching.\n\nFORM & IDENTITY\nOnimusha is a Lone Species related to Shogun Ceanataur, not a standard subspecies. Its specialized claws and tactical behavior distinguish it from the familiar Shogun Ceanataur.\n\nRECORDED APPEARANCES\nOnimusha was introduced in Monster Hunter Online and is documented as appearing in that game.",
+    "lore_url": "https://monsterhunterwiki.org/wiki/Onimusha",
+    "weakness_elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/MHOnline-Onimusha_Render.png"
+    ],
+    "elements": []
   }
 ];
