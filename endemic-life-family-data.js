@@ -287,5 +287,21 @@ window.ENDEMIC_LIFE_FAMILY_DATA = {
   "Forest Pteryx": [
     "pteryx",
     "related"
+  ],
+  "Blastoad": [
+    "gas-toad",
+    "base"
+  ],
+  "Paratoad": [
+    "gas-toad",
+    "related"
+  ],
+  "Poisontoad": [
+    "gas-toad",
+    "related"
+  ],
+  "Sleeptoad": [
+    "gas-toad",
+    "related"
   ]
 };
