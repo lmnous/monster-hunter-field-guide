@@ -2029,14 +2029,14 @@ html body dialog#detail[open].has-monster-page-background{
 }
 
 
-/* Mobile catalogue layout: use the full-width, single-card presentation from Endemic Life across every section. */
+/* Mobile catalogue layout: let every section auto-fit cards like Endemic Life. */
 @media(max-width:650px){
   #grid.grid,
   #grid.grid[data-kind="large"],
   #grid.grid[data-kind="small"],
   #grid.grid[data-kind="outlanders"]{
-    grid-template-columns:minmax(0,1fr)!important;
-    gap:14px!important;
+    grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))!important;
+    gap:10px!important;
   }
   #grid.grid>.card,
   #grid.grid>.outlanders-card{
