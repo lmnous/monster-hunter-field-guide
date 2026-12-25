@@ -348,12 +348,13 @@ function render(){
   grid.append(frag);return;
  }
  gameButtons.hidden=false;
- filtered=applyAdvancedFilters(all.filter(m=>(activeKind==='small'?m.kind==='small':matchesLarge(m))&&(!q||derivedMonsterData(m).searchFields.some(field=>field.includes(q)))&&(!g||(m.title||[]).some(code=>canonicalGameCode(code)===g))&&(!c||m.category===c)));
+ const roster=all.filter(m=>activeKind==='small'?m.kind==='small':matchesLarge(m));
+ filtered=applyAdvancedFilters(roster.filter(m=>(!q||derivedMonsterData(m).searchFields.some(field=>field.includes(q)))&&(!g||(m.title||[]).some(code=>canonicalGameCode(code)===g))&&(!c||m.category===c)));
  updateAdvancedFilterSummary();
  const firstGame=m=>derivedMonsterData(m).firstGameOrder;
  filtered.sort((a,b)=>sortMode==='class'?(a.category||'').localeCompare(b.category||'')||pretty(a).localeCompare(pretty(b)):sortMode==='name'?pretty(a).localeCompare(pretty(b)):firstGame(a)-firstGame(b)||pretty(a).localeCompare(pretty(b)));
  grid.dataset.kind=activeKind;
- $('#count').textContent=`${filtered.length} ${activeKind.toUpperCase()} MONSTERS · ${all.filter(m=>activeKind==='small'?m.kind==='small':matchesLarge(m)).length} IN THE FIELD GUIDE`;
+ $('#count').textContent=`${filtered.length} ${activeKind.toUpperCase()} MONSTERS · ${roster.length} IN THE FIELD GUIDE`;
  kindButtons.forEach(b=>{const on=b.dataset.kind===activeKind;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
  $('#empty').hidden=filtered.length>0;gameButtons.querySelectorAll('.game-button').forEach(b=>{const on=b.dataset.game===gameSelect.value;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
  grid.innerHTML='';const frag=document.createDocumentFragment();
