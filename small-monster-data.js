@@ -280,7 +280,8 @@ window.SMALL_MONSTER_DATA = [
     "kind": "small",
     "title": [
       "MHW",
-      "MHWI"
+      "MHWI",
+      "MHOutlanders"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Barnos_Icon.png",
     "art_urls": [
@@ -1048,7 +1049,8 @@ window.SMALL_MONSTER_DATA = [
     "kind": "small",
     "title": [
       "MHW",
-      "MHWI"
+      "MHWI",
+      "MHOutlanders"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Gastodon_Icon.png",
     "art_urls": [
