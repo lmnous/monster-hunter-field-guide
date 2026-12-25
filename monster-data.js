@@ -6567,6 +6567,7 @@ window.MONSTER_DATA = [
   {
     "monster_id": "GODZILLA-02",
     "name": "Godzilla",
+    "secret": true,
     "category": "Kaiju",
     "title": [],
     "icon_url": "assets/monsters/inbox/godzilla-icon.png",
@@ -6582,6 +6583,7 @@ window.MONSTER_DATA = [
   {
     "monster_id": "GODZILLA-03",
     "name": "Mothra",
+    "secret": true,
     "category": "Kaiju",
     "title": [],
     "icon_url": "assets/monsters/inbox/mothra-icon.png",
@@ -6597,6 +6599,7 @@ window.MONSTER_DATA = [
   {
     "monster_id": "GODZILLA-04",
     "name": "Rodan",
+    "secret": true,
     "category": "Kaiju",
     "title": [],
     "icon_url": "assets/monsters/inbox/rodan-icon.png",
@@ -6612,6 +6615,7 @@ window.MONSTER_DATA = [
   {
     "monster_id": "GODZILLA-05",
     "name": "King Ghidorah",
+    "secret": true,
     "category": "Kaiju",
     "title": [],
     "icon_url": "assets/monsters/inbox/ghidorah-icon.png",
@@ -6627,6 +6631,7 @@ window.MONSTER_DATA = [
   {
     "monster_id": "GODZILLA-06",
     "name": "Anguirus",
+    "secret": true,
     "category": "Kaiju",
     "title": [],
     "icon_url": "assets/monsters/inbox/anguirus-icon.png",
