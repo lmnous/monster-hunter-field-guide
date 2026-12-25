@@ -6547,5 +6547,21 @@ window.MONSTER_DATA = [
       "assets/monsters/inbox/MHOnline-Onimusha_Render.png"
     ],
     "elements": []
-  }
+  },
+  {
+    "monster_id": "GODZILLA-01",
+    "name": "Shin Godzilla",
+    "category": "Kaiju",
+    "title": [],
+    "secret": true,
+    "icon_url": "assets/monsters/inbox/shin-godzilla-icon.png",
+    "art_url": "assets/monsters/inbox/shin-godzilla-render.png",
+    "lore": "A classified collaboration record for the Godzilla Interception Operation Awaji × Monster Hunter: The Field event at Nijigen no Mori. The crossover brought the two attractions together in a limited-time investigation, with visitors to Monster Hunter: The Field receiving an urgent quest that sent them to investigate Godzilla's mouth at the Godzilla Interception Operation attraction. The collaboration also introduced a newly illustrated Monster Hunter-style Godzilla icon, based on the Shin Godzilla featured in the attraction.\n\nFIELD READING\nThis entry documents a crossover guest rather than a native Monster Hunter species. Shin Godzilla is presented here as a special collaboration encounter and is intentionally kept outside the ordinary roster until its secret file is discovered. No conventional Monster Hunter class, elemental weakness, or hunt ecology is assigned.\n\nCOLLABORATION RECORD\nThe limited-time collaboration ran from September 13 to November 3, 2025, at Nijigen no Mori on Awaji Island, Japan. Its linked attractions were Godzilla Interception Operation and Monster Hunter: The Field in Nijigen no Mori.",
+    "lore_url": "https://en.awajiisland.pasonagroup.co.jp/collaboration-godzilla-monster-hunter/",
+    "weakness_elements": [],
+    "elements": [],
+    "art_urls": [
+      "assets/monsters/inbox/shin-godzilla-render.png"
+    ]
+  },
 ];
