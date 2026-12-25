@@ -231,6 +231,12 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Ruby Wirebug",
     "Woodland Pteryx",
     "Forest Pteryx",
+    "Arbiter Estrellian",
+    "Doom Estrellian",
+    "Caeserber",
+    "Ghost Caeserber",
+    "Lightenna",
+    "Slicemargl",
   ],
 
   "assets/locations/wildspire-waste.jpg": [ // Wildspire Waste
@@ -284,6 +290,9 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Wildspire Gekko",
     "Windrustler",
     "Black Windrustler",
+    "Yellow Caeserber",
+    "Chramine",
+    "Tartaronis",
   ],
 
   "assets/locations/coral-highlands.jpg": [ // Coral Highlands
@@ -369,6 +378,7 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Whetfish",
     "Wiggler",
     "Wiggler Queen",
+    "Poikilos Lightenna",
   ],
 
   "assets/locations/rotten-vale.jpg": [ // Rotten Vale
@@ -408,6 +418,10 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Revolture",
     "Scalebat",
     "Scavantula",
+    "Purple Slicemargl",
+    "Baelidae",
+    "Dread Baelidae",
+    "Onimusha",
   ],
 
   "assets/locations/elders-recess.jpg": [ // Elder's Recess
@@ -462,6 +476,8 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Sleeptoad",
     "Sparklerjelly",
     "Peony Sparklerjelly",
+    "Jie Lung",
+    "Infernal Tartaronis",
   ],
 
   "assets/locations/hoarfrost-reach.jpg": [ // Hoarfrost Reach
@@ -517,6 +533,7 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Solanaria",
     "Tricktoad",
     "Wintermoon Nettle",
+    "Ice Chramine",
   ],
 
   "assets/locations/guiding-lands.jpg": [ // Guiding Lands
@@ -573,6 +590,8 @@ window.MONSTER_PAGE_BACKGROUNDS = {
     "Petalfly",
     "Gillopod",
     "Xu Yo",
+    "Merphistophelin",
+    "Elemental Merphistophelin",
   ],
 
   "assets/locations/caverns-of-el-dorado.jpg": [ // Caverns of El Dorado
