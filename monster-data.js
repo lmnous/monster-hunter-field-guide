@@ -1532,7 +1532,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHW",
-      "MHWI"
+      "MHWI",
+      "MHOutlanders"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Deviljho_Icon.png",
     "art_url": "assets/monsters/large/deviljho.webp",
@@ -5339,7 +5340,8 @@ window.MONSTER_DATA = [
       "MH3U",
       "MHGU",
       "MHW",
-      "MHWI"
+      "MHWI",
+      "MHOutlanders"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Uragaan_Icon.png",
     "art_url": "assets/monsters/large/uragaan.webp",
@@ -6208,7 +6210,6 @@ window.MONSTER_DATA = [
     "name": "Estrellian",
     "category": "Unclassified",
     "title": [
-      "MHOnline",
       "MHOutlanders"
     ],
     "icon_url": "assets/monsters/inbox/72px-MHOnline-Estrellian_Icon.png.webp",
