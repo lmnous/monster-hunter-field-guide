@@ -26,6 +26,14 @@ const HABITAT_NAMES=["Ancient Forest","Wildspire Waste","Coral Highlands","Rotte
 const MONSTER_DERIVED_CACHE=new WeakMap();
 const FAMILY_RECORD_CACHE=new WeakMap();
 const HABITAT_CACHE=new WeakMap();
+const MONSTER_BACKGROUND_BY_NAME=new Map();
+for(const [imagePath,names] of Object.entries(window.MONSTER_PAGE_BACKGROUNDS||{})){
+  for(const name of Array.isArray(names)?names:[]){
+    const key=String(name).trim().toLocaleLowerCase();
+    if(key&&!MONSTER_BACKGROUND_BY_NAME.has(key))MONSTER_BACKGROUND_BY_NAME.set(key,imagePath);
+  }
+}
+const MONSTER_BY_NAME=new Map((window.MONSTER_DATA||[]).map(monster=>[monster.name,monster]));
 function confirmedHabitats(m){
   const cached=HABITAT_CACHE.get(m);
   if(cached)return cached;
@@ -261,6 +269,7 @@ function iconUrl(m){return m.icon_url||''}
 function imageUrl(url){if(!url||!/^https?:\/\//i.test(url))return url||'';if(/^https?:\/\/monsterhunterwiki\.org\/wiki\/Special:FilePath\//i.test(url))return url;return 'https://images.weserv.nl/?url='+encodeURIComponent(url.replace(/^https?:\/\//i,''))}
 function setupCardParallax(){
  if(!grid||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ let latestPointer=null,framePending=false;
  const reset=card=>{
   const artwork=card&&card.querySelector('.monster-portrait, .endemic-artwork');
   if(!artwork)return;
@@ -270,25 +279,34 @@ function setupCardParallax(){
  };
  grid.addEventListener('pointermove',event=>{
   if(event.pointerType!=='mouse')return;
-  const target=event.target instanceof Element?event.target:null;
-  const card=target&&target.closest('.card');
-  if(!card||!grid.contains(card))return;
-  const artwork=card.querySelector('.monster-portrait, .endemic-artwork');
-  if(!artwork)return;
-  const rect=card.getBoundingClientRect();
-  const x=(event.clientX-(rect.left+rect.width/2))/(rect.width/2);
-  const y=(event.clientY-(rect.top+rect.height/2))/(rect.height/2);
-  artwork.style.setProperty('--parallax-x',`${Math.max(-1,Math.min(1,x))*10}px`);
-  artwork.style.setProperty('--parallax-y',`${Math.max(-1,Math.min(1,y))*7}px`);
-  card.classList.add('is-parallax-active');
+  latestPointer={target:event.target,clientX:event.clientX,clientY:event.clientY};
+  if(framePending)return;
+  framePending=true;
+  requestAnimationFrame(()=>{
+   framePending=false;
+   const current=latestPointer;
+   if(!current)return;
+   const target=current.target instanceof Element?current.target:null;
+   const card=target&&target.closest('.card');
+   if(!card||!grid.contains(card))return;
+   const artwork=card.querySelector('.monster-portrait, .endemic-artwork');
+   if(!artwork)return;
+   const rect=card.getBoundingClientRect();
+   const x=(current.clientX-(rect.left+rect.width/2))/(rect.width/2);
+   const y=(current.clientY-(rect.top+rect.height/2))/(rect.height/2);
+   artwork.style.setProperty('--parallax-x',`${Math.max(-1,Math.min(1,x))*10}px`);
+   artwork.style.setProperty('--parallax-y',`${Math.max(-1,Math.min(1,y))*7}px`);
+   card.classList.add('is-parallax-active');
+  });
  });
  grid.addEventListener('pointerout',event=>{
   const target=event.target instanceof Element?event.target:null;
   const card=target&&target.closest('.card');
   if(!card||card.contains(event.relatedTarget))return;
+  latestPointer=null;
   reset(card);
  });
- grid.addEventListener('pointerleave',()=>grid.querySelectorAll('.card.is-parallax-active').forEach(reset));
+ grid.addEventListener('pointerleave',()=>{latestPointer=null;grid.querySelectorAll('.card.is-parallax-active').forEach(reset)});
 }
 const ELEMENT_AURA_STYLES={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
 function applyMonsterElementAura(card,monster){
@@ -313,7 +331,7 @@ function render(){
    const elementIcon=character.element==='All'?'':`<span class="outlanders-element-corner"><img class="outlanders-element-icon" src="assets/element-${ELEMENT_ICON[character.element]}.svg" alt="${character.element} element" title="${character.element}"></span>`;
    const weaponIconFile={"Great Sword":"MHWI-Great_Sword_Icon_Rare_2.png","Long Sword":"MHWI-Long_Sword_Icon_Rare_2.png","Longsword":"MHWI-Long_Sword_Icon_Rare_2.png","Dual Blades":"MHWI-Dual_Blades_Icon_Rare_2.png","Hammer":"MHWI-Hammer_Icon_Rare_2.png","Lance":"MHWI-Lance_Icon_Rare_2.png","Bow":"MHWI-Bow_Icon_Rare_2.png","Heavy Bowgun":"MHWI-Heavy_Bowgun_Icon_Rare_2.png","Charge Blade":"MHWI-Charge_Blade_Icon_Rare_2.png"}[character.weapon];
    const weaponIcon=weaponIconFile?`<span class="outlanders-weapon-corner" title="${character.weapon}"><img class="outlanders-weapon-icon" src="assets/weapons/${weaponIconFile}" alt="${character.weapon}" loading="lazy" decoding="async"></span>`:'';
-   const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(m=>m.name===character.monster):null;
+   const monsterRecord=character.monster?MONSTER_BY_NAME.get(character.monster):null;
    const monsterIcon=monsterRecord?.icon_url?`<span class="outlanders-monster-corner" title="Inspired by ${character.monster}"><img class="outlanders-monster-icon" src="${imageUrl(iconUrl(monsterRecord))}" alt="${character.monster} icon" loading="lazy" decoding="async"></span>`:'';
    const artSlug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
    card.innerHTML=`<div class="card-img outlanders-card-art">${character.name==="Fated Adventurer"?`<img class="outlanders-character-art fated-male-card-art" src="assets/outlanders/fated-adventurer-male.webp" alt="Male Fated Adventurer artwork" loading="lazy" decoding="async" onerror="this.hidden=true">`:``}<img class="outlanders-character-art ${character.name==="Fated Adventurer"?"fated-female-card-art":""}" src="assets/outlanders/${artSlug}.webp" alt="${character.name} artwork" loading="lazy" decoding="async" onerror="this.hidden=true"><span class="outlanders-rarity">${character.rarity}</span>${monsterIcon}${weaponIcon}${elementIcon}</div><div class="card-body outlanders-card-body"><div><h3>${character.name}</h3><div class="card-sub">${character.weapon}</div></div><span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>`;
@@ -371,11 +389,7 @@ function render(){
 
 // Location backgrounds for monster detail pages.
 function getMonsterPageBackground(monsterName) {
-  const wanted = String(monsterName || "").trim().toLocaleLowerCase();
-  for (const [imagePath, names] of Object.entries(window.MONSTER_PAGE_BACKGROUNDS || {})) {
-    if ((Array.isArray(names) ? names : []).some(name => String(name).trim().toLocaleLowerCase() === wanted)) return imagePath;
-  }
-  return "";
+  return MONSTER_BACKGROUND_BY_NAME.get(String(monsterName||"").trim().toLocaleLowerCase())||"";
 }
 function setMonsterPageBackground(monsterName) {
   const dialog = document.querySelector("#detail");
@@ -400,7 +414,7 @@ function setMonsterPageBackground(monsterName) {
 function openDetail(m){
   if(m.kind==='adventurer'){
     const character=m,slug=character.name.toLocaleLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-    const monsterRecord=character.monster?(window.MONSTER_DATA||[]).find(x=>x.name===character.monster):null;
+    const monsterRecord=character.monster?MONSTER_BY_NAME.get(character.monster):null;
     const dialog=$('#detail'),pic=$('#detailImage'),icon=$('#detailIcon'),weaponIcon=$('#detailWeaponIcon'),holder=$('#detailGames');
     if(character.monster)setMonsterPageBackground(character.monster);
     else{
