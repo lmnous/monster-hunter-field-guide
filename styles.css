@@ -1878,3 +1878,19 @@ html body dialog#detail[open].has-monster-page-background{
 
 /* Do not render the optional weapon icon slot on monster/endemic detail headings. */
 #detail .detail-name img[hidden]{display:none!important}
+
+
+/* Secret collaboration card: a restrained warning-red signal once discovered. */
+.secret-monster-card .card-img {
+  box-shadow: inset 0 0 0 1px rgba(220, 65, 52, .38), inset 0 0 42px rgba(130, 18, 18, .12);
+}
+.secret-monster-card .class-chip {
+  border-color: rgba(220, 65, 52, .48);
+  color: #f0a39b;
+}
+.secret-monster-card .card-body h3 {
+  color: #f0d4d0;
+}
+.secret-monster-card:hover .card-img {
+  box-shadow: inset 0 0 0 1px rgba(245, 80, 60, .72), inset 0 0 58px rgba(170, 24, 20, .2), 0 0 22px rgba(170, 24, 20, .12);
+}
