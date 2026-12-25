@@ -1,4 +1,4 @@
-const GAME_NAMES={MH2:'Monster Hunter 2 (Dos)',MH3:'Monster Hunter 3 (Tri)',MHWorld:'Monster Hunter: World',MHRise:'Monster Hunter Rise',MHRS:'Monster Hunter Rise: Sunbreak',MHST3:'Monster Hunter Stories 3: Twisted Reflection',MHFU:'Monster Hunter Freedom Unite',MH3U:'Monster Hunter 3 Ultimate',MH4U:'Monster Hunter 4 Ultimate',MHGU:'Monster Hunter Generations Ultimate',MHW:'Monster Hunter: World',MHWI:'Monster Hunter World: Iceborne',MHR:'Monster Hunter Rise',MHSB:'Monster Hunter Rise: Sunbreak',MHWilds:'Monster Hunter Wilds',MHOnline:'Monster Hunter Online',MHOutlanders:'Monster Hunter Outlanders',MHST:'Monster Hunter Stories',MHST2:'Monster Hunter Stories 2'};
+const GAME_NAMES={MH2:'Monster Hunter 2 (Dos)',MH3:'Monster Hunter 3 (Tri)',MHWorld:'Monster Hunter: World',MHRise:'Monster Hunter Rise',MHRS:'Monster Hunter Rise: Sunbreak',MHST3:'Monster Hunter Stories 3: Twisted Reflection',MHWA:'Monster Hunter Wilds: Ascendance',MHFU:'Monster Hunter Freedom Unite',MH3U:'Monster Hunter 3 Ultimate',MH4U:'Monster Hunter 4 Ultimate',MHGU:'Monster Hunter Generations Ultimate',MHW:'Monster Hunter: World',MHWI:'Monster Hunter World: Iceborne',MHR:'Monster Hunter Rise',MHSB:'Monster Hunter Rise: Sunbreak',MHWilds:'Monster Hunter Wilds',MHOnline:'Monster Hunter Online',MHOutlanders:'Monster Hunter Outlanders',MHST:'Monster Hunter Stories',MHST2:'Monster Hunter Stories 2'};
 const GAME_LOGOS={
   MH2:'assets/mh2-dos-logo.webp?v=2',
   MH3:'https://assets.stickpng.com/images/61054cfddc0b38000460084b.png',
@@ -9,6 +9,7 @@ const GAME_LOGOS={
   MHW:'https://static.wikia.nocookie.net/monsterhunter/images/4/42/Logo-MHW.png/revision/latest/scale-to-width-down/500?cb=20170613042934',
   MHR:'https://static.wikia.nocookie.net/monsterhunter/images/b/b6/Logo-MHRise.png/revision/latest/scale-to-width-down/500?cb=20210110205840',
   MHWilds:'https://static.wikia.nocookie.net/monsterhunter/images/5/50/Logo-MHWilds.png/revision/latest/scale-to-width-down/500?cb=20250404185004',
+  MHWA:'assets/ui/mhwa.png',
   MHOnline:'assets/ui/Logo-MHO.webp',
   MHOutlanders:'monster-hunter-outlanders-logo.png',
   MHWI:'assets/iceborne-title.png',MHSB:'assets/sunbreak-title.png',
@@ -17,7 +18,7 @@ MHST2: 'assets/mhst2-title.png',
   MHST3: 'assets/mhst3-logo.webp?v=1'
 };
 const ELEMENT_ICON={Fire:'fire',Water:'water',Thunder:'thunder',Ice:'ice',Dragon:'dragon'};
-const CLASS_NAMES={};const GAME_ORDER=['MH2','MH3','MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHOnline','MHOutlanders','MHST','MHST2','MHST3'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
+const CLASS_NAMES={};const GAME_ORDER=['MH2','MH3','MHFU','MH3U','MH4U','MHGU','MHW','MHWI','MHR','MHSB','MHWilds','MHWA','MHOnline','MHOutlanders','MHST','MHST2','MHST3'];const SORT_MODES=['debut','name','class'];let sortMode='debut',activeKind='large',all=[],filtered=[];
 const $=s=>document.querySelector(s),grid=$('#grid'),gameSelect=$('#game'),classSelect=$('#class'),gameButtons=$('#gameButtons'),kindButtons=document.querySelectorAll('.monster-kind-button');
 
 /* Advanced filters. Habitat is deliberately conservative: only explicit
