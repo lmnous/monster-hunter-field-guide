@@ -43,7 +43,6 @@ window.MONSTER_DATA = [
     "name": "Acidic Glavenus",
     "category": "Brute Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Acidic_Glavenus_Icon.png",
@@ -187,7 +186,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MHGU",
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Alatreon_Icon.png",
@@ -680,7 +678,6 @@ window.MONSTER_DATA = [
     "name": "Banbaro",
     "category": "Brute Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Banbaro_Icon.png",
@@ -703,7 +700,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -842,7 +838,6 @@ window.MONSTER_DATA = [
     "name": "Beotodus",
     "category": "Piscine Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Beotodus_Icon.png",
@@ -961,7 +956,6 @@ window.MONSTER_DATA = [
     "name": "Blackveil Vaal Hazak",
     "category": "Elder Dragon",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Blackveil_Vaal_Hazak_Icon.png",
@@ -1108,7 +1102,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHWI",
       "MHST",
       "MHST2",
@@ -1137,7 +1130,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH4U",
       "MHGU",
-      "MHW",
       "MHWI",
       "MHST",
       "MHST2",
@@ -1350,7 +1342,6 @@ window.MONSTER_DATA = [
     "name": "Coral Pukei-Pukei",
     "category": "Bird Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Coral_Pukei-Pukei_Icon.png",
@@ -1824,7 +1815,6 @@ window.MONSTER_DATA = [
     "name": "Ebony Odogaron",
     "category": "Fanged Wyvern",
     "title": [
-      "MHW",
       "MHWI",
       "MHST3"
     ],
@@ -1924,7 +1914,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHWI",
       "MHST",
       "MHST2"
@@ -1974,7 +1963,6 @@ window.MONSTER_DATA = [
     "name": "Frostfang Barioth",
     "category": "Flying Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Frostfang_Barioth_Icon.png",
@@ -1997,7 +1985,6 @@ window.MONSTER_DATA = [
     "name": "Fulgur Anjanath",
     "category": "Brute Wyvern",
     "title": [
-      "MHW",
       "MHWI",
       "MHST2",
       "MHST3"
@@ -2026,7 +2013,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB"
@@ -2217,7 +2203,6 @@ window.MONSTER_DATA = [
     "category": "Brute Wyvern",
     "title": [
       "MHGU",
-      "MHW",
       "MHWI",
       "MHST",
       "MHST2",
@@ -2295,7 +2280,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -3650,7 +3634,6 @@ window.MONSTER_DATA = [
     "name": "Namielle",
     "category": "Elder Dragon",
     "title": [
-      "MHW",
       "MHWI",
       "MHST3"
     ],
@@ -3678,7 +3661,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH3U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -3817,7 +3799,6 @@ window.MONSTER_DATA = [
     "name": "Nightshade Paolumu",
     "category": "Flying Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Nightshade_Paolumu_Icon.png",
@@ -4222,7 +4203,6 @@ window.MONSTER_DATA = [
     "category": "Brute Wyvern",
     "title": [
       "MH4U",
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Raging_Brachydios_Icon.png",
@@ -4246,7 +4226,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -4625,7 +4604,6 @@ window.MONSTER_DATA = [
     "name": "Ruiner Nergigante",
     "category": "Elder Dragon",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Ruiner_Nergigante_Icon.png",
@@ -4712,7 +4690,6 @@ window.MONSTER_DATA = [
     "name": "Safi'jiiva",
     "category": "Elder Dragon",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Safijiiva_Icon.png",
@@ -4761,7 +4738,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Savage_Deviljho_Icon.png",
@@ -4787,7 +4763,6 @@ window.MONSTER_DATA = [
     "title": [
       "MHFU",
       "MH4U",
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Scarred_Yian_Garuga_Icon.png",
@@ -4831,7 +4806,6 @@ window.MONSTER_DATA = [
     "name": "Seething Bazelgeuse",
     "category": "Flying Wyvern",
     "title": [
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB"
@@ -4974,7 +4948,6 @@ window.MONSTER_DATA = [
     "name": "Shara Ishvalda",
     "category": "Elder Dragon",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Shara_Ishvalda_Icon.png",
@@ -5043,7 +5016,6 @@ window.MONSTER_DATA = [
     "name": "Shrieking Legiana",
     "category": "Flying Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Shrieking_Legiana_Icon.png",
@@ -5094,7 +5066,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -5262,7 +5233,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MH4U",
-      "MHW",
       "MHWI",
       "MHST",
       "MHST2",
@@ -5490,7 +5460,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -5690,7 +5659,6 @@ window.MONSTER_DATA = [
     "name": "Velkhana",
     "category": "Elder Dragon",
     "title": [
-      "MHW",
       "MHR",
       "MHWI",
       "MHSB",
@@ -5787,7 +5755,6 @@ window.MONSTER_DATA = [
     "name": "Viper Tobi-Kadachi",
     "category": "Fanged Wyvern",
     "title": [
-      "MHW",
       "MHWI"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Viper_Tobi-Kadachi_Icon.png",
@@ -5980,7 +5947,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHWI",
       "MHST",
       "MHST2",
@@ -6065,7 +6031,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHW",
       "MHR",
       "MHOutlanders",
       "MHWI",
