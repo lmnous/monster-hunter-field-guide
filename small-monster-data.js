@@ -12,7 +12,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Altaroth_Icon.png",
     "art_urls": [
@@ -67,7 +68,8 @@ window.SMALL_MONSTER_DATA = [
       "MH3U",
       "MHGU",
       "MHR",
-      "MHSB"
+      "MHSB",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Anteka_Icon.png",
     "art_urls": [
@@ -120,7 +122,8 @@ window.SMALL_MONSTER_DATA = [
       "MHWI",
       "MHST",
       "MHST2",
-      "MHOutlanders"
+      "MHOutlanders",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Apceros_Icon.png",
     "art_urls": [
@@ -178,7 +181,9 @@ window.SMALL_MONSTER_DATA = [
       "MHWI",
       "MHST",
       "MHST2",
-      "MHOutlanders"
+      "MHOutlanders",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Aptonoth_Icon.png",
     "art_urls": [
@@ -240,7 +245,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Baggi_Icon.png",
     "art_urls": [
@@ -329,7 +335,8 @@ window.SMALL_MONSTER_DATA = [
     "title": [
       "MHFU",
       "MHGU",
-      "MHWilds"
+      "MHWilds",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Blango_Icon.png",
     "art_urls": [
@@ -365,7 +372,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Bnahabra_Icon.png",
     "art_urls": [
@@ -514,7 +522,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Bullfango_Icon.png",
     "art_urls": [
@@ -565,7 +574,8 @@ window.SMALL_MONSTER_DATA = [
       "MHFU",
       "MHGU",
       "MHR",
-      "MHSB"
+      "MHSB",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Ceanataur_Icon.png",
     "art_urls": [
@@ -605,7 +615,8 @@ window.SMALL_MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Cephalos_Icon.png",
     "art_urls": [
@@ -691,7 +702,8 @@ window.SMALL_MONSTER_DATA = [
       "MHGU",
       "MHWilds",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Conga_Icon.png",
     "art_urls": [
@@ -780,7 +792,8 @@ window.SMALL_MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHR",
-      "MHSB"
+      "MHSB",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Delex_Icon.png",
     "art_urls": [
@@ -817,7 +830,8 @@ window.SMALL_MONSTER_DATA = [
     "kind": "small",
     "art_url": "assets/monsters/small/epioth.webp",
     "title": [
-      "MH3U"
+      "MH3U",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Epioth_Icon.png",
     "art_urls": [
@@ -847,7 +861,9 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Felyne_Icon.png",
     "art_urls": [
@@ -1100,7 +1116,8 @@ window.SMALL_MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Genprey_Icon.png",
     "art_urls": [
@@ -1171,7 +1188,8 @@ window.SMALL_MONSTER_DATA = [
     "category": "Flying Wyvern",
     "kind": "small",
     "title": [
-      "MH3U"
+      "MH3U",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Giggi_Icon.png",
     "art_urls": [
@@ -1280,7 +1298,8 @@ window.SMALL_MONSTER_DATA = [
       "MHFU",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHFU-Great_Thunderbug_Icon.png",
     "art_urls": [
@@ -1384,7 +1403,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Hermitaur_Icon.png",
     "art_urls": [
@@ -1436,7 +1456,8 @@ window.SMALL_MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHSB",
-      "MHOutlanders"
+      "MHOutlanders",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Hornetaur_Icon.png",
     "art_urls": [
@@ -1484,7 +1505,8 @@ window.SMALL_MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Ioprey_Icon.png",
     "art_urls": [
@@ -1556,7 +1578,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Jaggi_Icon.png",
     "art_urls": [
@@ -1609,7 +1632,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Jaggia_Icon.png",
     "art_urls": [
@@ -1710,7 +1734,9 @@ window.SMALL_MONSTER_DATA = [
       "MHSB",
       "MHST",
       "MHST2",
-      "MHOutlanders"
+      "MHOutlanders",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Kelbi_Icon.png",
     "art_urls": [
@@ -1922,7 +1948,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Ludroth_Icon.png",
     "art_urls": [
@@ -1995,7 +2022,9 @@ window.SMALL_MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHR",
-      "MHSB"
+      "MHSB",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Melynx_Icon.png",
     "art_urls": [
@@ -2106,7 +2135,8 @@ window.SMALL_MONSTER_DATA = [
       "MHFU",
       "MHGU",
       "MHW",
-      "MHWI"
+      "MHWI",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Mosswine_Icon.png",
     "art_urls": [
@@ -2199,8 +2229,8 @@ window.SMALL_MONSTER_DATA = [
     "title": [
       "MHWilds"
     ],
-    icon_url: "assets/monsters/icons/piragill.avif",
-    art_url: "assets/monsters/small/piragill.webp",
+    "icon_url": "assets/monsters/icons/piragill.avif",
+    "art_url": "assets/monsters/small/piragill.webp",
     "art_urls": [
       "https://monsterhunterwiki.org/wiki/Special:FilePath/MHWilds-Piragill%20Render%20001.webp",
       "https://monsterhunterwiki.org/wiki/Special:FilePath/MHWilds-Piragill%20Render.webp",
@@ -2225,7 +2255,9 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Popo_Icon.png",
     "art_urls": [
@@ -2410,7 +2442,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Remobra_Icon.png",
     "art_urls": [
@@ -2462,7 +2495,8 @@ window.SMALL_MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHR",
-      "MHSB"
+      "MHSB",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Rhenoplos_Icon.png",
     "art_urls": [
@@ -2505,7 +2539,8 @@ window.SMALL_MONSTER_DATA = [
     "title": [
       "MHFU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHFU-Shakalaka_Icon.png",
     "art_urls": [
@@ -2647,7 +2682,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Uroktor_Icon.png",
     "art_urls": [
@@ -2696,7 +2732,8 @@ window.SMALL_MONSTER_DATA = [
       "MHR",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Velociprey_Icon.png",
     "art_urls": [
@@ -2753,7 +2790,8 @@ window.SMALL_MONSTER_DATA = [
       "MHWilds",
       "MHST",
       "MHST2",
-      "MHOutlanders"
+      "MHOutlanders",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Vespoid_Icon.png",
     "art_urls": [
@@ -3131,18 +3169,20 @@ window.SMALL_MONSTER_DATA = [
     "lore": "Small, mask-wearing Lynians that gather in groups and defend their territory by swarming intruders. The species is recorded as unique to Aesoland.",
     "lore_url": "https://monsterhunterwiki.org/wiki/Warrior_Atecoli",
     "art_url": "assets/monsters/small/warrior-atecoli.webp"
-  }
-,
-
+  },
   {
     "monster_id": "mhoutlanders-radiant_barnos",
     "name": "Radiant Barnos",
     "category": "Wingdrake",
     "kind": "small",
-    "title": ["MHOutlanders"],
+    "title": [
+      "MHOutlanders"
+    ],
     "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Barnos_Icon.webp",
     "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Barnos_Field_Guide_Illustration_001.webp",
-    "art_urls": ["assets/monsters/inbox/MHOutlanders-Radiant_Barnos_Field_Guide_Illustration_001.webp"],
+    "art_urls": [
+      "assets/monsters/inbox/MHOutlanders-Radiant_Barnos_Field_Guide_Illustration_001.webp"
+    ],
     "weakness_elements": [],
     "lore": "Radiant Barnos is the Radiantite-altered form of Barnos, a small Wingdrake found in Monster Hunter Outlanders. Radiantite corruption marks this normally hostile wingdrake with the energy characteristic of Radiant species.\n\nFIELD READING\nBarnos are aggressive wingdrakes that harass intruders and can attack in groups. Their ability to take to the air makes them difficult to ignore in exposed areas; watch for multiple individuals and avoid being surrounded while focused on a larger target.\n\nFORM & IDENTITY\nThis small-monster entry records the Radiant form of Barnos. Radiant species are mutated by Radiantite found in Aesoland. Specific elemental weaknesses and detailed combat behavior for this small variant are not confirmed in the available field references.",
     "lore_url": "https://monsterhunterwiki.org/wiki/Barnos"
@@ -3152,10 +3192,14 @@ window.SMALL_MONSTER_DATA = [
     "name": "Radiant Gastodon",
     "category": "Fanged Wyvern",
     "kind": "small",
-    "title": ["MHOutlanders"],
+    "title": [
+      "MHOutlanders"
+    ],
     "icon_url": "assets/monsters/inbox/72px-MHOutlanders-Radiant_Gastodon_Icon.webp",
     "art_url": "assets/monsters/inbox/MHOutlanders-Radiant_Gastodon_Field_Guide_Illustration_001.webp",
-    "art_urls": ["assets/monsters/inbox/MHOutlanders-Radiant_Gastodon_Field_Guide_Illustration_001.webp"],
+    "art_urls": [
+      "assets/monsters/inbox/MHOutlanders-Radiant_Gastodon_Field_Guide_Illustration_001.webp"
+    ],
     "weakness_elements": [],
     "lore": "Radiant Gastodon is the Radiantite-altered form of Gastodon, a small monster encountered in the Elder's Recess and recorded in Monster Hunter Outlanders. The Radiant form carries the characteristic transformation associated with Radiant species in Aesoland.\n\nFIELD READING\nGastodon are territorial, ground-dwelling monsters that react aggressively to intruders. They can rush at targets with force despite their smaller size, so hunters should remain aware of nearby individuals when fighting in their territory.\n\nFORM & IDENTITY\nThis small-monster entry records the Radiant form of Gastodon. Radiant species are mutated by Radiantite found in Aesoland. Specific elemental weaknesses and detailed combat behavior for this small variant are not confirmed in the available field references.",
     "lore_url": "https://monsterhunterwiki.org/wiki/Gastodon"
