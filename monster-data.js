@@ -3054,7 +3054,6 @@ window.MONSTER_DATA = [
     "title": [
       "MHW",
       "MHOutlanders",
-      "MHSB",
       "MHST2",
       "MHST3",
       "MHR"
