@@ -3056,7 +3056,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHSB",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Kulu-Ya-Ku_Icon.png",
     "art_url": "assets/monsters/large/kulu-ya-ku.webp",
