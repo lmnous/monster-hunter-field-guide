@@ -160,7 +160,6 @@ window.MONSTER_DATA = [
     "category": "Bird Wyvern",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Aknosom_Icon.png",
@@ -216,7 +215,6 @@ window.MONSTER_DATA = [
     "category": "Leviathan",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Almudron_Icon.png",
@@ -241,7 +239,6 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHGU",
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Amatsu_Icon.png",
@@ -287,7 +284,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHST2",
       "MHST3"
     ],
@@ -311,8 +307,7 @@ window.MONSTER_DATA = [
     "name": "Apex Arzuros",
     "category": "Fanged Beast",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Apex_Arzuros_Icon.png",
     "art_url": "assets/monsters/large/apex-arzuros.webp",
@@ -332,8 +327,7 @@ window.MONSTER_DATA = [
     "name": "Apex Diablos",
     "category": "Flying Wyvern",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Apex_Diablos_Icon.png",
     "art_url": "assets/monsters/large/apex-diablos.webp",
@@ -355,8 +349,7 @@ window.MONSTER_DATA = [
     "name": "Apex Mizutsune",
     "category": "Leviathan",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Apex_Mizutsune_Icon.png",
     "art_url": "assets/monsters/large/apex-mizutsune.webp",
@@ -379,8 +372,7 @@ window.MONSTER_DATA = [
     "name": "Apex Rathalos",
     "category": "Flying Wyvern",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Apex_Rathalos_Icon.png",
     "art_url": "assets/monsters/large/apex-rathalos.webp",
@@ -403,8 +395,7 @@ window.MONSTER_DATA = [
     "name": "Apex Rathian",
     "category": "Flying Wyvern",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Apex_Rathian_Icon.png",
     "art_url": "assets/monsters/large/apex-rathian.webp",
@@ -427,8 +418,7 @@ window.MONSTER_DATA = [
     "name": "Apex Zinogre",
     "category": "Fanged Wyvern",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Apex_Zinogre_Icon.png",
     "art_url": "assets/monsters/large/apex-zinogre.webp",
@@ -478,7 +468,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MHGU",
       "MHR",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -550,7 +539,6 @@ window.MONSTER_DATA = [
     "category": "Flying Wyvern",
     "title": [
       "MHGU",
-      "MHR",
       "MHSB",
       "MHST2",
       "MHST3"
@@ -576,7 +564,6 @@ window.MONSTER_DATA = [
     "name": "Aurora Somnacanth",
     "category": "Leviathan",
     "title": [
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -699,7 +686,6 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHWI",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -730,7 +716,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -756,7 +741,6 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHR",
-      "MHSB",
       "MHST",
       "MHST2"
     ],
@@ -783,7 +767,6 @@ window.MONSTER_DATA = [
     "title": [
       "MHW",
       "MHR",
-      "MHSB",
       "MHST2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Bazelgeuse_Icon.png",
@@ -876,7 +859,6 @@ window.MONSTER_DATA = [
     "category": "Fanged Beast",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Bishaten_Icon.png",
@@ -994,7 +976,6 @@ window.MONSTER_DATA = [
     "name": "Blood Orange Bishaten",
     "category": "Fanged Beast",
     "title": [
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -1221,8 +1202,7 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Chameleos_Icon.png",
     "art_url": "assets/monsters/large/chameleos.webp",
@@ -1246,7 +1226,6 @@ window.MONSTER_DATA = [
     "category": "???",
     "title": [
       "MH4U",
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Chaotic_Gore_Magala_Icon.png",
@@ -1407,8 +1386,7 @@ window.MONSTER_DATA = [
     "name": "Crimson Glow Valstrax",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Crimson_Glow_Valstrax_Icon.png",
     "art_url": "assets/monsters/large/crimson-glow-valstrax.webp",
@@ -1479,7 +1457,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHR",
       "MHSB",
       "MHST",
       "MHST2"
@@ -1629,7 +1606,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -1877,7 +1853,6 @@ window.MONSTER_DATA = [
     "name": "Espinas",
     "category": "Flying Wyvern",
     "title": [
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -1930,7 +1905,6 @@ window.MONSTER_DATA = [
     "name": "Flaming Espinas",
     "category": "Flying Wyvern",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Flaming_Espinas_Icon.png",
@@ -2003,7 +1977,6 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHR",
       "MHWI",
       "MHSB"
     ],
@@ -2027,7 +2000,6 @@ window.MONSTER_DATA = [
     "name": "Gaismagorm",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Gaismagorm_Icon.png",
@@ -2072,7 +2044,6 @@ window.MONSTER_DATA = [
     "name": "Garangolm",
     "category": "Fanged Beast",
     "title": [
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -2270,7 +2241,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHR",
       "MHWI",
       "MHSB",
       "MHST",
@@ -2321,7 +2291,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH4U",
       "MHGU",
-      "MHR",
       "MHWilds",
       "MHSB"
     ],
@@ -2345,7 +2314,6 @@ window.MONSTER_DATA = [
     "category": "Fanged Beast",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Goss_Harag_Icon.png",
@@ -2399,7 +2367,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MHR",
-      "MHSB",
       "MHST",
       "MHST2"
     ],
@@ -2441,7 +2408,6 @@ window.MONSTER_DATA = [
     "category": "Bird Wyvern",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Great_Izuchi_Icon.png",
@@ -2524,8 +2490,7 @@ window.MONSTER_DATA = [
     "category": "Bird Wyvern",
     "title": [
       "MH3U",
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Great_Wroggi_Icon.png",
     "art_url": "assets/monsters/large/great-wroggi.webp",
@@ -2960,8 +2925,7 @@ window.MONSTER_DATA = [
     "title": [
       "MHW",
       "MHR",
-      "MHOutlanders",
-      "MHSB"
+      "MHOutlanders"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Jyuratodus_Icon.png",
     "art_url": "assets/monsters/large/jyuratodus.webp",
@@ -3013,7 +2977,6 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHR",
-      "MHSB",
       "MHWA",
       "MHST",
       "MHST2",
@@ -3090,7 +3053,6 @@ window.MONSTER_DATA = [
     "category": "Bird Wyvern",
     "title": [
       "MHW",
-      "MHR",
       "MHOutlanders",
       "MHSB",
       "MHST2",
@@ -3143,7 +3105,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHWA",
       "MHST",
       "MHST2"
@@ -3200,7 +3161,6 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHR",
-      "MHSB",
       "MHST",
       "MHST2"
     ],
@@ -3335,7 +3295,6 @@ window.MONSTER_DATA = [
     "category": "Flying Wyvern",
     "title": [
       "MH3U",
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Lucent_Nargacuga_Icon.png",
@@ -3356,7 +3315,6 @@ window.MONSTER_DATA = [
     "name": "Lunagaron",
     "category": "Fanged Wyvern",
     "title": [
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -3405,7 +3363,6 @@ window.MONSTER_DATA = [
     "name": "Magma Almudron",
     "category": "Leviathan",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Magma_Almudron_Icon.png",
@@ -3430,7 +3387,6 @@ window.MONSTER_DATA = [
     "category": "Fanged Wyvern",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Magnamalo_Icon.png",
@@ -3471,7 +3427,6 @@ window.MONSTER_DATA = [
     "name": "Malzeno",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -3499,7 +3454,6 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHWilds",
-      "MHSB",
       "MHST2",
       "MHST3"
     ],
@@ -3642,7 +3596,6 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHWI",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -3665,8 +3618,7 @@ window.MONSTER_DATA = [
     "name": "Narwa the Allmother",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Narwa_The_Allmother_Icon.png",
     "art_url": "assets/monsters/large/narwa-the-allmother.webp",
@@ -3992,7 +3944,6 @@ window.MONSTER_DATA = [
     "name": "Primordial Malzeno",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Primordial_Malzeno_Icon.png",
@@ -4018,7 +3969,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHST2",
       "MHST3"
     ],
@@ -4085,7 +4035,6 @@ window.MONSTER_DATA = [
     "name": "Pyre Rakna-Kadaki",
     "category": "Temnoceran",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Pyre_Rakna-Kadaki_Icon.png",
@@ -4201,7 +4150,6 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHWI",
-      "MHSB",
       "MHST",
       "MHST2"
     ],
@@ -4226,7 +4174,6 @@ window.MONSTER_DATA = [
     "category": "Temnoceran",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Rakna-Kadaki_Icon.png",
@@ -4258,7 +4205,6 @@ window.MONSTER_DATA = [
       "MHR",
       "MHWilds",
       "MHOutlanders",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -4291,7 +4237,6 @@ window.MONSTER_DATA = [
       "MHR",
       "MHWilds",
       "MHOutlanders",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -4386,7 +4331,6 @@ window.MONSTER_DATA = [
     "name": "Risen Chameleos",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Risen_Chameleos_Icon.png",
@@ -4407,7 +4351,6 @@ window.MONSTER_DATA = [
     "name": "Risen Kushala Daora",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Risen_Kushala_Daora_Icon.png",
@@ -4432,7 +4375,6 @@ window.MONSTER_DATA = [
     "name": "Risen Shagaru Magala",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Risen_Shagaru_Magala_Icon.png",
@@ -4453,7 +4395,6 @@ window.MONSTER_DATA = [
     "name": "Risen Teostra",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Risen_Teostra_Icon.png",
@@ -4477,7 +4418,6 @@ window.MONSTER_DATA = [
     "name": "Risen Crimson Glow Valstrax",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Risen_Crimson_Glow_Valstrax_Icon.png",
@@ -4525,7 +4465,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MHGU",
       "MHR",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -4756,7 +4695,6 @@ window.MONSTER_DATA = [
     "name": "Scorned Magnamalo",
     "category": "Fanged Wyvern",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Scorned_Magnamalo_Icon.png",
@@ -4777,7 +4715,6 @@ window.MONSTER_DATA = [
     "name": "Seething Bazelgeuse",
     "category": "Flying Wyvern",
     "title": [
-      "MHR",
       "MHWI",
       "MHSB"
     ],
@@ -4850,7 +4787,6 @@ window.MONSTER_DATA = [
     "category": "Flying Wyvern",
     "title": [
       "MHGU",
-      "MHR",
       "MHWilds",
       "MHSB",
       "MHST",
@@ -4877,7 +4813,6 @@ window.MONSTER_DATA = [
     "title": [
       "MH4U",
       "MHGU",
-      "MHR",
       "MHSB"
     ],
     "icon_url": "assets/monsters/icons/shagaru-magala.png",
@@ -4962,7 +4897,6 @@ window.MONSTER_DATA = [
     "title": [
       "MHFU",
       "MHGU",
-      "MHR",
       "MHSB",
       "MHST3"
     ],
@@ -5037,7 +4971,6 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHGU",
-      "MHR",
       "MHWI",
       "MHSB",
       "MHST",
@@ -5110,7 +5043,6 @@ window.MONSTER_DATA = [
     "category": "Leviathan",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Somnacanth_Icon.png",
@@ -5235,7 +5167,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHWA",
       "MHST",
       "MHST2"
@@ -5286,7 +5217,6 @@ window.MONSTER_DATA = [
     "category": "Amphibian",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Tetranadon_Icon.png",
@@ -5333,7 +5263,6 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Thunder_Serpent_Narwa_Icon.png",
@@ -5432,7 +5361,6 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHWI",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
@@ -5458,7 +5386,6 @@ window.MONSTER_DATA = [
       "MHW",
       "MHR",
       "MHOutlanders",
-      "MHSB",
       "MHST2",
       "MHST3"
     ],
@@ -5625,7 +5552,6 @@ window.MONSTER_DATA = [
     "name": "Velkhana",
     "category": "Elder Dragon",
     "title": [
-      "MHR",
       "MHWI",
       "MHSB",
       "MHST2",
@@ -5697,7 +5623,6 @@ window.MONSTER_DATA = [
     "name": "Violet Mizutsune",
     "category": "Leviathan",
     "title": [
-      "MHR",
       "MHSB"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Violet_Mizutsune_Icon.png",
@@ -5743,8 +5668,7 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MHGU",
-      "MHR",
-      "MHSB"
+      "MHR"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Volvidon_Icon.png",
     "art_url": "assets/monsters/large/volvidon.webp",
@@ -5814,7 +5738,6 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHR",
-      "MHSB",
       "MHST3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Wind_Serpent_Ibushi_Icon.png",
@@ -5999,7 +5922,6 @@ window.MONSTER_DATA = [
       "MHR",
       "MHOutlanders",
       "MHWI",
-      "MHSB",
       "MHST",
       "MHST2",
       "MHST3"
