@@ -65,7 +65,8 @@ window.MONSTER_DATA = [
       "MH3U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHGen-Agnaktor_Icon.png",
     "art_url": "assets/monsters/large/agnaktor.webp",
@@ -185,7 +186,8 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MHGU",
-      "MHWI"
+      "MHWI",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Alatreon_Icon.png",
     "art_url": "assets/monsters/large/alatreon.webp",
@@ -516,7 +518,8 @@ window.MONSTER_DATA = [
     "name": "Ashen Lao-Shan Lung",
     "category": "Elder Dragon",
     "title": [
-      "MHFU"
+      "MHFU",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHFU-Ashen_Lao-Shan_Lung_Icon.png",
     "art_url": "assets/monsters/large/ashen-lao-shan-lung.webp",
@@ -595,7 +598,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Azure_Rathalos_Icon.png",
     "art_url": "assets/monsters/large/azure-rathalos.webp",
@@ -688,7 +692,8 @@ window.MONSTER_DATA = [
       "MHWI",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Barioth_Icon.png",
     "art_url": "assets/monsters/large/barioth.webp",
@@ -718,7 +723,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Barroth_Icon.png",
     "art_url": "assets/monsters/large/barroth.webp",
@@ -742,7 +748,8 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHR",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Basarios_Icon.png",
     "art_url": "assets/monsters/large/basarios.webp",
@@ -886,7 +893,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Black_Diablos_Icon.png",
     "art_url": "assets/monsters/large/black-diablos.webp",
@@ -909,7 +917,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Black_Gravios_Icon.png",
     "art_url": "assets/monsters/large/black-gravios.webp",
@@ -954,7 +963,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MHGU",
       "MHWilds",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Blangonga_Icon.png",
     "art_url": "assets/monsters/large/blangonga.webp",
@@ -1025,7 +1035,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Blue_Yian_Kut-Ku_Icon.png",
     "art_url": "assets/monsters/large/blue-yian-kut-ku.webp",
@@ -1129,7 +1140,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHGen-Bulldrome_Icon.png",
     "art_url": "assets/monsters/large/bulldrome.webp",
@@ -1148,7 +1160,8 @@ window.MONSTER_DATA = [
     "name": "Ceadeus",
     "category": "Elder Dragon",
     "title": [
-      "MH3U"
+      "MH3U",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Ceadeus_Icon.png",
     "art_url": "assets/monsters/large/ceadeus.webp",
@@ -1176,7 +1189,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Cephadrome_Icon.png",
     "art_url": "assets/monsters/large/cephadrome.webp",
@@ -1202,7 +1216,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHGU",
-      "MHR"
+      "MHR",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Chameleos_Icon.png",
     "art_url": "assets/monsters/large/chameleos.webp",
@@ -1272,7 +1287,8 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHWilds",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Congalala_Icon.png",
     "art_url": "assets/monsters/large/congalala.webp",
@@ -1338,7 +1354,8 @@ window.MONSTER_DATA = [
     "title": [
       "MHFU",
       "MH4U",
-      "MHGU"
+      "MHGU",
+      "MH2"
     ],
     "icon_url": "fatalis-crimson-icon.webp",
     "art_url": "assets/monsters/large/crimson-fatalis.webp",
@@ -1459,7 +1476,8 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Daimyo_Hermitaur_Icon.png",
     "art_url": "assets/monsters/large/daimyo-hermitaur.webp",
@@ -1576,7 +1594,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Deviljho_Icon.png",
     "art_url": "assets/monsters/large/deviljho.webp",
@@ -1608,7 +1627,9 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Diablos_Icon.png",
     "art_url": "assets/monsters/large/diablos.webp",
@@ -1881,7 +1902,8 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHWI",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Fatalis_Icon.png",
     "art_url": "assets/monsters/large/fatalis.webp",
@@ -2075,7 +2097,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Gendrome_Icon.png",
     "art_url": "assets/monsters/large/gendrome.webp",
@@ -2118,7 +2141,8 @@ window.MONSTER_DATA = [
     "name": "Gigginox",
     "category": "Flying Wyvern",
     "title": [
-      "MH3U"
+      "MH3U",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Gigginox_Icon.png",
     "art_url": "assets/monsters/large/gigginox.webp",
@@ -2190,7 +2214,8 @@ window.MONSTER_DATA = [
     "name": "Gobul",
     "category": "Leviathan",
     "title": [
-      "MH3U"
+      "MH3U",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Gobul_Icon.png",
     "art_url": "assets/monsters/large/gobul.webp",
@@ -2244,7 +2269,8 @@ window.MONSTER_DATA = [
       "MHWI",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Gold_Rathian_Icon.png",
     "art_url": "assets/monsters/large/gold-rathian.webp",
@@ -2343,7 +2369,8 @@ window.MONSTER_DATA = [
       "MHWilds",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Gravios_Icon.png",
     "art_url": "assets/monsters/large/gravios.webp",
@@ -2368,7 +2395,8 @@ window.MONSTER_DATA = [
       "MH3U",
       "MHR",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Great_Baggi_Icon.png",
     "art_url": "assets/monsters/large/great-baggi.webp",
@@ -2431,7 +2459,8 @@ window.MONSTER_DATA = [
       "MH3U",
       "MH4U",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Great_Jaggi_Icon.png",
     "art_url": "assets/monsters/large/great-jaggi.webp",
@@ -2535,7 +2564,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH3U",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Green_Plesioth_Icon.png",
     "art_url": "assets/monsters/large/green-plesioth.webp",
@@ -2699,7 +2729,8 @@ window.MONSTER_DATA = [
       "MHWilds",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Gypceros_Icon.png",
     "art_url": "assets/monsters/large/gypceros.webp",
@@ -2808,7 +2839,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHGU",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Iodrome_Icon.png",
     "art_url": "assets/monsters/large/iodrome.webp",
@@ -2881,7 +2913,8 @@ window.MONSTER_DATA = [
     "name": "Jhen Mohran",
     "category": "Elder Dragon",
     "title": [
-      "MH3U"
+      "MH3U",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Jhen_Mohran_Icon.png",
     "art_url": "assets/monsters/large/jhen-mohran.webp",
@@ -2980,7 +3013,8 @@ window.MONSTER_DATA = [
       "MHWA",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Khezu_Icon.png",
     "art_url": "assets/monsters/large/khezu.webp",
@@ -3029,7 +3063,8 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHW",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Kirin_Icon.png",
     "art_url": "assets/monsters/large/kirin.webp",
@@ -3107,7 +3142,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHWA",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Kushala_Daora_Icon.png",
     "art_url": "assets/monsters/large/kushala-daora.webp",
@@ -3135,7 +3171,8 @@ window.MONSTER_DATA = [
       "MHWilds",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Lagiacrus_Icon.png",
     "art_url": "assets/monsters/large/lagiacrus.webp",
@@ -3206,7 +3243,8 @@ window.MONSTER_DATA = [
     "title": [
       "MHFU",
       "MHGU",
-      "MHWA"
+      "MHWA",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHGU-Lao-Shan_Lung_Icon.png",
     "art_url": "assets/monsters/large/lao-shan-lung.webp",
@@ -3339,7 +3377,8 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHFU",
-      "MHW"
+      "MHW",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Lunastra_Icon.png",
     "art_url": "assets/monsters/large/lunastra.webp",
@@ -3503,7 +3542,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Monoblos_Icon.png",
     "art_url": "assets/monsters/large/monoblos.webp",
@@ -3869,7 +3909,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Pink_Rathian_Icon.png",
     "art_url": "assets/monsters/large/pink-rathian.webp",
@@ -3895,7 +3936,8 @@ window.MONSTER_DATA = [
       "MH3U",
       "MHGU",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHGen-Plesioth_Icon.png",
     "art_url": "assets/monsters/large/plesioth.webp",
@@ -3993,7 +4035,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Purple_Gypceros_Icon.png",
     "art_url": "assets/monsters/large/purple-gypceros.webp",
@@ -4082,7 +4125,8 @@ window.MONSTER_DATA = [
     "title": [
       "MH3U",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH3U-Qurupeco_Icon.png",
     "art_url": "assets/monsters/large/qurupeco.webp",
@@ -4151,7 +4195,8 @@ window.MONSTER_DATA = [
       "MHR",
       "MHWI",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Rajang_Icon.png",
     "art_url": "assets/monsters/large/rajang.webp",
@@ -4207,7 +4252,9 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Rathalos_Icon.png",
     "art_url": "assets/monsters/large/rathalos.webp",
@@ -4239,7 +4286,9 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Rathian_Icon.png",
     "art_url": "assets/monsters/large/rathian.webp",
@@ -4265,7 +4314,8 @@ window.MONSTER_DATA = [
       "MH4U",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Red_Khezu_Icon.png",
     "art_url": "assets/monsters/large/red-khezu.webp",
@@ -4467,7 +4517,8 @@ window.MONSTER_DATA = [
       "MHR",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRise-Royal_Ludroth_Icon.png",
     "art_url": "assets/monsters/large/royal-ludroth.webp",
@@ -4554,7 +4605,8 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHFU",
-      "MH4U"
+      "MH4U",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Rusted_Kushala_Daora_Icon.png",
     "art_url": "assets/monsters/large/rusted-kushala-daora.webp",
@@ -4876,7 +4928,8 @@ window.MONSTER_DATA = [
     "name": "Shen Gaoren",
     "category": "Carapaceon",
     "title": [
-      "MHFU"
+      "MHFU",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHFU-Shen_Gaoren_Icon.png",
     "art_url": "assets/monsters/large/shen-gaoren.webp",
@@ -4898,7 +4951,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MHGU",
       "MHSB",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHRS-Shogun_Ceanataur_Icon.png",
     "art_url": "assets/monsters/large/shogun-ceanataur.webp",
@@ -4974,7 +5028,8 @@ window.MONSTER_DATA = [
       "MHWI",
       "MHSB",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Silver_Rathalos_Icon.png",
     "art_url": "assets/monsters/large/silver-rathalos.webp",
@@ -5169,7 +5224,8 @@ window.MONSTER_DATA = [
       "MHOutlanders",
       "MHWA",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Teostra_Icon.png",
     "art_url": "assets/monsters/large/teostra.webp",
@@ -5462,7 +5518,8 @@ window.MONSTER_DATA = [
       "MHW",
       "MHOutlanders",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH3"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHW-Uragaan_Icon.png",
     "art_url": "assets/monsters/large/uragaan.webp",
@@ -5584,7 +5641,8 @@ window.MONSTER_DATA = [
       "MHGU",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-Velocidrome_Icon.png",
     "art_url": "assets/monsters/large/velocidrome.webp",
@@ -5688,7 +5746,8 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHFU",
-      "MH4U"
+      "MH4U",
+      "MH2"
     ],
     "icon_url": "fatalis-white-icon.png",
     "art_url": "assets/monsters/large/white-fatalis.webp",
@@ -5718,7 +5777,8 @@ window.MONSTER_DATA = [
       "MHFU",
       "MH4U",
       "MHST",
-      "MHST2"
+      "MHST2",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MH4U-White_Monoblos_Icon.png",
     "art_url": "assets/monsters/large/white-monoblos.webp",
@@ -5808,7 +5868,8 @@ window.MONSTER_DATA = [
     "category": "Elder Dragon",
     "title": [
       "MHFU",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHFU-Yama_Tsukami_Icon.png",
     "art_url": "assets/monsters/large/yama-tsukami.webp",
@@ -5838,7 +5899,8 @@ window.MONSTER_DATA = [
       "MHWI",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWI-Yian_Garuga_Icon.png",
     "art_url": "assets/monsters/large/yian-garuga.webp",
@@ -5866,7 +5928,8 @@ window.MONSTER_DATA = [
       "MHWilds",
       "MHST",
       "MHST2",
-      "MHST3"
+      "MHST3",
+      "MH2"
     ],
     "icon_url": "https://raw.githubusercontent.com/CrimsonNynja/monster-hunter-DB/master/icons/MHWilds-Yian_Kut-Ku_Icon.png",
     "art_url": "assets/monsters/large/yian-kut-ku.webp",
