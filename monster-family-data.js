@@ -701,9 +701,9 @@ window.MONSTER_FAMILY_DATA = {
     "familyId": "lunagaron"
   },
   "Lunastra": {
-    "type": "base",
-    "parent": "Lunastra",
-    "familyId": "lunastra"
+    "type": "related",
+    "parent": "Teostra",
+    "familyId": "teostra"
   },
   "Magma Almudron": {
     "type": "subspecies",
