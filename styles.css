@@ -2060,3 +2060,61 @@ html body dialog#detail[open].has-monster-page-background{
   will-change:auto;
 }
 .art-pan-toggle[aria-pressed="false"]{color:#92918a;border-color:#343127}
+
+
+/* Minimal related forms: keep the focus on monster artwork and names. */
+.related-monster-section{
+  max-width:1040px;
+  margin:30px auto 8px;
+  padding:14px 0 0;
+  border-top:1px solid rgba(199,171,104,.10);
+}
+.related-monster-section:before{display:none}
+.related-monster-heading{margin:0 0 6px;align-items:center}
+.related-monster-heading .detail-caption,
+.related-monster-intro,
+.related-monster-stamp,
+.related-monster-number,
+.related-monster-meta,
+.related-monster-action{display:none!important}
+.related-monster-heading h3{
+  color:rgba(231,222,199,.62);
+  font:500 11px 'DM Mono',monospace;
+  letter-spacing:.18em;
+}
+.related-monster-grid{
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
+  gap:4px 12px;
+}
+.related-monster-card{
+  min-height:0;
+  padding:2px 8px 8px;
+  gap:0;
+}
+.related-monster-art-stage{
+  height:150px;
+  margin:0 0 2px;
+}
+.related-monster-art-stage:before{
+  width:76%;
+  height:66%;
+  opacity:.55;
+}
+.related-monster-artwork{
+  max-width:190px;
+  filter:drop-shadow(0 8px 12px rgba(0,0,0,.42))!important;
+}
+.related-monster-name{
+  min-height:0;
+  color:#e9e2d2;
+  font:600 13px 'Barlow Condensed',sans-serif;
+  letter-spacing:.055em;
+}
+.related-monster-card:hover,
+.related-monster-card:focus-visible{transform:translateY(-2px)}
+@media(max-width:600px){
+  .related-monster-section{margin-top:24px;padding-top:12px}
+  .related-monster-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px}
+  .related-monster-art-stage{height:124px}
+  .related-monster-name{font-size:12px}
+}
