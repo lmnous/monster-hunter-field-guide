@@ -439,7 +439,7 @@ function renderRelatedFieldForms(current,isEndemic){
   const intro=section.querySelector('.related-monster-intro');
   const stamp=section.querySelector('.related-monster-stamp');
   if(heading)heading.textContent=isEndemic?'ENDEMIC LIFE FAMILIES':'MONSTER LINEAGE';
-  if(title)title.textContent=isEndemic?'RELATED ENDEMIC LIFE':'RELATED MONSTER FORMS';
+  if(title)title.textContent=isEndemic?'RELATED LIFE':'RELATED FORMS';
   if(intro)intro.textContent=isEndemic?'Explore related species, rare forms, and natural variations.':'Explore subspecies, variants, and alternate forms.';
   if(stamp)stamp.textContent=isEndemic?'FIELD ECOLOGY':'FIELD ARCHIVE';
   section.setAttribute('aria-label',isEndemic?'Related endemic life':'Related monster forms');
