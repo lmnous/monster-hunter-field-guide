@@ -2118,3 +2118,51 @@ html body dialog#detail[open].has-monster-page-background{
   .related-monster-art-stage{height:124px}
   .related-monster-name{font-size:12px}
 }
+
+
+/* Portrait mobile header: stack the featured monster artwork beneath the wordmark.
+   The desktop header is a side-by-side composition; in portrait the stage needs
+   an explicit height because the intro row becomes a vertical layout. */
+@media (max-width:700px) and (orientation:portrait){
+  .intro-row{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:stretch!important;
+    justify-content:flex-start!important;
+    gap:14px!important;
+    min-height:0!important;
+    margin-bottom:26px!important;
+    overflow:visible!important;
+  }
+  .intro-brand{
+    flex:0 0 auto!important;
+    width:100%!important;
+  }
+  .intro-brand .eyebrow{margin-bottom:12px!important}
+  .intro-row .intro-title-logo img{
+    width:min(100%,420px)!important;
+    max-width:100%!important;
+    max-height:none!important;
+  }
+  .intro-monster-stage{
+    display:flex!important;
+    position:relative!important;
+    flex:0 0 auto!important;
+    align-self:stretch!important;
+    width:100%!important;
+    height:clamp(220px,68vw,310px)!important;
+    min-height:220px!important;
+    margin:0!important;
+    overflow:hidden!important;
+  }
+  #introMonsterArt{
+    position:absolute!important;
+    inset:0!important;
+    width:100%!important;
+    height:100%!important;
+    padding:0 4% 8px!important;
+    object-fit:contain!important;
+    object-position:center bottom!important;
+  }
+  .intro-monster-name{right:3%;bottom:4%;font-size:8px!important}
+}
